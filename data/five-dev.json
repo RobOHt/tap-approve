@@ -1,0 +1,7 @@
+[
+ {"person": "d02", "arm": "plain", "model": "claude-sonnet-5-6"},
+ {"person": "d07", "arm": "plain", "model": "claude-sonnet-5-6"},
+ {"person": "d03", "arm": "plain", "model": "claude-haiku-5-5"},
+ {"person": "d05", "arm": "plain", "model": "claude-sonnet-5-6"},
+ {"person": "d08", "arm": "plain", "model": "claude-sonnet-5-6"}
+]

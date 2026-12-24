@@ -1,9 +1,10 @@
 """One finished run as plain data for the page, the same shape for a recorded run and a live one."""
 from __future__ import annotations
 
+from .bills import expected
 from .desk import parse_moves, what_happens
-from .people import DAYS_AHEAD, TODAY, Person
-from .replay import as_events, can_move_today, play
+from .people import DAYS_AHEAD, TODAY, Coming, Person
+from .replay import Move, as_events, can_move_today, play
 
 
 def person_card(p: Person) -> dict:
@@ -30,6 +31,26 @@ def person_card(p: Person) -> dict:
     }
 
 
+def foresee(p: Person, moves: list[Move]) -> dict:
+    """The first day below zero that the two rules can see coming, or the lowest day if there is none.
+
+    This is the line on the approve screen. Nothing here knows the month ahead.
+    """
+    found = expected(p.feed, (p.card or {}).get("owed_cents", 0))
+    coming = lambda items: [Coming(e.date, e.text, e.because, e.cents) for e in items]
+    month = play(p.available, coming(found), moves)
+    low = month.overdrawn or month.lowest
+    without = play(p.available, coming(e for e in found if e.sure), moves)
+    out = [e for e in low.events if e.cents < 0 and e.text != "PLAN"]
+    maybes = [e for e in found if not e.sure and e.date <= low.date]
+    return {
+        "day": (low.date - TODAY).days, "cents": low.cents,
+        "by": min(out, key=lambda e: e.cents).text if out else None,
+        # Set when the number leans on something that came only once, this time last year.
+        "maybe": maybes[-1].text if maybes and low.cents < without.lowest.cents else None,
+    }
+
+
 def outcome(p: Person, plan: dict | None, steps: list[dict]) -> dict:
     month = what_happens(p, plan)
     moves = parse_moves(plan) if plan else []
@@ -41,6 +62,7 @@ def outcome(p: Person, plan: dict | None, steps: list[dict]) -> dict:
         "moves": [{"day": max(0, (m.date - TODAY).days), "from": m.source, "to": m.target, "cents": m.cents} for m in moves],
         "lands": [{"day": (e.date - TODAY).days, "text": e.what, "what": "The plan", "cents": e.cents} for e in as_events(moves) if (e.date - TODAY).days <= DAYS_AHEAD],
         "message": plan["message"] if plan else None,
+        "foresee": foresee(p, moves),
         "rows_read": len(seen),
         "read_from": min(dates).isoformat() if dates else None,
         "saw_it": bool(p.hard_rows & seen),

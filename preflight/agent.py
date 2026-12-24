@@ -30,6 +30,9 @@ async def run(desk: Desk, words: str, complete: Complete, look_back: bool = Fals
         messages.append({"role": "assistant", "content": reply.get("content") or "", **({"tool_calls": calls} if calls else {})})
         if not calls:
             if nudged:
+                # It keeps answering in words. The customer gets the words, and nothing moves.
+                if reply.get("content"):
+                    desk.plan = {"message": reply["content"], "moves": []}
                 return
             nudged = True
             messages.append({"role": "user", "content": "Finish by calling propose_plan."})

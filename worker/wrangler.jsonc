@@ -1,0 +1,11 @@
+{
+  "name": "tap-approve",
+  "main": "src/main.py",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["python_workers"],
+  "ai": { "binding": "AI" },
+  "durable_objects": { "bindings": [{ "name": "METER", "class_name": "Meter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Meter"] }],
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "8601", "simple": { "limit": 12, "period": 60 } }],
+  "observability": { "enabled": true }
+}
