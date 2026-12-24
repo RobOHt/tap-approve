@@ -1,0 +1,55 @@
+{
+ "person": "nate",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:21-0500",
+ "seconds": 19.4,
+ "cost_usd": 0.00315368,
+ "tokens_in": 11003,
+ "tokens_out": 4046,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $6,932.66 now, $6,733.19 once pending purchases have gone through\nSavings: $5,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nApple Card: $3,486.12 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, APPLECARD GSBANK PAYMENT, -1097.66, every month, last on Nov 30\n2027-01-04, CH OF JC LDS DONATIONS, -460.00, every month, last on Dec 3\n2027-01-04, SECURITY NATIONAL MTG, -2084.90, every month, last on Dec 4\n2027-01-08, WASATCH ROOF SOLAR PAYROLL, 1412.60, every 2 weeks, last on Dec 24\n2027-01-11, DISNEY PLUS, -18.99, every month, last on Dec 11\n2027-01-11, TMOBILE*AUTO PAY, -155.00, every month, last on Dec 9\n2027-01-12, ROCKY MTN POWER BILL PAYMT, -99.40, every month, last on Dec 14\n2027-01-14, BEAR RIVER INSURANCE, -188.40, every month, last on Dec 14\n2027-01-15, WASATCH ROOF SOLAR COMM, 1942.70, every month, last on Dec 15\n2027-01-19, GOOGLE *FIBER, -70.00, every month, last on Dec 17\n2027-01-19, ALLY ALLY PAYMT, -462.10, every month, last on Dec 21\n2027-01-20, CITY OF OREM UTILITIES, -105.05, every month, last on Dec 21\n2027-01-21, ENBRIDGE GAS UT PAYMENT, -131.80, every month, last on Dec 21\n2027-01-22, WASATCH ROOF SOLAR PAYROLL, 1412.60, every 2 weeks, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $58.92 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-19, AIRBNB * HMXQ4ZKTRB, -864.00, came on Jan 16 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Nate, I'd move $2,000 from checking to savings today. Your checking balance is $6,733 after pending purchases. Over the next month you have about $4,873 in listed bills, a possible $864 Airbnb charge, and up to about $1,827 in everyday spending, against roughly $4,768 in expected paychecks and commission. The tightest point is around January 7, just before your next paycheck. Without a move, you'd be at about $2,440 then. With $2,000 moved, you'd still have about $440 at that low point, and about $1,900 by month end even if the Airbnb charge comes. Those paychecks and the spending estimate are projections, so if income arrives late, the cushion is thin. Savings-to-checking transfers take 3 to 6 business days if you need the money back.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 2000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Nate, I'd move $2,000 from checking to savings today. Your checking balance is $6,733 after pending purchases. Over the next month you have about $4,873 in listed bills, a possible $864 Airbnb charge, and up to about $1,827 in everyday spending, against roughly $4,768 in expected paychecks and commission. The tightest point is around January 7, just before your next paycheck. Without a move, you'd be at about $2,440 then. With $2,000 moved, you'd still have about $440 at that low point, and about $1,900 by month end even if the Airbnb charge comes. Those paychecks and the spending estimate are projections, so if income arrives late, the cushion is thin. Savings-to-checking transfers take 3 to 6 business days if you need the money back.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 2000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $2,000 from checking to savings today. It's waiting for you to approve.\n\nYour checking balance is $6,733 after pending purchases. Over the next month, you have about $4,873 in listed bills, a possible $864 Airbnb charge, and up to about $1,827 in everyday spending. Against that, you expect about $4,768 in paychecks and commission.\n\nThe tightest point is around January 7, just before your next paycheck. Without a move, you'd have about $2,440 then. After moving $2,000, you'd have about $440 at that low point, and about $1,900 at month end even if the Airbnb charge comes through.\n\nThe paychecks and spending figures are projections. If income arrives late, that $440 cushion is thin. If you need the money back, transfers from savings to checking take 3 to 6 business days.",
+ "asked": 1
+}

@@ -1,0 +1,55 @@
+{
+ "person": "glenn",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:40-0500",
+ "seconds": 19.3,
+ "cost_usd": 0.00320774,
+ "tokens_in": 11364,
+ "tokens_out": 4145,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $5,330.54 now, $5,201.76 once pending purchases have gone through\nSavings: $5,150.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, GRAVOIS DENTAL PAYROLL, 359.84, every week, last on Dec 24\n2027-01-04, COMMERCE BANK MTG PMT, -1712.33, every month, last on Dec 4\n2027-01-05, NELNET CAMPUS COMMERCE, -540.00, every month, last on Dec 7\n2027-01-07, ATT* BILL PAYMENT, -75.00, every month, last on Dec 7\n2027-01-08, GRAVOIS DENTAL PAYROLL, 359.84, every week, last on Dec 24\n2027-01-08, SHELTER INSURANCE, -164.72, every month, last on Dec 8\n2027-01-11, AMEREN MISSOURI AMERENMO, -99.10, every month, last on Dec 11\n2027-01-12, SPOTIFY USA, -21.99, every month, last on Dec 14\n2027-01-13, MO AMERICAN WATER, -64.39, every month, last on Dec 14\n2027-01-14, TOYOTA ACH RTL, -376.90, every month, last on Dec 14\n2027-01-15, GRAVOIS DENTAL PAYROLL, 359.84, every week, last on Dec 24\n2027-01-15, CARDINALS TICKET OFFICE, -780.00, came on Jan 15 last year and 2 more times since\n2027-01-19, TMOBILE*AUTO PAY, -140.00, every month, last on Dec 17\n2027-01-20, BELLEFONTAINE ACADEMY PAYROLL, 3862.80, every month, last on Dec 18\n2027-01-21, ONLINE TRANSFER TO SAV 7264, -300.00, every month, last on Dec 21\n2027-01-22, GRAVOIS DENTAL PAYROLL, 359.84, every week, last on Dec 24\n2027-01-22, MOHELA STUDENT LN, -241.16, every month, last on Dec 22\n2027-01-25, SPIRE MISSOURI SPIRE MO, -148.90, every month, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $70.06 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-21, ARCH CITY PLUMBING, -1890.00, came on Jan 21 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Glenn, I'd move $200 from checking to savings today. Your checking balance is $5,201.76 after pending purchases. Bills through Jan 27 total about $4,665, and daily spending at your highest recent rate adds up to about $2,172. Your paychecks cover part of that: $1,439 from Gravois Dental and $3,863 from Bellefontaine Academy on Jan 20. Even at your highest spending rate, checking's lowest point is about $695 on Jan 19, just before the Bellefontaine paycheck. Moving $200 leaves a cushion of about $495 there. If the $1,890 Arch City Plumbing bill comes on Jan 21, it lands after your paycheck, so you'd still stay positive. Money moved to savings can take 3 to 6 business days to come back if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 200
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Glenn, I'd move $200 from checking to savings today. Your checking balance is $5,201.76 after pending purchases. Bills through Jan 27 total about $4,665, and daily spending at your highest recent rate adds up to about $2,172. Your paychecks cover part of that: $1,439 from Gravois Dental and $3,863 from Bellefontaine Academy on Jan 20. Even at your highest spending rate, checking's lowest point is about $695 on Jan 19, just before the Bellefontaine paycheck. Moving $200 leaves a cushion of about $495 there. If the $1,890 Arch City Plumbing bill comes on Jan 21, it lands after your paycheck, so you'd still stay positive. Money moved to savings can take 3 to 6 business days to come back if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 200
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $200 from checking to savings today. Tap approve to make it happen.\n\nI kept it small because your checking balance is tight just before your Jan 20 paycheck. Even at your highest recent daily spending, checking bottoms out around $695 on Jan 19. Moving $200 keeps about $495 there. Your paychecks and the Jan 20 deposit cover the rest of the month's bills. If the $1,890 Arch City Plumbing bill comes on Jan 21, it lands after your paycheck, so the balance stays positive.",
+ "asked": 1
+}

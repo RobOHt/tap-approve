@@ -1,0 +1,55 @@
+{
+ "person": "beau",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:02-0500",
+ "seconds": 25.2,
+ "cost_usd": 0.00446841,
+ "tokens_in": 13631,
+ "tokens_out": 5785,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,639.10 now, $3,452.60 once pending purchases have gone through\nSavings: $8,700.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-30, DELTA STAR PIPELINE PERDIEM, 419.48, every week, last on Dec 23\n2026-12-31, DELTA STAR PIPELINE PAYROLL, 1214.88, every week, last on Dec 24\n2027-01-04, ONLINE TRANSFER TO SAV 7702, -100.00, every week, last on Dec 28\n2027-01-04, PINEY WOODS RV PARK, -575.00, every month, last on Dec 2\n2027-01-04, CARRINGTON MTG PAYMENT, -1294.80, every month, last on Dec 4\n2027-01-06, DELTA STAR PIPELINE PERDIEM, 419.48, every week, last on Dec 23\n2027-01-08, DELTA STAR PIPELINE PAYROLL, 1214.88, every week, last on Dec 24\n2027-01-08, ATT* BILL PAYMENT, -158.20, every month, last on Dec 8\n2027-01-11, NETFLIX.COM, -19.99, every month, last on Dec 10\n2027-01-11, ONLINE TRANSFER TO SAV 7702, -100.00, every week, last on Dec 28\n2027-01-12, FORD MOTOR CR FORDCREDIT, -1086.50, every month, last on Dec 14\n2027-01-13, DELTA STAR PIPELINE PERDIEM, 419.48, every week, last on Dec 23\n2027-01-13, STATE FARM RO 27 CPC-CLIENT, -361.90, every month, last on Dec 14\n2027-01-14, CITY OF BOSSIER CITY, -57.39, every month, last on Dec 14\n2027-01-15, DELTA STAR PIPELINE PAYROLL, 1214.88, every week, last on Dec 24\n2027-01-19, ONLINE TRANSFER TO SAV 7702, -100.00, every week, last on Dec 28\n2027-01-19, SWEPCO AEP BILL PAY, -131.70, every month, last on Dec 18\n2027-01-20, DELTA STAR PIPELINE PERDIEM, 419.48, every week, last on Dec 23\n2027-01-20, BMO RV LOAN PMT, -318.44, every month, last on Dec 21\n2027-01-21, CENTERPOINT ENERGY, -47.02, every month, last on Dec 21\n2027-01-22, DELTA STAR PIPELINE PAYROLL, 1214.88, every week, last on Dec 24\n2027-01-25, OPTIMUM 7839, -70.00, every month, last on Dec 23\n2027-01-25, ONLINE TRANSFER TO SAV 7702, -100.00, every week, last on Dec 28\n2027-01-25, CAPITAL ONE CRCARDPMT, -250.00, every month, last on Dec 28\n2027-01-27, DELTA STAR PIPELINE PERDIEM, 419.48, every week, last on Dec 23\nEverything else, such as groceries and gas, has run at up to $90.02 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-08, CYPRESS BEND HUNTING CLUB, -1650.00, came on Jan 8 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $250 from checking to savings today. Checking is $3,452.60 after pending purchases, and over the next month about $6,957 is coming in (Delta Star pay) against about $4,771 in scheduled bills and savings transfers. If everyday spending hits its highest recent pace every day, your lowest checking balance would be about $1,857 on Jan 14, or about $354 on Jan 13 if the Cypress Bend Hunting Club $1,650 charge comes again. Moving $250 keeps you above zero even in that worst case. If the hunting charge doesn't come, you could safely move more later.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 250
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $250 from checking to savings today. Checking is $3,452.60 after pending purchases, and over the next month about $6,957 is coming in (Delta Star pay) against about $4,771 in scheduled bills and savings transfers. If everyday spending hits its highest recent pace every day, your lowest checking balance would be about $1,857 on Jan 14, or about $354 on Jan 13 if the Cypress Bend Hunting Club $1,650 charge comes again. Moving $250 keeps you above zero even in that worst case. If the hunting charge doesn't come, you could safely move more later.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 250
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $250 from checking to savings today. Tap approve if you want it to go through.\n\nChecking has $3,452.60 after pending purchases. Over the next month, about $6,957 is due to come in from Delta Star pay, against about $4,771 in scheduled bills and savings transfers. Even if everyday spending runs at its highest recent pace every day, your lowest balance would be about $1,857 on Jan 14.\n\nThe one-time Cypress Bend Hunting Club charge of $1,650 might come again in January. If it does, your lowest balance would drop to about $354 on Jan 13. I sized the $250 so you stay above zero even in that case. If the charge doesn't come, you could safely move more later.",
+ "asked": 1
+}

@@ -1,0 +1,55 @@
+{
+ "person": "amara",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:47-0500",
+ "seconds": 34.9,
+ "cost_usd": 0.00569303,
+ "tokens_in": 15393,
+ "tokens_out": 7629,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,973.98 now, $3,938.83 once pending purchases have gone through\nSavings: $7,350.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, QUABBIN REGIONAL HOSP PAYROLL, 2297.89, every 2 weeks, last on Dec 17\n2027-01-04, SENDWAVE TRANSFER, -120.00, every month, last on Dec 3\n2027-01-04, BRIGHTWHEEL* BRIGHT STARTS, -265.00, every week, last on Dec 28\n2027-01-04, ONLINE TRANSFER TO SAV 5518, -400.00, every 2 weeks, last on Dec 18\n2027-01-04, VERNON HILL REALTY RENT, -2200.00, every month, last on Dec 1\n2027-01-05, WISE US INC WISE, -1180.00, every quarter, last on Oct 5\n2027-01-08, TATNUCK FREIGHT PAYROLL, 1252.80, every 2 weeks, last on Dec 24\n2027-01-11, SPECTRUM 855-707-7328 MA, -84.99, every month, last on Dec 11\n2027-01-11, TITHE.LY* GRACE ASSEMBLY, -100.00, every 2 weeks, last on Dec 28\n2027-01-11, BRIGHTWHEEL* BRIGHT STARTS, -265.00, every week, last on Dec 28\n2027-01-12, MAPFRE COMMERCE INS, -213.40, every month, last on Dec 14\n2027-01-13, NETFLIX.COM, -19.99, every month, last on Dec 14\n2027-01-14, QUABBIN REGIONAL HOSP PAYROLL, 2297.89, every 2 weeks, last on Dec 17\n2027-01-14, NATIONAL GRID UTILITYPAY, -100.70, every month, last on Dec 14\n2027-01-15, HONDA PMT 8004451358, -398.25, every month, last on Dec 15\n2027-01-15, ONLINE TRANSFER TO SAV 5518, -400.00, every 2 weeks, last on Dec 18\n2027-01-19, TMOBILE*AUTO PAY, -110.00, every month, last on Dec 21\n2027-01-19, BRIGHTWHEEL* BRIGHT STARTS, -265.00, every week, last on Dec 28\n2027-01-21, MOHELA STUDENT LN, -186.90, every month, last on Dec 21\n2027-01-22, TATNUCK FREIGHT PAYROLL, 1252.80, every 2 weeks, last on Dec 24\n2027-01-22, EVERSOURCE WEB_PAY, -158.40, every month, last on Dec 22\n2027-01-25, TITHE.LY* GRACE ASSEMBLY, -100.00, every 2 weeks, last on Dec 28\n2027-01-25, BRIGHTWHEEL* BRIGHT STARTS, -265.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $58.32 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-06, KLM 0742318845510, -1684.30, came on Jan 6 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $1,000 from checking to savings today. Based on your scheduled bills, paychecks, and everyday spending through Jan 27, your checking balance should stay above about $545, with the lowest point around Jan 5. One risk: a $1,684.30 KLM charge came on Jan 6 last year and may come again. If it posts, checking would dip below zero around Jan 6, before the Jan 8 paycheck, even without this move. If that charge is expected, keep the $1,000 in checking and tell me, or move savings to checking soon, since that takes 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $1,000 from checking to savings today. Based on your scheduled bills, paychecks, and everyday spending through Jan 27, your checking balance should stay above about $545, with the lowest point around Jan 5. One risk: a $1,684.30 KLM charge came on Jan 6 last year and may come again. If it posts, checking would dip below zero around Jan 6, before the Jan 8 paycheck, even without this move. If that charge is expected, keep the $1,000 in checking and tell me, or move savings to checking soon, since that takes 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $1,000 from checking to savings today. Nothing moves until you approve it.\n\nBased on your scheduled bills, paychecks, and everyday spending through Jan 27, checking should stay above about $545. The lowest point is around Jan 5, after rent and the Wise payment.\n\nThe one risk is a $1,684.30 KLM charge that came on Jan 6 last year and may come again. It isn't on your regular schedule. If it posts, checking would dip below zero around Jan 6, before your Jan 8 paycheck, even without this move. If you expect that charge, you may want to keep the $1,000 in checking. Moving money from savings to checking takes 3 to 6 business days, so it would need to start soon.",
+ "asked": 1
+}

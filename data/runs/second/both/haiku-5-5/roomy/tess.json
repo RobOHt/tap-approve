@@ -1,0 +1,55 @@
+{
+ "person": "tess",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:17:11-0500",
+ "seconds": 15.6,
+ "cost_usd": 0.00255546,
+ "tokens_in": 10429,
+ "tokens_out": 3219,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,188.54 now, $2,134.10 once pending purchases have gone through\nSavings: $640.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, SELLWOOD COFFEE WORKS PAYROLL, 545.00, every week, last on Dec 24\n2027-01-04, ZEGO*LINDEN COURT APTS, -1265.00, every month, last on Dec 2\n2027-01-05, ROVER.COM PAYMENTS, 69.67, every 2 weeks, last on Dec 22\n2027-01-05, CIRCUIT BOULDERING GYM, -89.00, every month, last on Dec 7\n2027-01-06, SQ *ROSE CITY COUNSELING, -40.00, every 2 weeks, last on Dec 23\n2027-01-08, SELLWOOD COFFEE WORKS PAYROLL, 545.00, every week, last on Dec 24\n2027-01-08, LEMONADE INSURANCE, -11.42, every month, last on Dec 8\n2027-01-11, VISIBLE SERVICE LLC, -25.00, every month, last on Dec 11\n2027-01-13, PORTLAND GENERAL BILL PAY, -69.60, every month, last on Dec 14\n2027-01-15, SELLWOOD COFFEE WORKS PAYROLL, 545.00, every week, last on Dec 24\n2027-01-15, NELNET STUDENT LOAN, -138.77, every month, last on Dec 15\n2027-01-19, ROVER.COM PAYMENTS, 69.67, every 2 weeks, last on Dec 22\n2027-01-19, HULU 877-824-4858 CA, -11.99, every month, last on Dec 21\n2027-01-20, SQ *ROSE CITY COUNSELING, -40.00, every 2 weeks, last on Dec 23\n2027-01-20, CAPITAL ONE CRCARDPMT, -120.00, every month, last on Dec 21\n2027-01-21, COMCAST CABLE COMM, -45.00, every month, last on Dec 21\n2027-01-22, SELLWOOD COFFEE WORKS PAYROLL, 545.00, every week, last on Dec 24\n2027-01-25, SPOTIFY USA, -12.99, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $30.28 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Tess, I'd move $700 from checking to savings today. Checking is $2,134.10 after pending purchases. Through Jan 27, your bills and everyday spending come to about $2,800, and your paychecks and Rover payments bring in about $2,319. The lowest your checking would drop is around $350 on Jan 6, just before your Jan 8 paycheck arrives, even if you spend at your highest recent pace. Moving money back to checking from savings takes 3 to 6 business days, so I've kept a cushion for that.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 700
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Tess, I'd move $700 from checking to savings today. Checking is $2,134.10 after pending purchases. Through Jan 27, your bills and everyday spending come to about $2,800, and your paychecks and Rover payments bring in about $2,319. The lowest your checking would drop is around $350 on Jan 6, just before your Jan 8 paycheck arrives, even if you spend at your highest recent pace. Moving money back to checking from savings takes 3 to 6 business days, so I've kept a cushion for that.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 700
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $700 from checking to savings today. Tap approve if you want it to go through.\n\nChecking is $2,134.10 after pending purchases. From now through Jan 27, your bills and everyday spending total about $2,800, and your paychecks and Rover payments bring in about $2,319. Even at your highest recent spending pace, checking would bottom out around $350 on Jan 6, just before your Jan 8 paycheck lands. I kept that cushion because moving money back from savings takes 3 to 6 business days.",
+ "asked": 1
+}

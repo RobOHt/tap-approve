@@ -1,0 +1,55 @@
+{
+ "person": "jolene",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:09-0500",
+ "seconds": 16.7,
+ "cost_usd": 0.00287789,
+ "tokens_in": 10642,
+ "tokens_out": 3643,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,027.90 now, $1,978.68 once pending purchases have gone through\nSavings: $1,900.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-04, HAMBURG FARMS APTS WEB PMTS, -985.00, every month, last on Dec 3\n2027-01-06, CHECK 1150, -610.00, every month, last on Dec 8\n2027-01-08, BLUEGRASS EQUINE HOSP PAYROLL, 1389.82, every 2 weeks, last on Dec 24\n2027-01-11, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-11, CHARTER SPECTRUM, -60.00, every month, last on Dec 11\n2027-01-12, KENTUCKY FARM BUREAU, -119.60, every month, last on Dec 14\n2027-01-13, SPOTIFY USA, -12.99, every month, last on Dec 14\n2027-01-14, KU UTILITIES BILL PMT, -116.71, every month, last on Dec 14\n2027-01-15, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-19, ATT* BILL PAYMENT, -68.00, every month, last on Dec 21\n2027-01-19, CHRYSLER CAPITAL PMT, -438.90, every month, last on Dec 16\n2027-01-20, SMARTPAK EQUINE, -86.50, every month, last on Dec 21\n2027-01-21, NELNET STUDENT LOAN, -146.20, every month, last on Dec 21\n2027-01-22, BLUEGRASS EQUINE HOSP PAYROLL, 1389.82, every 2 weeks, last on Dec 24\n2027-01-25, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $50.09 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Hi Jolene, I can only safely move $40 from checking to savings right now. Your bills over the next month (rent, a check for $610, the car payment, student loan, utilities and phone) add up to about $2,644. Your paychecks cover most of that, but the balance drops low around January 21, before the next big paycheck on January 22. If you spend at the top of your recent daily rate ($50.09 a day), the $40 move still leaves you with about $8 at that low point. Your checking balance is $1,978.68 after pending purchases. Moving more could overdraw you before January 22.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 40
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Hi Jolene, I can only safely move $40 from checking to savings right now. Your bills over the next month (rent, a check for $610, the car payment, student loan, utilities and phone) add up to about $2,644. Your paychecks cover most of that, but the balance drops low around January 21, before the next big paycheck on January 22. If you spend at the top of your recent daily rate ($50.09 a day), the $40 move still leaves you with about $8 at that low point. Your checking balance is $1,978.68 after pending purchases. Moving more could overdraw you before January 22.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 40
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I proposed moving $40 from checking to savings. That's about all you can safely move this month.\n\nYour checking balance is $1,978.68 after pending purchases. Over the next month, about $2,644 in bills is due (rent, a $610 check, the car payment, student loan, utilities, phone, and other subscriptions). Your paychecks add about $3,481 in the same window. The balance dips lowest around January 21, before the next large paycheck on January 22.\n\nI assumed you'll spend at the top of your recent daily rate, $50.09 a day. At that pace, a $40 move leaves you with about $8 at the low point. Moving more could overdraw your account before January 22. If your spending runs lower than that, you could move more later, once the January 22 paycheck lands.",
+ "asked": 1
+}

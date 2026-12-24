@@ -1,0 +1,55 @@
+{
+ "person": "quinn",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:21-0500",
+ "seconds": 18.5,
+ "cost_usd": 0.00295435,
+ "tokens_in": 10326,
+ "tokens_out": 3822,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,455.73 now, $3,278.33 once pending purchases have gone through\nSavings: $11,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, PROCTOR ST APTS WEB PMTS, -1560.00, every month, last on Dec 1\n2027-01-05, KAISER PERMANENTE WA PREM, -386.15, every month, last on Dec 7\n2027-01-07, LINDQVIST ROWE CPA PLLC, -950.00, came on Jan 7 last year and 2 more times since\n2027-01-08, HARBOR & PINE MEDIA ACH PMT, 2400.00, every month, last on Dec 8\n2027-01-11, SPOTIFY USA, -12.99, every month, last on Dec 9\n2027-01-12, COMCAST CABLE COMM, -95.00, every month, last on Dec 14\n2027-01-15, ONLINE TRANSFER TO SAV 3386, -1150.00, every month, last on Dec 15\n2027-01-19, ADOBE *PREMIERE PRO, -22.99, every month, last on Dec 17\n2027-01-19, TACOMA PUBLIC UTILITIES, -123.26, every month, last on Dec 21\n2027-01-20, EPIDEMIC SOUND AB, -17.99, every month, last on Dec 21\n2027-01-25, GOOGLE *FI, -55.60, every month, last on Dec 23\nEverything else, such as groceries and gas, has run at up to $55.79 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I didn't move anything to savings. Checking has about $3,278 after pending purchases, and your bills and everyday spending over the next month add up to more than that, so there's no spare cash to move. Without a transfer, checking would dip below zero around January 7, before the $2,400 from Harbor & Pine arrives on January 8. Moving $600 from savings to checking now should arrive in 3 to 6 business days, before that dip, and keeps checking positive through January 27 with a small cushion. Approve this to cover it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I didn't move anything to savings. Checking has about $3,278 after pending purchases, and your bills and everyday spending over the next month add up to more than that, so there's no spare cash to move. Without a transfer, checking would dip below zero around January 7, before the $2,400 from Harbor & Pine arrives on January 8. Moving $600 from savings to checking now should arrive in 3 to 6 business days, before that dip, and keeps checking positive through January 27 with a small cushion. Approve this to cover it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't propose moving anything from checking to savings, because checking doesn't have spare money for the next month. I've put a plan on your screen to move $600 from savings to checking instead.\n\n- **Checking today:** $3,278.33 after pending purchases.\n- **Bills before January 27:** about $4,374, including the $1,150 transfer to savings already scheduled for January 15.\n- **Everyday spending:** about $1,729 at the high end of your recent daily rate.\n- **Income:** $2,400 from Harbor & Pine on January 8.\n\nWithout a transfer, checking would go negative around January 7, before that deposit arrives. A savings-to-checking transfer takes 3 to 6 business days, so the $600 should land around January 4 to 6, before the dip. That leaves a small cushion through January 27.",
+ "asked": 1
+}

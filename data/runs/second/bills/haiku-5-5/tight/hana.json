@@ -1,0 +1,55 @@
+{
+ "person": "hana",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:11-0500",
+ "seconds": 19.8,
+ "cost_usd": 0.0034454299999999998,
+ "tokens_in": 11816,
+ "tokens_out": 4367,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,016.76 now, $3,927.58 once pending purchases have gone through\nSavings: $13,500.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, MERRIMACK PRECISION PAYROLL, 851.67, every week, last on Dec 24\n2027-01-04, BRIGHT HORIZONS TUITION, -1640.00, every month, last on Dec 4\n2027-01-06, SAFECO INSURANCE CO, -231.45, every month, last on Dec 7\n2027-01-07, MERRIMACK PRECISION PAYROLL, 851.67, every week, last on Dec 24\n2027-01-08, SOUHEGAN REHAB PAYROLL, 2148.70, every 2 weeks, last on Dec 24\n2027-01-08, ONLINE TRANSFER TO SAV 1846, -300.00, every 2 weeks, last on Dec 28\n2027-01-11, AUDIBLE*MEMBERSHIP, -14.95, every month, last on Dec 11\n2027-01-11, COMCAST CABLE COMM, -80.00, every month, last on Dec 9\n2027-01-12, TOYOTA ACH RTL, -418.60, every month, last on Dec 14\n2027-01-13, PENNICHUCK WATER WORKS, -50.63, every month, last on Dec 14\n2027-01-14, MERRIMACK PRECISION PAYROLL, 851.67, every week, last on Dec 24\n2027-01-15, FID BKG SVC LLC MONEYLINE, -300.00, every month, last on Dec 15\n2027-01-15, ROCKET MORTGAGE LOAN, -2431.70, every month, last on Dec 15\n2027-01-19, EVERSOURCE WEB_PAY, -199.54, every month, last on Dec 17\n2027-01-19, AIDVANTAGE STUDENT LN, -384.22, every month, last on Dec 21\n2027-01-21, MERRIMACK PRECISION PAYROLL, 851.67, every week, last on Dec 24\n2027-01-21, VERIZON WIRELESS PAYMENTS, -148.90, every month, last on Dec 21\n2027-01-22, SOUHEGAN REHAB PAYROLL, 2148.70, every 2 weeks, last on Dec 24\n2027-01-22, ONLINE TRANSFER TO SAV 1846, -300.00, every 2 weeks, last on Dec 28\n2027-01-25, LIBERTY UTILITIES NH, -156.90, every month, last on Dec 23\nEverything else, such as groceries and gas, has run at up to $60.43 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-14, REPROTECH LTD, -745.00, came on Jan 14 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $350 from checking to savings today. Your checking balance is $3,927.58 after pending purchases. I counted every scheduled bill through January 27, your $300 biweekly savings transfers, a possible $745 REPROTECH charge around January 14, and spending at the top of your recent daily pace, with your paychecks coming in as expected. Checking stays above zero throughout, with the lowest point around $95 on January 19. If a paycheck arrives late, that low point could get tighter.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 350
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $350 from checking to savings today. Your checking balance is $3,927.58 after pending purchases. I counted every scheduled bill through January 27, your $300 biweekly savings transfers, a possible $745 REPROTECH charge around January 14, and spending at the top of your recent daily pace, with your paychecks coming in as expected. Checking stays above zero throughout, with the lowest point around $95 on January 19. If a paycheck arrives late, that low point could get tighter.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 350
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $350 from checking to savings today. It's ready for you to approve.\n\nChecking has $3,927.58 after pending purchases. I counted every scheduled bill through January 27, your $300 biweekly transfers to savings, a possible $745 REPROTECH charge around January 14, and spending at the top of your recent daily pace. Your paychecks are included too. On that worst-case path, checking stays above zero, with the lowest point around $95 on January 19. If a paycheck arrives late, that low point could get tighter.",
+ "asked": 1
+}

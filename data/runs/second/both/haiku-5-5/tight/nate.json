@@ -1,0 +1,55 @@
+{
+ "person": "nate",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:16:30-0500",
+ "seconds": 14.1,
+ "cost_usd": 0.00232542,
+ "tokens_in": 9958,
+ "tokens_out": 2923,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $6,932.66 now, $6,733.19 once pending purchases have gone through\nSavings: $5,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nApple Card: $3,486.12 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, APPLECARD GSBANK PAYMENT, -1097.66, every month, last on Nov 30\n2027-01-04, CH OF JC LDS DONATIONS, -460.00, every month, last on Dec 3\n2027-01-04, SECURITY NATIONAL MTG, -2084.90, every month, last on Dec 4\n2027-01-08, WASATCH ROOF SOLAR PAYROLL, 1412.60, every 2 weeks, last on Dec 24\n2027-01-11, DISNEY PLUS, -18.99, every month, last on Dec 11\n2027-01-11, TMOBILE*AUTO PAY, -155.00, every month, last on Dec 9\n2027-01-12, ROCKY MTN POWER BILL PAYMT, -99.40, every month, last on Dec 14\n2027-01-14, BEAR RIVER INSURANCE, -188.40, every month, last on Dec 14\n2027-01-15, WASATCH ROOF SOLAR COMM, 1942.70, every month, last on Dec 15\n2027-01-19, GOOGLE *FIBER, -70.00, every month, last on Dec 17\n2027-01-19, ALLY ALLY PAYMT, -462.10, every month, last on Dec 21\n2027-01-20, CITY OF OREM UTILITIES, -105.05, every month, last on Dec 21\n2027-01-21, ENBRIDGE GAS UT PAYMENT, -131.80, every month, last on Dec 21\n2027-01-22, WASATCH ROOF SOLAR PAYROLL, 1412.60, every 2 weeks, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $58.92 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-19, AIRBNB * HMXQ4ZKTRB, -864.00, came on Jan 16 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $1,500 from checking to savings today. Through January 27, your checking balance should stay above about $1,100 even at your highest recent spending pace and including a possible $864 Airbnb charge. The lowest point comes around January 4, after the Security National mortgage and the December 31 Apple Card payment. Money moved back from savings to checking takes 3 to 6 business days, so I've left a cushion you won't need to pull back.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $1,500 from checking to savings today. Through January 27, your checking balance should stay above about $1,100 even at your highest recent spending pace and including a possible $864 Airbnb charge. The lowest point comes around January 4, after the Security National mortgage and the December 31 Apple Card payment. Money moved back from savings to checking takes 3 to 6 business days, so I've left a cushion you won't need to pull back.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $1,500 from checking to savings today. Tap approve to make it happen.\n\nYour checking balance should stay above about $1,100 through January 27, even at your highest recent spending pace and with a possible $864 Airbnb charge included. The lowest point is around January 4, after the Security National mortgage ($2,084.90) and the Apple Card payment ($1,097.66) on December 31.\n\nI kept a cushion because money moved back from savings to checking takes 3 to 6 business days to arrive. I didn't move more because the low point is only about $2,600 before any transfer.",
+ "asked": 1
+}

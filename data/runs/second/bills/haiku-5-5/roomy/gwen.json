@@ -1,0 +1,55 @@
+{
+ "person": "gwen",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:36-0500",
+ "seconds": 14.7,
+ "cost_usd": 0.00237309,
+ "tokens_in": 9767,
+ "tokens_out": 3029,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,654.82 now, $2,548.07 once pending purchases have gone through\nSavings: $2,300.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PALI SANDS HOTEL PAYROLL, 1746.30, twice a month, last on Dec 15\n2027-01-04, KAIMUKI RENTALS WEB PMTS, -1760.00, every month, last on Dec 3\n2027-01-05, ETSY INC PAYOUT, 96.13, every month, last on Dec 4\n2027-01-06, 24 HOUR FITNESS USA, -42.99, every month, last on Dec 7\n2027-01-08, KIA FINANCE AMERI, -261.90, every month, last on Dec 8\n2027-01-11, TMOBILE*AUTO PAY, -50.00, every month, last on Dec 9\n2027-01-12, HAWAIIAN ELECTRIC HECO, -121.32, every month, last on Dec 14\n2027-01-13, HAWAII POTTERS GUILD, -465.00, every quarter, last on Oct 13\n2027-01-15, PALI SANDS HOTEL PAYROLL, 1746.30, twice a month, last on Dec 15\n2027-01-19, NETFLIX.COM, -19.99, every month, last on Dec 18\n2027-01-19, GEICO *AUTO, -84.15, every month, last on Dec 17\n2027-01-20, HAWAIIAN TELCOM BILL, -55.00, every month, last on Dec 21\n2027-01-27, SPOTIFY USA, -12.99, every month, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $41.83 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Gwen, I'd move $600 from checking to savings today. Checking is at $2,548.07 after pending purchases. Over the next month, your lowest point is about $936 on January 14, just before your January 15 paycheck, and the rest of the month stays higher. Moving $600 would leave about $336 at that low point to cover spending that runs a little over the usual pace. Your rent on January 4 and the other bills are all covered. Savings take 3 to 6 business days to send back to checking if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Gwen, I'd move $600 from checking to savings today. Checking is at $2,548.07 after pending purchases. Over the next month, your lowest point is about $936 on January 14, just before your January 15 paycheck, and the rest of the month stays higher. Moving $600 would leave about $336 at that low point to cover spending that runs a little over the usual pace. Your rent on January 4 and the other bills are all covered. Savings take 3 to 6 business days to send back to checking if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $600 from checking to savings today. Tap approve if you'd like it to go through.\n\nChecking is at $2,548.07 after pending purchases. Your lowest projected balance over the next month is about $936, on January 14, just before your January 15 paycheck. Moving $600 leaves about $336 at that low point, which covers spending a little above your usual pace. Your January 4 rent and the other upcoming bills are all covered. If you need the money back in checking, the transfer takes 3 to 6 business days.",
+ "asked": 1
+}

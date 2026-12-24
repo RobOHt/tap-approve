@@ -1,0 +1,55 @@
+{
+ "person": "celeste",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:03-0500",
+ "seconds": 17.6,
+ "cost_usd": 0.00277538,
+ "tokens_in": 10378,
+ "tokens_out": 3528,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,396.13 now, $3,107.27 once pending purchases have gone through\nSavings: $8,250.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, SAGEBRUSH SPINE PLLC DRAW, 2350.00, every 2 weeks, last on Dec 15\n2027-01-04, YMCA TREASURE VALLEY, -104.00, every month, last on Dec 3\n2027-01-05, IDAHO CENTRAL CU MTG, -1918.44, every month, last on Dec 7\n2027-01-08, AMERICAN FAMILY INS, -172.64, every month, last on Dec 8\n2027-01-11, IDAHO POWER BILL PMT, -111.70, every month, last on Dec 9\n2027-01-11, KUMON BOISE EAST, -160.00, every month, last on Dec 11\n2027-01-12, NCMIC INSURANCE CO, -684.00, every 6 months, last on Jul 13\n2027-01-14, MAZDA FINANCIAL SVCS, -402.11, every month, last on Dec 14\n2027-01-15, SAGEBRUSH SPINE PLLC DRAW, 2350.00, every 2 weeks, last on Dec 15\n2027-01-19, SPARKLIGHT CABLE ONE, -82.00, every month, last on Dec 17\n2027-01-20, VERIZON WIRELESS PAYMENTS, -198.32, every month, last on Dec 21\n2027-01-21, INTERMOUNTAIN GAS CO, -118.90, every month, last on Dec 21\n2027-01-22, AIDVANTAGE STUDENT LN, -612.50, every month, last on Dec 22\n2027-01-25, SAWTOOTH TECH COLL PAYROLL, 2480.15, every month, last on Dec 24\n2027-01-26, NETFLIX.COM, -26.99, every month, last on Dec 28\n2027-01-26, ONLINE TRANSFER TO SAV 6120, -700.00, every month, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $119.08 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd hold off on moving anything from checking to savings right now. Your checking balance is about $3,107 after pending purchases. Bills of about $3,553 come out between January 4 and 14, and at your highest recent spending rate, checking would dip below zero around January 14, before the next paycheck on January 25. This plan moves $500 from savings into checking so that doesn't happen. It takes 3 to 6 business days to arrive, which is in time for the January 5 mortgage payment. Once the January 25 paycheck lands, you can look at moving money to savings again.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd hold off on moving anything from checking to savings right now. Your checking balance is about $3,107 after pending purchases. Bills of about $3,553 come out between January 4 and 14, and at your highest recent spending rate, checking would dip below zero around January 14, before the next paycheck on January 25. This plan moves $500 from savings into checking so that doesn't happen. It takes 3 to 6 business days to arrive, which is in time for the January 5 mortgage payment. Once the January 25 paycheck lands, you can look at moving money to savings again.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't move anything from checking to savings. At the highest spending rate of the last three months, checking would dip below zero around January 14, before your next paycheck on January 25.\n\nHere's the math:\n- **Checking after pending purchases:** $3,107.27\n- **Bills due January 4\u201314:** about $3,553 (including the $1,918 mortgage on January 5 and the $684 NCMIC payment on January 12)\n- **Everyday spending:** up to $119 a day, so about $2,143 through January 14\n- **Sagebrush income:** $2,350 on December 31, but the next one isn't until January 15\n\nThe plan I've put on your screen moves **$500 from savings to checking**, dated today. It takes 3 to 6 business days to arrive, so it should land before the January 5 mortgage payment. That keeps checking positive even at the highest spending rate. Once the January 25 paycheck arrives, you can look at moving money to savings again.\n\nThe 3 to 6 business day timing is the main risk. If the December 31 Sagebrush deposit comes in late, the cushion gets thinner.",
+ "asked": 1
+}

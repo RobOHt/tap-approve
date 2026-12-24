@@ -1,0 +1,55 @@
+{
+ "person": "jolene",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:17:02-0500",
+ "seconds": 18.9,
+ "cost_usd": 0.0030504899999999995,
+ "tokens_in": 10973,
+ "tokens_out": 3966,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,027.90 now, $2,978.68 once pending purchases have gone through\nSavings: $1,900.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-04, HAMBURG FARMS APTS WEB PMTS, -985.00, every month, last on Dec 3\n2027-01-06, CHECK 1150, -610.00, every month, last on Dec 8\n2027-01-08, BLUEGRASS EQUINE HOSP PAYROLL, 1389.82, every 2 weeks, last on Dec 24\n2027-01-11, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-11, CHARTER SPECTRUM, -60.00, every month, last on Dec 11\n2027-01-12, KENTUCKY FARM BUREAU, -119.60, every month, last on Dec 14\n2027-01-13, SPOTIFY USA, -12.99, every month, last on Dec 14\n2027-01-14, KU UTILITIES BILL PMT, -116.71, every month, last on Dec 14\n2027-01-15, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\n2027-01-19, ATT* BILL PAYMENT, -68.00, every month, last on Dec 21\n2027-01-19, CHRYSLER CAPITAL PMT, -438.90, every month, last on Dec 16\n2027-01-20, SMARTPAK EQUINE, -86.50, every month, last on Dec 21\n2027-01-21, NELNET STUDENT LOAN, -146.20, every month, last on Dec 21\n2027-01-22, BLUEGRASS EQUINE HOSP PAYROLL, 1389.82, every 2 weeks, last on Dec 24\n2027-01-25, BACKSTRETCH TAVERN PAYROLL, 175.34, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $50.09 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $600 from checking to savings today. Your checking balance is $2,978.68 after pending purchases. Over the next month, the bills due through January 27 total $2,643.90, and everyday spending could run up to about $1,503 (30 days at $50.09). Your expected paychecks, about $3,481, are counted in the forecast. With this move, your lowest projected checking balance is about $448, around January 21, so you stay above zero. That cushion protects you if a paycheck arrives late. Moving money back from savings to checking takes 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $600 from checking to savings today. Your checking balance is $2,978.68 after pending purchases. Over the next month, the bills due through January 27 total $2,643.90, and everyday spending could run up to about $1,503 (30 days at $50.09). Your expected paychecks, about $3,481, are counted in the forecast. With this move, your lowest projected checking balance is about $448, around January 21, so you stay above zero. That cushion protects you if a paycheck arrives late. Moving money back from savings to checking takes 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $600 from checking to savings today. Tap approve if you're happy with it.\n\nYour checking balance is $2,978.68 after pending purchases. Over the next month I counted:\n\n- **Bills due through January 27:** $2,643.90\n- **Everyday spending:** up to about $1,503 (30 days at $50.09)\n- **Expected paychecks:** about $3,481, which I included in the forecast\n\nAfter the $600 move, your lowest projected checking balance is about $448, around January 21, so you stay above zero. That cushion covers you if a paycheck arrives late. If you move money back from savings later, it takes 3 to 6 business days to reach checking.",
+ "asked": 1
+}

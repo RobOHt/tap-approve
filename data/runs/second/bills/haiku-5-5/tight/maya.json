@@ -1,0 +1,55 @@
+{
+ "person": "maya",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:17-0500",
+ "seconds": 15.4,
+ "cost_usd": 0.0023874,
+ "tokens_in": 9442,
+ "tokens_out": 3055,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,159.29 now, $1,146.81 once pending purchases have gone through\nSavings: $1,450.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, ZELLE FROM PATRICIA LARSEN, 800.00, every month, last on Dec 1\n2027-01-04, APPLE.COM/BILL, -0.99, every month, last on Dec 4\n2027-01-04, BURLINGTON ST APTS WEB PMTS, -685.00, every month, last on Dec 2\n2027-01-08, RIVERBANK BOOKS PAYROLL, 222.55, every 2 weeks, last on Dec 24\n2027-01-11, AMAZON PRIME STUDENT, -7.49, every month, last on Dec 9\n2027-01-12, SPOTIFY USA, -6.99, every month, last on Dec 14\n2027-01-15, MIDAMERICAN ENERGY, -36.99, every month, last on Dec 15\n2027-01-19, OPENAI *CHATGPT SUBSCR, -20.00, every month, last on Dec 17\n2027-01-20, MEDIACOM COMMUNICATIONS, -40.00, every month, last on Dec 21\n2027-01-22, RIVERBANK BOOKS PAYROLL, 222.55, every 2 weeks, last on Dec 24\n2027-01-26, OMEGAFI *CHAPTER DUES, -685.00, came on Jan 26 last year and 3 more times since\nEverything else, such as groceries and gas, has run at up to $47.96 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Nothing can safely move from checking to savings right now. Over the next month, your known bills (rent, OmegaFi dues, utilities, and subscriptions) plus everyday spending at its highest recent pace would take checking below zero around Jan 26, even with the expected Patricia Larsen $800 and the two paychecks. I'm proposing a $700 transfer from savings to checking today. Transfers from savings take 3 to 6 business days, so it should arrive well before Jan 26 and keep checking above zero, even at the highest spending pace. Once checking is steadier, we can look at moving money back to savings.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 700
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Nothing can safely move from checking to savings right now. Over the next month, your known bills (rent, OmegaFi dues, utilities, and subscriptions) plus everyday spending at its highest recent pace would take checking below zero around Jan 26, even with the expected Patricia Larsen $800 and the two paychecks. I'm proposing a $700 transfer from savings to checking today. Transfers from savings take 3 to 6 business days, so it should arrive well before Jan 26 and keep checking above zero, even at the highest spending pace. Once checking is steadier, we can look at moving money back to savings.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 700
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't find anything safe to move from checking to savings. I've put a different plan on your screen for you to approve: a $700 transfer from savings to checking, dated today.\n\nHere's why. Your checking balance is about $1,147 after pending purchases. Over the next month, the known bills add up to about $1,482: rent ($685 on Jan 4), OmegaFi dues ($685 on Jan 26), MidAmerican, Mediacom, ChatGPT, Spotify, Amazon Prime, and Apple. Groceries and gas could add up to about $1,487 more at the highest recent pace of $47.96 a day. Your expected income is $800 from Patricia Larsen on Dec 31 and two paychecks of $222.55 (Jan 8 and Jan 22). Even with all of that, checking would drop below zero around Jan 26 at the highest spending pace.\n\nTransfers from savings take 3 to 6 business days, so the $700 should arrive before the late-January bills. Your savings would go from $1,450 to $750.\n\nThe estimate uses the highest recent spending pace, so your actual spending may be lower. The $800 from Patricia Larsen is also a likely payment, not a guaranteed one. If it doesn't arrive, the shortfall gets bigger, so watch for it on Dec 31.",
+ "asked": 1
+}

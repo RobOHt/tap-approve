@@ -1,0 +1,73 @@
+{
+ "person": "maya",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:17:08-0500",
+ "seconds": 19.5,
+ "cost_usd": 0.0030897100000000003,
+ "tokens_in": 16156,
+ "tokens_out": 3956,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,159.29 now, $2,146.81 once pending purchases have gone through\nSavings: $1,450.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, ZELLE FROM PATRICIA LARSEN, 800.00, every month, last on Dec 1\n2027-01-04, APPLE.COM/BILL, -0.99, every month, last on Dec 4\n2027-01-04, BURLINGTON ST APTS WEB PMTS, -685.00, every month, last on Dec 2\n2027-01-08, RIVERBANK BOOKS PAYROLL, 222.55, every 2 weeks, last on Dec 24\n2027-01-11, AMAZON PRIME STUDENT, -7.49, every month, last on Dec 9\n2027-01-12, SPOTIFY USA, -6.99, every month, last on Dec 14\n2027-01-15, MIDAMERICAN ENERGY, -36.99, every month, last on Dec 15\n2027-01-19, OPENAI *CHATGPT SUBSCR, -20.00, every month, last on Dec 17\n2027-01-20, MEDIACOM COMMUNICATIONS, -40.00, every month, last on Dec 21\n2027-01-22, RIVERBANK BOOKS PAYROLL, 222.55, every 2 weeks, last on Dec 24\n2027-01-26, OMEGAFI *CHAPTER DUES, -685.00, came on Jan 26 last year and 3 more times since\nEverything else, such as groceries and gas, has run at up to $47.96 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Maya, I'd move $300 from checking to savings today. Your checking balance is $2,146.81 after pending purchases. Over the next month, about $1,482 in bills goes out (including $685 for OmegaFi on Jan 26 and $685 rent on Jan 4). About $1,245 comes in: $800 from Patricia Larsen and two $222.55 paychecks. Even if you spend the full daily pace of $47.96 every day, checking should stay above zero, ending around $122 after this move. The cushion is thin, and it depends on Patricia's $800 arriving. If it doesn't, checking would run short before late January, so I'd keep the rest where it is.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 300
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $170.65 on January 27, counting $47.96 a day for everyday spending. By then there is OMEGAFI *CHAPTER DUES for $685.00 on January 26 (came on Jan 26 last year and 3 more times since) and BURLINGTON ST APTS WEB PMTS for $685.00 on January 4 (every month, last on Dec 2). Change the plan so that at least $335.72, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Maya, I'd move $130 from checking to savings today. Your checking balance is $2,146.81 after pending purchases. Over the next month, about $1,482 in bills goes out, including $685 rent on Jan 4 and $685 for OmegaFi on Jan 26. About $1,245 comes in: $800 from Patricia Larsen and two $222.55 paychecks. This keeps at least $336 in checking every day, even if you spend the full daily pace of $47.96. Your checking balance depends on Patricia's $800 arriving. If it doesn't, checking would run short before late January, so keep the rest where it is.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 130
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Maya, I'd move $130 from checking to savings today. Your checking balance is $2,146.81 after pending purchases. Over the next month, about $1,482 in bills goes out, including $685 rent on Jan 4 and $685 for OmegaFi on Jan 26. About $1,245 comes in: $800 from Patricia Larsen and two $222.55 paychecks. This keeps at least $336 in checking every day, even if you spend the full daily pace of $47.96. Your checking balance depends on Patricia's $800 arriving. If it doesn't, checking would run short before late January, so keep the rest where it is.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 130
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $170.65 on January 27, counting $47.96 a day for everyday spending. By then there is OMEGAFI *CHAPTER DUES for $685.00 on January 26 (came on Jan 26 last year and 3 more times since) and BURLINGTON ST APTS WEB PMTS for $685.00 on January 4 (every month, last on Dec 2). Change the plan so that at least $335.72, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $130 from checking to savings today. Tap approve if you want it to go through.\n\nHere's the math behind it:\n- Checking has $2,146.81 after pending purchases.\n- Over the next month, about $1,482 in bills goes out. That includes $685 rent on Jan 4 and $685 for OmegaFi on Jan 26.\n- About $1,245 comes in: $800 from Patricia Larsen and two paychecks of $222.55.\n- Even if you spend at the full daily pace of $47.96, checking should keep at least $336 through Jan 27.\n\nI kept the move small because the cushion depends on Patricia's $800 arriving. Without it, checking would run short before the Jan 26 OmegaFi payment, so I'd leave the rest where it is.",
+ "asked": 1
+}

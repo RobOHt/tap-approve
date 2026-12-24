@@ -1,0 +1,55 @@
+{
+ "person": "paige",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:16:42-0500",
+ "seconds": 22.9,
+ "cost_usd": 0.00376853,
+ "tokens_in": 12228,
+ "tokens_out": 4970,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,568.82 now, $2,390.20 once pending purchases have gone through\nSavings: $9,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, CONSTITUTION MUTUAL PAYROLL, 2424.15, twice a month, last on Dec 15\n2027-01-04, YWCA HARTFORD AFTERSCHOOL, -115.00, every week, last on Dec 28\n2027-01-04, NEWREZ-SHELLPOIN ACH PMT, -2148.92, every month, last on Dec 4\n2027-01-06, ORANGETHEORY FITNESS, -109.00, every month, last on Dec 7\n2027-01-08, THE METRO DISTRICT MDC, -65.49, every month, last on Dec 8\n2027-01-11, YWCA HARTFORD AFTERSCHOOL, -115.00, every week, last on Dec 28\n2027-01-12, TRAVELERS PERS INS, -158.30, every month, last on Dec 14\n2027-01-12, CAMP BIRCH COVE, -1450.00, came on Jan 12 last year and 2 more times since\n2027-01-14, DISNEY PLUS, -18.99, every month, last on Dec 14\n2027-01-15, CONSTITUTION MUTUAL PAYROLL, 2424.15, twice a month, last on Dec 15\n2027-01-15, ZELLE FROM MARTIN BRANDT, 1400.00, every month, last on Dec 17\n2027-01-15, EVERSOURCE WEB_PAY, -174.41, every month, last on Dec 15\n2027-01-19, YWCA HARTFORD AFTERSCHOOL, -115.00, every week, last on Dec 28\n2027-01-19, VERIZON WIRELESS PAYMENTS, -164.11, every month, last on Dec 21\n2027-01-19, ONLINE TRANSFER TO SAV 9920, -500.00, every month, last on Dec 21\n2027-01-20, VW CREDIT INC, -389.47, every month, last on Dec 21\n2027-01-22, CT NATURAL GAS CNG, -163.40, every month, last on Dec 22\n2027-01-25, COMCAST CABLE COMM, -89.99, every month, last on Dec 28\n2027-01-25, YWCA HARTFORD AFTERSCHOOL, -115.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $43.71 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-04, APPLE STORE #R287, -1299.00, came on Jan 2 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I can't safely move money from checking to savings right now. Checking is projected to dip below zero around January 12, when Camp Birch Cove ($1,450) and Travelers insurance ($158.30) come out, before your next paycheck on January 15. I'm proposing a $1,600 transfer from savings to checking instead. Transfers from savings take 3 to 6 business days, so it should arrive before January 12, and that also covers a possible $1,299 Apple Store charge. Nothing moves from checking to savings in this plan. Your regular $500 transfer to savings on January 19 stays as scheduled.",
+    "moves": [
+     {
+      "date": "2026-12-29",
+      "from": "savings",
+      "to": "checking",
+      "amount": 1600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I can't safely move money from checking to savings right now. Checking is projected to dip below zero around January 12, when Camp Birch Cove ($1,450) and Travelers insurance ($158.30) come out, before your next paycheck on January 15. I'm proposing a $1,600 transfer from savings to checking instead. Transfers from savings take 3 to 6 business days, so it should arrive before January 12, and that also covers a possible $1,299 Apple Store charge. Nothing moves from checking to savings in this plan. Your regular $500 transfer to savings on January 19 stays as scheduled.",
+  "moves": [
+   {
+    "date": "2026-12-29",
+    "from": "savings",
+    "to": "checking",
+    "amount": 1600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't move anything from checking to savings, because checking runs short before your next paycheck. I've put a plan on your screen to move $1,600 from savings into checking instead. Tap approve if you want it.\n\n- **The problem:** Around January 12, Camp Birch Cove ($1,450) and Travelers insurance ($158.30) come out. Your next paycheck is January 15. By then, checking would be about $3 below zero even without any Apple Store charge. With a possible $1,299 Apple Store purchase, it would be about $1,300 short.\n- **The fix:** Transfers from savings take 3 to 6 business days, so a transfer dated December 29 should arrive before January 12. The $1,600 covers the Apple charge and leaves a small cushion.\n- **What stays the same:** Your regular $500 transfer to savings on January 19 is still scheduled.\n\nThese estimates use your average daily spending of up to $43.71 and the bills the bank expects. If the Apple Store charge doesn't happen, you'll have more room.",
+ "asked": 1
+}

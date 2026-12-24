@@ -1,0 +1,55 @@
+{
+ "person": "yolanda",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:17:17-0500",
+ "seconds": 20.2,
+ "cost_usd": 0.0033548,
+ "tokens_in": 11449,
+ "tokens_out": 4396,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,595.25 now, $2,561.71 once pending purchases have gone through\nSavings: $2,750.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2026-12-31, ZELLE FROM DANIELA REYES, 600.00, every month, last on Dec 2\n2027-01-05, CHUZE FITNESS, -24.99, every month, last on Dec 7\n2027-01-06, NETFLIX.COM, -19.99, every month, last on Dec 7\n2027-01-07, MERCURY INSURANCE SVCS, -203.15, every month, last on Dec 7\n2027-01-08, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-08, BURRTEC WASTE IND, -41.30, every month, last on Dec 8\n2027-01-11, WEST VALLEY WATER DIST, -71.48, every month, last on Dec 11\n2027-01-12, LAKEVIEW LN SRV MTG PYMT, -1842.16, every month, last on Dec 14\n2027-01-14, ARROWHEAD IMAGING MED GRP, -436.10, came on Jan 14 last year and 2 more times since\n2027-01-15, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-15, SPECTRUM 855-707-7328 CA, -85.00, every month, last on Dec 15\n2027-01-19, SO CAL EDISON CO BILL PAYMT, -171.50, every month, last on Dec 21\n2027-01-20, SOCALGAS PAID SCGC, -43.49, every month, last on Dec 21\n2027-01-22, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-22, KIA FINANCE AMERI, -372.88, every month, last on Dec 22\n2027-01-25, METRO BY T-MOBILE, -120.00, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $63.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $500 from checking to savings today. Checking has $2,561.71 after pending purchases, and over the next month about $3,430 in bills goes out. Your payroll deposits (about $3,660) cover that, but the lowest balance in my worst-case projection, with spending at your highest recent pace and without the $600 Zelle from Daniela, is about $112 on January 14, before your January 15 paycheck lands. That leaves checking safe even if the Zelle doesn't arrive. Savings can send money back, but it takes 3 to 6 business days, so I've kept the amount conservative.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $500 from checking to savings today. Checking has $2,561.71 after pending purchases, and over the next month about $3,430 in bills goes out. Your payroll deposits (about $3,660) cover that, but the lowest balance in my worst-case projection, with spending at your highest recent pace and without the $600 Zelle from Daniela, is about $112 on January 14, before your January 15 paycheck lands. That leaves checking safe even if the Zelle doesn't arrive. Savings can send money back, but it takes 3 to 6 business days, so I've kept the amount conservative.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $500 from checking to savings today. Tap approve if you want it to go through.\n\n- **Checking today:** $2,561.71 after pending purchases.\n- **Bills due through January 27:** about $3,430.\n- **Paychecks due in that window:** about $3,660 in weekly payroll, plus a $600 Zelle from Daniela that the bank lists as likely but not certain.\n- **Lowest projected balance:** about $112 on January 14, before your January 15 paycheck. That assumes your highest recent spending pace and no Zelle, so checking stays above zero even in that case.\n\nI kept the amount conservative because moving money back from savings takes 3 to 6 business days.",
+ "asked": 1
+}

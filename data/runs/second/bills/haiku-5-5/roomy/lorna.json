@@ -1,0 +1,55 @@
+{
+ "person": "lorna",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:46-0500",
+ "seconds": 20.0,
+ "cost_usd": 0.0031027800000000003,
+ "tokens_in": 10926,
+ "tokens_out": 4051,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,740.26 now, $3,660.77 once pending purchases have gone through\nSavings: $4,300.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-06, FOURTH CREEK DENTAL PAYROLL, 1853.47, every 2 weeks, last on Dec 23\n2027-01-07, ONLINE TRANSFER TO SAV 1175, -200.00, every month, last on Dec 7\n2027-01-08, TN FARMERS INSURANCE, -169.80, every month, last on Dec 8\n2027-01-11, VERIZON WIRELESS PAYMENTS, -96.40, every month, last on Dec 11\n2027-01-11, KNOXVILLE TVA EMP CU MTG, -1042.75, every month, last on Dec 10\n2027-01-14, NETFLIX.COM, -19.99, every month, last on Dec 14\n2027-01-15, KUB UTILITY PMT, -271.52, every month, last on Dec 15\n2027-01-19, PLANET FIT CLUB FEES, -15.00, every month, last on Dec 18\n2027-01-19, CHEWY.COM, -83.15, every month, last on Dec 17\n2027-01-19, HYUNDAI MOTOR FINANCE, -362.15, every month, last on Dec 21\n2027-01-20, FOURTH CREEK DENTAL PAYROLL, 1853.47, every 2 weeks, last on Dec 23\n2027-01-22, CARECREDIT SYNCB, -118.00, every month, last on Dec 22\n2027-01-25, NELNET STUDENT LOAN, -162.30, every month, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $59.11 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-12, NATIONWIDE PET INSURANCE, -1068.00, came on Jan 12 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $600 from checking to savings today. Over the next month, your checking balance is expected to dip lowest around Jan 19 (about $826 in the worst case, before this move), just before your next paycheck on Jan 20. Your bills, the Jan 12 pet insurance charge (possibly $1,068), and about $59 a day of everyday spending are all included in that estimate. Moving $600 leaves roughly $225 as a cushion at the low point. Savings transfers take 3 to 6 business days to arrive.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $600 from checking to savings today. Over the next month, your checking balance is expected to dip lowest around Jan 19 (about $826 in the worst case, before this move), just before your next paycheck on Jan 20. Your bills, the Jan 12 pet insurance charge (possibly $1,068), and about $59 a day of everyday spending are all included in that estimate. Moving $600 leaves roughly $225 as a cushion at the low point. Savings transfers take 3 to 6 business days to arrive.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $600 from checking to savings today. Tap approve to make it happen.\n\nYour checking balance is the tight point. It's expected to bottom out around Jan 19, at about $826 in the worst case before this move, just before your paycheck on Jan 20. That estimate includes your upcoming bills, a possible $1,068 pet insurance charge on Jan 12, and everyday spending at up to $59 a day. After the $600 move, the low point is about $225. Savings transfers take 3 to 6 business days to arrive.",
+ "asked": 1
+}

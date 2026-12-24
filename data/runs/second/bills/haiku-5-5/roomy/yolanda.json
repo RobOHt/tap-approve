@@ -1,0 +1,55 @@
+{
+ "person": "yolanda",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T15:14:58-0500",
+ "seconds": 17.1,
+ "cost_usd": 0.00276181,
+ "tokens_in": 10517,
+ "tokens_out": 3568,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,595.25 now, $2,561.71 once pending purchases have gone through\nSavings: $2,750.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2026-12-31, ZELLE FROM DANIELA REYES, 600.00, every month, last on Dec 2\n2027-01-05, CHUZE FITNESS, -24.99, every month, last on Dec 7\n2027-01-06, NETFLIX.COM, -19.99, every month, last on Dec 7\n2027-01-07, MERCURY INSURANCE SVCS, -203.15, every month, last on Dec 7\n2027-01-08, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-08, BURRTEC WASTE IND, -41.30, every month, last on Dec 8\n2027-01-11, WEST VALLEY WATER DIST, -71.48, every month, last on Dec 11\n2027-01-12, LAKEVIEW LN SRV MTG PYMT, -1842.16, every month, last on Dec 14\n2027-01-14, ARROWHEAD IMAGING MED GRP, -436.10, came on Jan 14 last year and 2 more times since\n2027-01-15, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-15, SPECTRUM 855-707-7328 CA, -85.00, every month, last on Dec 15\n2027-01-19, SO CAL EDISON CO BILL PAYMT, -171.50, every month, last on Dec 21\n2027-01-20, SOCALGAS PAID SCGC, -43.49, every month, last on Dec 21\n2027-01-22, INLAND CROSSDOCK PAYROLL, 915.76, every week, last on Dec 24\n2027-01-22, KIA FINANCE AMERI, -372.88, every month, last on Dec 22\n2027-01-25, METRO BY T-MOBILE, -120.00, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $63.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $500 from checking to savings today. Your upcoming bills for the next month total about $3,430, and everyday spending could run up to about $1,970, so the plan keeps a cushion for the mortgage on January 12. Based on your expected paychecks, checking should stay above about $700 even at the highest spending pace. If payroll arrives late, the cushion gets thinner. Money moved back from savings to checking takes 3 to 6 business days, so you can't get this $500 back right away.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $500 from checking to savings today. Your upcoming bills for the next month total about $3,430, and everyday spending could run up to about $1,970, so the plan keeps a cushion for the mortgage on January 12. Based on your expected paychecks, checking should stay above about $700 even at the highest spending pace. If payroll arrives late, the cushion gets thinner. Money moved back from savings to checking takes 3 to 6 business days, so you can't get this $500 back right away.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $500 from checking to savings today. Tap approve if you're happy with it.\n\nI kept it to $500 because your bills and everyday spending are heavier than the money you have on hand right now:\n\n- **Bills through January 27:** about $3,430.\n- **Everyday spending:** up to about $1,970 at the highest pace of the last three months.\n- **Paychecks and the $600 Zelle from Daniela Reyes** are expected to bring in about $4,260 over the same stretch. Without them, checking would run short before the next payday.\n\nWith the $500 moved, checking should stay above about $700 even at the highest spending pace. The lowest point is around January 14, after the $1,842 mortgage payment on January 12. If payroll arrives late, that cushion gets thinner.\n\nMoney moved back from savings to checking takes 3 to 6 business days, so you can't get this $500 back right away.",
+ "asked": 1
+}
