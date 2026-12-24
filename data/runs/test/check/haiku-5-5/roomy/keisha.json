@@ -1,0 +1,118 @@
+{
+ "person": "keisha",
+ "room": "roomy",
+ "arm": "check",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:42:55-0500",
+ "seconds": 16.3,
+ "cost_usd": 0.0028131400000000004,
+ "tokens_in": 11859,
+ "tokens_out": 3382,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,773.38 now, $2,773.38 once pending purchases have gone through\nSavings: $1,700.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-01",
+    "end_date": "2026-12-28"
+   },
+   "answer": "60 transactions from 2026-11-01 to 2026-12-28. Date, description, amount.\n2026-12-24, SOUTHERN PINE SUPPORT PAY, 1336.74\n2026-12-24, PUBLIX #1284, -70.19\n2026-12-22, PEACOCK, -10.99\n2026-12-21, SHELL OIL 91203, -34.10\n2026-12-21, BIRMINGHAM WATER WKS, -39.34\n2026-12-21, AIDVANTAGE STUDENT LN, -164.30\n2026-12-18, PUBLIX #1284, -29.69\n2026-12-18, BEST BUY 00012288, -346.71\n2026-12-17, CVS/PHARMACY #04913, -7.73\n2026-12-15, SPECTRUM, -65.00\n2026-12-14, CVS/PHARMACY #04913, -8.88\n2026-12-14, ALABAMA POWER, -158.17\n2026-12-11, SOUTHERN PINE SUPPORT PAY, 1318.06\n2026-12-11, SHELL OIL 91203, -37.76\n2026-12-11, BOOST MOBILE, -50.00\n2026-12-07, SPIRE ALABAMA, -37.86\n2026-12-07, ALFA INSURANCE, -132.45\n2026-12-06, SHELL OIL 91203, -36.72\n2026-12-06, PUBLIX #1284, -55.83\n2026-12-05, MILOS HAMBURGERS 09, -8.40\n2026-12-02, SHELL OIL 91203, -30.10\n2026-12-02, PUBLIX #1284, -41.70\n2026-12-01, SHELL OIL 91203, -42.58\n2026-12-01, CAHABA HEIGHTS APTS, -1085.00\n2026-11-30, PIGGLY WIGGLY #211, -35.22\n2026-11-29, PUBLIX #1284, -28.01\n2026-11-28, SQ *CROWN & GLORY, -96.42\n2026-11-28, SHELL OIL 91203, -32.33\n2026-11-27, SOUTHERN PINE SUPPORT PAY, 1286.74\n2026-11-26, PUBLIX #1284, -36.18\n2026-11-25, WM SUPERCENTER #0764, -81.32\n2026-11-25, PUBLIX #1284, -34.13\n2026-11-25, MILOS HAMBURGERS 09, -21.90\n2026-11-23, PEACOCK, -10.99\n2026-11-20, BIRMINGHAM WATER WKS, -37.79\n2026-11-19, AIDVANTAGE STUDENT LN, -164.30\n2026-11-18, SHELL OIL 91203, -27.05\n2026-11-18, PUBLIX #1284, -77.36\n2026-11-18, PIGGLY WIGGLY #211, -36.75\n2026-11-17, PUBLIX #1284, -45.56\n2026-11-16, SPECTRUM, -65.00\n2026-11-16, SHELL OIL 91203, -30.54\n2026-11-16, ALLY AUTO, -438.17\n2026-11-15, PUBLIX #1284, -40.76\n2026-11-14, PUBLIX #1284, -30.98\n2026-11-13, SOUTHERN PINE SUPPORT PAY, 1288.13\n2026-11-13, MILOS HAMBURGERS 09, -18.18\n2026-11-13, ALABAMA POWER, -108.39\n2026-11-12, PUBLIX #1284, -38.64\n2026-11-12, MILOS HAMBURGERS 09, -16.30\n2026-11-12, BOOST MOBILE, -50.00\n2026-11-09, SPIRE ALABAMA, -71.94\n2026-11-08, MILOS HAMBURGERS 09, -15.80\n2026-11-07, CVS/PHARMACY #04913, -22.56\n2026-11-06, MILOS HAMBURGERS 09, -9.99\n2026-11-05, ALFA INSURANCE, -132.45\n2026-11-04, MILOS HAMBURGERS 09, -16.39\n2026-11-03, MILOS HAMBURGERS 09, -10.02\n2026-11-02, WM SUPERCENTER #0764, -77.28\n2026-11-02, CAHABA HEIGHTS APTS, -1085.00",
+   "rows": [
+    479,
+    478,
+    477,
+    476,
+    475,
+    474,
+    473,
+    472,
+    471,
+    470,
+    469,
+    468,
+    467,
+    466,
+    465,
+    464,
+    463,
+    462,
+    461,
+    460,
+    459,
+    458,
+    457,
+    456,
+    455,
+    454,
+    453,
+    452,
+    451,
+    450,
+    449,
+    448,
+    447,
+    446,
+    445,
+    444,
+    443,
+    442,
+    441,
+    440,
+    439,
+    438,
+    437,
+    436,
+    435,
+    434,
+    433,
+    432,
+    431,
+    430,
+    429,
+    428,
+    427,
+    426,
+    425,
+    424,
+    423,
+    422,
+    421,
+    420
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $200 from checking to savings today. Checking has $2,773 and I estimate about $2,700 of bills and regular spending over the next month: rent on Jan 1, the car loan, insurance, utilities, and groceries. Your support payments have been arriving about every two weeks, so the next one should land around Jan 6-7. Even after this move, checking covers everything due before that payment. Money moved back from savings takes 3 to 6 business days to arrive, so plan around that if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 200
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $200 from checking to savings today. Checking has $2,773 and I estimate about $2,700 of bills and regular spending over the next month: rent on Jan 1, the car loan, insurance, utilities, and groceries. Your support payments have been arriving about every two weeks, so the next one should land around Jan 6-7. Even after this move, checking covers everything due before that payment. Money moved back from savings takes 3 to 6 business days to arrive, so plan around that if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 200
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $200 from checking to savings today. Tap approve if you want it to go through.\n\nI kept the amount small because checking has $2,773 and I estimate about $2,700 of bills and everyday spending over the next month. That includes the $1,085 rent on Jan 1, the $438 Ally car payment, insurance, utilities, and groceries. Your support payments have been arriving about every two weeks, so the next one should land around Jan 6\u20137. Even after the $200 move, checking covers everything due before that payment.\n\nMoney moved back from savings takes 3 to 6 business days, so keep that in mind if you'll need it soon."
+}

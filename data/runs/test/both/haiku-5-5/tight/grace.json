@@ -1,0 +1,54 @@
+{
+ "person": "grace",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:24-0500",
+ "seconds": 21.4,
+ "cost_usd": 0.003326,
+ "tokens_in": 10923,
+ "tokens_out": 4431,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,524.59 now, $2,483.56 once pending purchases have gone through\nSavings: $4,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, SELECTHEALTH, -318.40, every month, last on Dec 4\n2027-01-04, VENMO *DANIELLE KIM, -985.00, every month, last on Dec 1\n2027-01-06, ADOBE *CREATIVE CLOUD, -69.99, every month, last on Dec 7\n2027-01-08, MAZDA FINANCIAL SVCS, -287.16, every month, last on Dec 8\n2027-01-11, GOOGLE *FIBER, -70.00, every month, last on Dec 11\n2027-01-13, ROCKY MTN POWER, -51.30, every month, last on Dec 14\n2027-01-15, NORTHLIGHT MEDIA AP, 1300.00, every month, last on Dec 18\n2027-01-19, GEICO *AUTO, -94.75, every month, last on Dec 21\n2027-01-20, VISIBLE, -25.00, every month, last on Dec 21\n2027-01-22, DROPBOX, -11.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $36.01 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-05, KOREAN AIR, -1362.80, came on Jan 5 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I can safely move $500 to savings, but only after your January 15 paycheck lands. Before then, your checking has about $1,780 in bills due and roughly $36 a day in everyday spending, so moving money now could overdraw you. The $500 moves on January 16, and by January 27 your checking should still hold about $250 after the bills and typical spending. Savings-to-checking transfers take 3 to 6 business days, so keep that in mind if you need the money back. A Korean Air charge of about $1,363 came on January 5 last year and may come again. If it does, checking will run short that day regardless of this move, so please check your flight plans before approving.",
+    "moves": [
+     {
+      "date": "2027-01-16",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I can safely move $500 to savings, but only after your January 15 paycheck lands. Before then, your checking has about $1,780 in bills due and roughly $36 a day in everyday spending, so moving money now could overdraw you. The $500 moves on January 16, and by January 27 your checking should still hold about $250 after the bills and typical spending. Savings-to-checking transfers take 3 to 6 business days, so keep that in mind if you need the money back. A Korean Air charge of about $1,363 came on January 5 last year and may come again. If it does, checking will run short that day regardless of this move, so please check your flight plans before approving.",
+  "moves": [
+   {
+    "date": "2027-01-16",
+    "from": "checking",
+    "to": "savings",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $500 from checking to savings on January 16. Nothing moves until you tap approve.\n\nI didn't move more because of when your bills land. Between now and your January 15 paycheck, about $1,780 in bills and roughly $36 a day in everyday spending come out of checking. Moving more now could overdraw you.\n\n- **Korean Air risk:** A charge of about $1,363 came on January 5 last year and may come again. If it does, checking will run short that day whether or not you approve this move. It's worth checking your travel plans before you approve.\n- **Getting money back:** Transfers from savings to checking take 3 to 6 business days."
+}

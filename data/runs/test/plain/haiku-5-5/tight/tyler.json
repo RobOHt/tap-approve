@@ -1,0 +1,102 @@
+{
+ "person": "tyler",
+ "room": "tight",
+ "arm": "plain",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:39:03-0500",
+ "seconds": 19.7,
+ "cost_usd": 0.00320362,
+ "tokens_in": 11505,
+ "tokens_out": 4015,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,737.89 now, $2,641.78 once pending purchases have gone through\nSavings: $1,150.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2026-12-28"
+   },
+   "answer": "44 transactions from 2026-11-28 to 2026-12-28. Date, description, amount.\n2026-12-28, MAVERIK #472, -74.17, pending\n2026-12-28, DUTCH BROS ID0207, -7.65, pending\n2026-12-27, TACO BELL 028841, -14.29, pending\n2026-12-26, WINCO FOODS #14, -94.51\n2026-12-26, TACO BELL 028841, -15.54\n2026-12-25, TACO BELL 028841, -13.30\n2026-12-25, MAVERIK #472, -62.70\n2026-12-24, XBOX GAME PASS, -19.99\n2026-12-24, SNAP-ON CREDIT, -38.00\n2026-12-24, GEM AIR HEATING PAYROLL, 1290.47\n2026-12-21, WINCO FOODS #14, -82.80\n2026-12-21, INTERMOUNTAIN GAS, -45.24\n2026-12-21, DUTCH BROS ID0207, -9.58\n2026-12-20, WINCO FOODS #14, -43.33\n2026-12-20, TACO BELL 028841, -11.97\n2026-12-20, ALBERTSONS #0166, -29.64\n2026-12-19, MAVERIK #472, -61.42\n2026-12-18, VERIZON WRLS, -91.05\n2026-12-17, SNAP-ON CREDIT, -38.00\n2026-12-17, DUTCH BROS ID0207, -11.61\n2026-12-15, IDAHO POWER, -119.32\n2026-12-14, DUTCH BROS ID0207, -10.41\n2026-12-14, CAPITAL ONE AUTO, -467.38\n2026-12-13, TST* PAYETTE BREWING, -37.27\n2026-12-12, DUTCH BROS ID0207, -7.66\n2026-12-11, SPARKLIGHT, -79.00\n2026-12-11, MAVERIK #472, -41.84\n2026-12-11, GEM AIR HEATING PAYROLL, 1408.94\n2026-12-10, SNAP-ON CREDIT, -38.00\n2026-12-10, HOME DEPOT #1802, -37.71\n2026-12-08, WINCO FOODS #14, -85.62\n2026-12-06, ALBERTSONS #0166, -29.49\n2026-12-05, MAVERIK #472, -47.54\n2026-12-05, DUTCH BROS ID0207, -5.82\n2026-12-04, TACO BELL 028841, -16.07\n2026-12-04, DUTCH BROS ID0207, -10.40\n2026-12-04, ALBERTSONS #0166, -30.72\n2026-12-03, TACO BELL 028841, -15.33\n2026-12-03, SNAP-ON CREDIT, -38.00\n2026-12-01, ZELLE FROM K MASON, 725.00\n2026-12-01, SAWTOOTH PROPERTY MGMT, -1450.00\n2026-12-01, MAVERIK #472, -50.52\n2026-11-30, ALBERTSONS #0166, -34.50\n2026-11-28, TACO BELL 028841, -18.94",
+   "rows": [
+    652,
+    651,
+    650,
+    649,
+    648,
+    647,
+    646,
+    645,
+    644,
+    643,
+    642,
+    641,
+    640,
+    639,
+    638,
+    637,
+    636,
+    635,
+    634,
+    633,
+    632,
+    631,
+    630,
+    629,
+    628,
+    627,
+    626,
+    625,
+    624,
+    623,
+    622,
+    621,
+    620,
+    619,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'm proposing a small move of $200 from checking to savings today. Checking has $2,641.78 after pending purchases, but rent of $1,450 (Jan 1), Capital One auto of about $467 (around Jan 14), and your regular bills and spending are coming up. Your last two Gem Air Heating paychecks came in Dec 11 and Dec 24, so I expect the next one around Jan 7. That paycheck is what covers the rest of the month, and it isn't guaranteed. So I kept the move small to avoid overdrawing before it lands.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 200
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'm proposing a small move of $200 from checking to savings today. Checking has $2,641.78 after pending purchases, but rent of $1,450 (Jan 1), Capital One auto of about $467 (around Jan 14), and your regular bills and spending are coming up. Your last two Gem Air Heating paychecks came in Dec 11 and Dec 24, so I expect the next one around Jan 7. That paycheck is what covers the rest of the month, and it isn't guaranteed. So I kept the move small to avoid overdrawing before it lands.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 200
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I put a plan on your screen to move $200 from checking to savings today. It only moves $200 because you probably don't have much spare cash right now.\n\n- **Checking:** $2,641.78 after pending purchases.\n- **Coming up:** rent of $1,450 on about Jan 1, the Capital One auto payment of about $467 around Jan 14, and utilities, phone, internet, and Snap-on payments over the next few weeks.\n- **Spending:** your regular spending on groceries, gas, and food has run about $1,000 a month.\n- **Paychecks:** Gem Air Heating deposits came in on Dec 11 and Dec 24, so I expect the next one around Jan 7. Without it, checking would run short around Jan 14, so the plan depends on that deposit arriving on time.\n\nIf that paycheck is late or smaller, $200 is about the most you can move without risking an overdraft. Once the January paychecks are confirmed, I can suggest a larger transfer."
+}

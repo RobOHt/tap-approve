@@ -1,0 +1,54 @@
+{
+ "person": "stephanie",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:34-0500",
+ "seconds": 19.8,
+ "cost_usd": 0.00309581,
+ "tokens_in": 10820,
+ "tokens_out": 4054,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,536.48 now, $4,474.63 once pending purchases have gone through\nSavings: $13,300.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nChase Sapphire Preferred: $3,412.77 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PIEDMONT OUTDOOR CO SALARY, 2522.85, every 2 weeks, last on Dec 18\n2027-01-04, GLENWOOD PARK APTS, -1685.00, every month, last on Dec 1\n2027-01-05, SOFI STUDENT LOAN, -324.18, every month, last on Dec 7\n2027-01-06, ORANGETHEORY FITNESS, -109.00, every month, last on Dec 7\n2027-01-07, TRANSFER TO SAV XX1904, -350.00, every month, last on Dec 7\n2027-01-11, DUKE ENERGY, -115.89, every month, last on Dec 11\n2027-01-12, CHASE CREDIT CRD AUTOPAY, -1341.20, every month, last on Dec 14\n2027-01-15, PIEDMONT OUTDOOR CO SALARY, 2522.85, every 2 weeks, last on Dec 18\n2027-01-15, ENBRIDGE GAS NC, -75.97, every month, last on Dec 15\n2027-01-19, AUDIBLE, -14.95, every month, last on Dec 16\n2027-01-19, USAA P&C AUTOPAY, -104.60, every month, last on Dec 21\n2027-01-20, GOOGLE *FIBER, -70.00, every month, last on Dec 21\n2027-01-22, GOOGLE *FI, -58.40, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $24.80 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $1,000 from checking to savings today. Your checking balance is $4,474.63 after pending purchases. Bills through January 27 total about $4,249, plus up to $24.80 a day for everyday spending. Your Piedmont Outdoor paychecks on December 31 and January 15 cover the rest. Assuming the December 31 paycheck arrives on time, your lowest checking balance should be about $1,675, around January 12, just before the January 15 paycheck. That leaves room for the bills and spending without overdrawing.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $1,000 from checking to savings today. Your checking balance is $4,474.63 after pending purchases. Bills through January 27 total about $4,249, plus up to $24.80 a day for everyday spending. Your Piedmont Outdoor paychecks on December 31 and January 15 cover the rest. Assuming the December 31 paycheck arrives on time, your lowest checking balance should be about $1,675, around January 12, just before the January 15 paycheck. That leaves room for the bills and spending without overdrawing.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $1,000 from checking to savings today. It's waiting for you to approve.\n\nYour checking balance is $4,474.63 after pending purchases. Bills due through January 27 total about $4,249, and everyday spending could run up to $24.80 a day. The plan assumes your Piedmont Outdoor paychecks on December 31 and January 15 arrive on schedule. If the December 31 paycheck is late, the balance could dip below zero around January 12, so it's worth keeping an eye on that date."
+}

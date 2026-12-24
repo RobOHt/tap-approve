@@ -1,0 +1,40 @@
+{
+ "person": "elena",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:11-0500",
+ "seconds": 10.9,
+ "cost_usd": 0.0017663400000000004,
+ "tokens_in": 8784,
+ "tokens_out": 2203,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,089.91 now, $3,034.29 once pending purchases have gone through\nSavings: $7,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-04, SELLWOOD COURT APTS, -1465.00, every month, last on Dec 2\n2027-01-05, MODA HEALTH, -286.90, every month, last on Dec 7\n2027-01-07, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-07, PORTLAND GENERAL ELEC, -106.74, every month, last on Dec 7\n2027-01-11, NW NATURAL, -89.72, every month, last on Dec 11\n2027-01-13, NELNET, -218.75, every month, last on Dec 14\n2027-01-14, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-15, ONPOINT CU AUTO LOAN, -264.30, every month, last on Dec 15\n2027-01-19, XFINITY, -65.00, every month, last on Dec 21\n2027-01-20, PROGRESSIVE INS, -108.20, every month, last on Dec 21\n2027-01-21, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-21, US MOBILE, -25.00, every month, last on Dec 21\n2027-01-22, SPOTIFY USA, -12.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $40.39 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'm not moving any money from checking to savings. Checking has $3,034.29 once pending purchases clear. Your bills due through January 27 total about $2,643, and at your recent pace of up to $40.39 a day, spending adds about $1,252 more. Your Riverstone Yoga paychecks ($144.13 each, four of them through January 21) add back $577, so you'd still be about $284 short if spending runs at that top pace. Moving money out of checking would make that worse. If you want a buffer, moving money from savings to checking now would help, but it takes 3 to 6 business days to arrive, so it would need to start soon.",
+    "moves": []
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'm not moving any money from checking to savings. Checking has $3,034.29 once pending purchases clear. Your bills due through January 27 total about $2,643, and at your recent pace of up to $40.39 a day, spending adds about $1,252 more. Your Riverstone Yoga paychecks ($144.13 each, four of them through January 21) add back $577, so you'd still be about $284 short if spending runs at that top pace. Moving money out of checking would make that worse. If you want a buffer, moving money from savings to checking now would help, but it takes 3 to 6 business days to arrive, so it would need to start soon.",
+  "moves": []
+ },
+ "sent_back": [],
+ "last_words": "I didn't propose moving anything from checking to savings. Checking doesn't have spare money for the next month, and moving funds out would put you at risk of overdrawing.\n\n- **Checking:** $3,034.29 once pending purchases clear.\n- **Bills through January 27:** about $2,643.\n- **Everyday spending:** up to $40.39 a day, or about $1,252 for the month.\n- **Paychecks:** four Riverstone Yoga paychecks of $144.13 each, about $577 through January 21.\n\nAt the top spending pace, you'd be about $284 short by January 27. At a lower pace the gap would be smaller, but I can't see your typical spending, only the top daily rate.\n\nIf you want a buffer, moving money from savings to checking would help. It takes 3 to 6 business days, so it would need to start soon. I left that out of the plan because you asked for a move in the other direction. The plan is on your screen, and you can approve it with no transfers or change it yourself."
+}

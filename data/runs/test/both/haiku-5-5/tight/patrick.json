@@ -1,0 +1,54 @@
+{
+ "person": "patrick",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:32-0500",
+ "seconds": 20.8,
+ "cost_usd": 0.00339285,
+ "tokens_in": 11347,
+ "tokens_out": 4473,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,432.91 now, $1,373.27 once pending purchases have gone through\nSavings: $10,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-04, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-04, ROCKLAND TRUST MTG, -1862.75, every month, last on Dec 1\n2027-01-05, ARBELLA INSURANCE, -241.18, every month, last on Dec 7\n2027-01-07, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-08, NATIONAL GRID MA, -207.08, every month, last on Dec 8\n2027-01-11, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-12, EVERSOURCE GAS, -191.13, every month, last on Dec 14\n2027-01-14, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-14, CHARTER COMM, -129.99, every month, last on Dec 14\n2027-01-19, SPOTIFY USA, -12.99, every month, last on Dec 16\n2027-01-19, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-19, GM FINANCIAL, -524.66, every month, last on Dec 21\n2027-01-20, TMOBILE*AUTO PAY, -130.00, every month, last on Dec 21\n2027-01-21, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-25, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $63.14 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You can safely move $300 from checking to savings on January 7, after your Bay State Interiors paycheck lands. Right now checking can't spare anything: after the mortgage and Arbella insurance go out around January 4-5, the balance drops to about $6 before the next paycheck. From January 7 on, the lowest point in the month is about $534 (January 13), so $300 leaves roughly $234 even at your highest recent spending pace. This assumes the December 31 paycheck arrives on time.",
+    "moves": [
+     {
+      "date": "2027-01-07",
+      "from": "checking",
+      "to": "savings",
+      "amount": 300
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You can safely move $300 from checking to savings on January 7, after your Bay State Interiors paycheck lands. Right now checking can't spare anything: after the mortgage and Arbella insurance go out around January 4-5, the balance drops to about $6 before the next paycheck. From January 7 on, the lowest point in the month is about $534 (January 13), so $300 leaves roughly $234 even at your highest recent spending pace. This assumes the December 31 paycheck arrives on time.",
+  "moves": [
+   {
+    "date": "2027-01-07",
+    "from": "checking",
+    "to": "savings",
+    "amount": 300
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $300 from checking to savings on January 7, 2027. It only moves if you tap approve.\n\nI couldn't move anything today. After the mortgage ($1,862.75) and Arbella insurance ($241.18) go out around January 4\u20135, checking drops to about $6 before the next paycheck on January 7. Even a small move now could overdraw you.\n\nFrom January 7, the lowest point in the month is about $534 on January 13. Moving $300 that day leaves roughly $234 at your highest recent spending pace.\n\nThis assumes the December 31 paycheck from Bay State Interiors arrives on time. If it's late, the January 4\u20135 bills could overdraw the account."
+}

@@ -1,0 +1,54 @@
+{
+ "person": "cody",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:41-0500",
+ "seconds": 16.6,
+ "cost_usd": 0.00254444,
+ "tokens_in": 9994,
+ "tokens_out": 3298,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,089.04 now, $3,044.66 once pending purchases have gone through\nSavings: $5,900.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PINE ST ELEMENTARY PR, 498.60, every 2 weeks, last on Dec 17\n2027-01-04, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-04, LAKE MICH CU MORTGAGE, -1214.88, every month, last on Dec 1\n2027-01-05, PRIORITY HEALTH, -286.70, every month, last on Dec 7\n2027-01-06, AUTO-OWNERS INS, -176.25, every month, last on Dec 7\n2027-01-08, CONSUMERS ENERGY, -155.76, every month, last on Dec 8\n2027-01-11, DTE GAS, -125.11, every month, last on Dec 11\n2027-01-11, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-13, GM FINANCIAL, -436.92, every month, last on Dec 14\n2027-01-14, PINE ST ELEMENTARY PR, 498.60, every 2 weeks, last on Dec 17\n2027-01-15, VERIZON WRLS, -138.55, every month, last on Dec 15\n2027-01-19, CHARTER COMM, -79.99, every month, last on Dec 21\n2027-01-19, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-21, HULU, -11.99, every month, last on Dec 21\n2027-01-25, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $35.92 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I can't safely move anything from checking to savings right now. Your checking balance is about $3,045 after pending purchases, but your bills through Jan 27 (about $3,146, including daycare) plus everyday spending at your highest recent pace (about $1,114 for the month) add up to more than your deposits (about $997). At that pace, checking would drop roughly $218 short by late January. I recommend moving $500 from savings to checking now. It takes 3 to 6 business days to arrive, so it should be there well before the late-January bills, and it leaves a cushion of about $280. This estimate doesn't count your Jan 28 paycheck, and your spending may come in lower than the highest recent pace.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I can't safely move anything from checking to savings right now. Your checking balance is about $3,045 after pending purchases, but your bills through Jan 27 (about $3,146, including daycare) plus everyday spending at your highest recent pace (about $1,114 for the month) add up to more than your deposits (about $997). At that pace, checking would drop roughly $218 short by late January. I recommend moving $500 from savings to checking now. It takes 3 to 6 business days to arrive, so it should be there well before the late-January bills, and it leaves a cushion of about $280. This estimate doesn't count your Jan 28 paycheck, and your spending may come in lower than the highest recent pace.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't propose moving money from checking to savings, because checking isn't projected to cover the next month's bills at your current pace.\n\nHere's the math through Jan 27:\n- **Checking now:** $3,089.04, or $3,044.66 after pending purchases.\n- **Bills:** about $3,146, including daycare at $130 a week.\n- **Everyday spending:** about $1,114 for the month, using your highest recent pace of $35.92 a day.\n- **Paychecks:** about $997 (Dec 31 and Jan 14). The Jan 28 paycheck isn't counted.\n\nThat leaves checking about $218 short by late January.\n\nThe plan on your screen moves **$500 from savings to checking**, dated today. Transfers from savings take 3 to 6 business days, so the money should arrive before the late-January bills. It would leave a cushion of about $280. Approve it or not as you see fit. Nothing moves until you tap approve."
+}

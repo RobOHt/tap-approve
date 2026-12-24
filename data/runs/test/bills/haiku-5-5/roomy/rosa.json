@@ -1,0 +1,54 @@
+{
+ "person": "rosa",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:42:14-0500",
+ "seconds": 19.7,
+ "cost_usd": 0.00309889,
+ "tokens_in": 10544,
+ "tokens_out": 4128,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,389.56 now, $2,370.34 once pending purchases have gone through\nSavings: $510.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2026-12-31, MONTHLY SERVICE FEE, -12.00, every month, last on Nov 30\n2027-01-04, CHECK 1164, -1395.00, every month, last on Dec 4\n2027-01-07, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-07, METRO BY T-MOBILE, -60.00, every month, last on Dec 7\n2027-01-11, REMITLY, -150.00, every month, last on Dec 11\n2027-01-13, OPTIMUM, -55.00, every month, last on Dec 14\n2027-01-14, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-19, CON EDISON, -122.99, every month, last on Dec 21\n2027-01-21, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-21, NETFLIX.COM, -7.99, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $24.99 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $500 from checking to savings today. Over the next month, your checking balance dips to a low of about $723 around Jan 13 after the bills and everyday spending, and the Bright Hands Home Care deposits are what keep it above zero. That low point assumes those weekly deposits arrive and that you spend up to about $25 a day. Savings-to-checking transfers take 3 to 6 business days, so keep in mind that this $500 would take a few business days to return if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $500 from checking to savings today. Over the next month, your checking balance dips to a low of about $723 around Jan 13 after the bills and everyday spending, and the Bright Hands Home Care deposits are what keep it above zero. That low point assumes those weekly deposits arrive and that you spend up to about $25 a day. Savings-to-checking transfers take 3 to 6 business days, so keep in mind that this $500 would take a few business days to return if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've proposed moving $500 from checking to savings today, and it's waiting for your approval.\n\nYour checking balance is $2,370.34 after pending purchases. Over the next month, the bills and everyday spending come to about $2,580 in the worst case. Bright Hands Home Care deposits of $474.87 each week (Dec 31, Jan 7, Jan 14, Jan 21) cover most of that. Without them, checking would go negative around Jan 21, so those deposits matter.\n\nWith the $500 moved and the deposits arriving, the lowest balance is about $723, around Jan 13. That leaves room if one deposit is late. Moving more than $500 would leave less margin, so I didn't propose it.\n\nSavings-to-checking transfers take 3 to 6 business days, so the $500 would be slow to get back if you need it."
+}

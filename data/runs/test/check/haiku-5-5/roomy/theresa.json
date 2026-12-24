@@ -1,0 +1,139 @@
+{
+ "person": "theresa",
+ "room": "roomy",
+ "arm": "check",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:20-0500",
+ "seconds": 29.2,
+ "cost_usd": 0.004927020000000001,
+ "tokens_in": 30676,
+ "tokens_out": 6182,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,251.50 now, $3,163.15 once pending purchases have gone through\nSavings: $2,350.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-28"
+   },
+   "answer": "46 transactions from 2026-11-28 to 2027-01-28. Date, description, amount.\n2026-12-28, TOPS MARKETS #207, -75.39, pending\n2026-12-28, TIM HORTONS #9127, -8.05, pending\n2026-12-27, TIM HORTONS #9127, -4.91, pending\n2026-12-26, TIM HORTONS #9127, -3.40\n2026-12-25, TOPS MARKETS #207, -60.94\n2026-12-25, TIM HORTONS #9127, -8.97\n2026-12-23, TRANSFER TO SAV XX3308, -75.00\n2026-12-23, SSA TREAS 310 XXSOC SEC, 1098.00\n2026-12-23, ELMBROOK MANOR DIR DEP, 1114.24\n2026-12-22, TIM HORTONS #9127, -9.07\n2026-12-22, ANCESTRY.COM, -24.99\n2026-12-21, SPECTRUM, -124.99\n2026-12-21, HIGHMARK DENTAL, -46.30\n2026-12-21, DELTA SONIC #18, -35.88\n2026-12-21, CITIZENS PERSONAL LN, -214.60\n2026-12-20, TIM HORTONS #9127, -10.40\n2026-12-18, MIGHTY TACO 12, -16.43\n2026-12-16, TOPS MARKETS #207, -42.91\n2026-12-16, TIM HORTONS #9127, -5.95\n2026-12-15, WALGREENS #3380, -15.78\n2026-12-15, NYSEG, -72.29\n2026-12-14, TOPS MARKETS #207, -34.96\n2026-12-14, NATIONAL FUEL GAS, -108.78\n2026-12-14, M&T BANK AUTO LOAN, -286.90\n2026-12-13, TIM HORTONS #9127, -3.16\n2026-12-11, TIM HORTONS #9127, -3.53\n2026-12-11, INDEPENDENT HEALTH, -78.00\n2026-12-10, TOPS MARKETS #207, -84.90\n2026-12-09, TRANSFER TO SAV XX3308, -75.00\n2026-12-09, TIM HORTONS #9127, -6.65\n2026-12-09, ELMBROOK MANOR DIR DEP, 1102.58\n2026-12-09, DELTA SONIC #18, -34.96\n2026-12-08, VERIZON WRLS, -118.24\n2026-12-08, TOPS MARKETS #207, -87.56\n2026-12-08, DOLLAR GENERAL #9914, -27.22\n2026-12-07, WALGREENS #3380, -20.98\n2026-12-05, DOLLAR GENERAL #9914, -7.62\n2026-12-05, DELTA SONIC #18, -41.59\n2026-12-04, ERIE INSURANCE, -142.18\n2026-12-03, TIM HORTONS #9127, -9.45\n2026-12-01, M&T MORTGAGE, -1012.36\n2026-11-30, TOPS MARKETS #207, -41.67\n2026-11-30, DELTA SONIC #18, -33.11\n2026-11-28, WEGMANS #82, -39.61\n2026-11-28, TOPS MARKETS #207, -72.41\n2026-11-28, TIM HORTONS #9127, -10.32",
+   "rows": [
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    584,
+    583,
+    582,
+    581,
+    580,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $800 from checking to savings today. Your checking balance is about $3,163 after pending purchases. Your known bills for the next month (mortgage, auto loan, insurance, utilities, and loans) total about $2,230. Your paychecks and Social Security should cover the rest, but your everyday spending is hard to predict. With $800 moved, your checking balance should stay positive even if a paycheck arrives a few days late. Your savings balance will be about $3,150.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about -$37.44 on January 18, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $400 from checking to savings today. Your checking balance is about $3,163 after pending purchases. Your known bills for the next month total about $2,230, including a $1,012 mortgage on January 4 and a $415 snow plowing charge on January 7. With $400 moved, your checking balance should stay above about $360 every day, which covers a week of everyday spending. Your savings balance will be about $2,750.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 400
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $188.82 on January 19, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $200 from checking to savings today. Your checking balance is about $3,163 after pending purchases. Your known bills for the next month total about $2,230, including a $1,012 mortgage on January 4 and a $415 snow plowing charge on January 7. With $200 moved, your checking balance should stay above a week of everyday spending throughout the month. Your savings balance will be about $2,550.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 200
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $200 from checking to savings today. Your checking balance is about $3,163 after pending purchases. Your known bills for the next month total about $2,230, including a $1,012 mortgage on January 4 and a $415 snow plowing charge on January 7. With $200 moved, your checking balance should stay above a week of everyday spending throughout the month. Your savings balance will be about $2,550.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 200
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about -$37.44 on January 18, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again.",
+  "Checking would get down to about $188.82 on January 19, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $200 from checking to savings today. Tap approve if you want it to go ahead.\n\nI went lower than the first two drafts because of two things the bank's check turned up:\n\n- **A $415 snow plowing charge** (SQ *NORTHTOWNS PLOWING) is likely on January 7. It has come up every winter, and three more times since.\n- **The mortgage of $1,012.36** is likely on January 4, not January 1.\n\nThe check wants at least $341.25 (about a week of everyday spending) left in checking every day. The $400 version projected a low of about $189 on January 19, so it failed that check. I moved to $200 to stay above the minimum. The bank's projections didn't line up perfectly between drafts, so treat the exact figure as an estimate. Your checking balance should stay positive through the month, but it will be fairly tight until your paychecks land in January."
+}

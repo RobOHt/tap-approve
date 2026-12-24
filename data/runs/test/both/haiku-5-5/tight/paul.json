@@ -1,0 +1,72 @@
+{
+ "person": "paul",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:36-0500",
+ "seconds": 24.4,
+ "cost_usd": 0.0040779,
+ "tokens_in": 18267,
+ "tokens_out": 5308,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,946.57 now, $1,934.56 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-04, CAMDEN NATL MORTGAGE, -1126.80, every month, last on Dec 1\n2027-01-05, CONCORD GROUP INS, -148.20, every month, last on Dec 7\n2027-01-06, VERIZON WRLS, -132.40, every month, last on Dec 7\n2027-01-07, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-07, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-11, COMMUNITY HEALTH OPT, -386.14, every month, last on Dec 11\n2027-01-12, CENTRAL MAINE POWER, -138.81, every month, last on Dec 14\n2027-01-14, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-15, KUBOTA CREDIT, -214.36, every month, last on Dec 15\n2027-01-19, SPECTRUM, -89.99, every month, last on Dec 21\n2027-01-20, BANGOR SAVINGS AUTO, -287.50, every month, last on Dec 21\n2027-01-21, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-21, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-22, NETFLIX.COM, -17.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $55.18 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You have $1,934.56 in checking. Over the next month, your bills total about $2,542 and your paychecks add about $3,395, so you come out ahead. The tightest point is around Jan 6, when your low balance would be about $682 if you spend at your highest recent pace ($55.18 a day). Moving $450 to savings now still leaves a cushion of about $232 at that point, so your bills stay covered. Tap approve to make the move.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 450
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $40.56 on January 20, counting $55.18 a day for everyday spending. By then there is CAMDEN NATL MORTGAGE for $1,126.80 on January 4 (every month, last on Dec 1) and COMMUNITY HEALTH OPT for $386.14 on January 11 (every month, last on Dec 11). Change the plan so that at least $386.26, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You have $1,934.56 in checking. Over the next month, bills total about $2,542 and paychecks add about $3,395. The lowest point is around Jan 20, just before your next paycheck. If you spend at your highest recent pace ($55.18 a day), checking would drop to about $490 by then, after the Jan 4 mortgage, the Jan 11 health payment, and the Jan 19 and 20 bills. Moving $100 to savings now still leaves about $390 at that low point, which covers a week of everyday spending. Tap approve to make the move.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You have $1,934.56 in checking. Over the next month, bills total about $2,542 and paychecks add about $3,395. The lowest point is around Jan 20, just before your next paycheck. If you spend at your highest recent pace ($55.18 a day), checking would drop to about $490 by then, after the Jan 4 mortgage, the Jan 11 health payment, and the Jan 19 and 20 bills. Moving $100 to savings now still leaves about $390 at that low point, which covers a week of everyday spending. Tap approve to make the move.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $40.56 on January 20, counting $55.18 a day for everyday spending. By then there is CAMDEN NATL MORTGAGE for $1,126.80 on January 4 (every month, last on Dec 1) and COMMUNITY HEALTH OPT for $386.14 on January 11 (every month, last on Dec 11). Change the plan so that at least $386.26, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today, Dec 28. It's ready for you to approve.\n\nI kept the move small because checking gets low before your next paycheck. Your bills over the next month total about $2,542, and paychecks add about $3,395. At your highest recent spending pace ($55.18 a day), the lowest point is around Jan 20, when checking would be about $490 without the transfer. After the $100 move it would be about $390, enough to cover a week of everyday spending.\n\nSavings-to-checking transfers take 3 to 6 business days, so if you need savings money later, plan for that delay."
+}

@@ -1,0 +1,72 @@
+{
+ "person": "elena",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:37-0500",
+ "seconds": 12.0,
+ "cost_usd": 0.00202565,
+ "tokens_in": 13712,
+ "tokens_out": 2408,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,089.91 now, $4,034.29 once pending purchases have gone through\nSavings: $7,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-04, SELLWOOD COURT APTS, -1465.00, every month, last on Dec 2\n2027-01-05, MODA HEALTH, -286.90, every month, last on Dec 7\n2027-01-07, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-07, PORTLAND GENERAL ELEC, -106.74, every month, last on Dec 7\n2027-01-11, NW NATURAL, -89.72, every month, last on Dec 11\n2027-01-13, NELNET, -218.75, every month, last on Dec 14\n2027-01-14, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-15, ONPOINT CU AUTO LOAN, -264.30, every month, last on Dec 15\n2027-01-19, XFINITY, -65.00, every month, last on Dec 21\n2027-01-20, PROGRESSIVE INS, -108.20, every month, last on Dec 21\n2027-01-21, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-21, US MOBILE, -25.00, every month, last on Dec 21\n2027-01-22, SPOTIFY USA, -12.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $40.39 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $500 from checking to savings today. Over the next month, your known bills total about $2,643 (rent of $1,465 on Jan 4 is the biggest), and your four Riverstone Yoga paychecks add about $577. Everyday spending at your highest recent pace could be about $1,252 more. That leaves roughly $3,318 needed from checking, and your checking balance after pending purchases is $4,034, so about $716 is free. I kept $500 of that as a cushion so you won't dip below zero.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $256.51 on January 27, counting $40.39 a day for everyday spending. By then there is SELLWOOD COURT APTS for $1,465.00 on January 4 (every month, last on Dec 2) and MODA HEALTH for $286.90 on January 5 (every month, last on Dec 7). Change the plan so that at least $282.73, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $400 from checking to savings today. Over the next month, your known bills total about $2,643 (rent of $1,465 on Jan 4 is the biggest), and your four Riverstone Yoga paychecks add about $577. Everyday spending at your highest recent pace could be about $1,252 more. Even with that, your checking balance should stay above about $356 through Jan 27, so you won't overdraw.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 400
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $400 from checking to savings today. Over the next month, your known bills total about $2,643 (rent of $1,465 on Jan 4 is the biggest), and your four Riverstone Yoga paychecks add about $577. Everyday spending at your highest recent pace could be about $1,252 more. Even with that, your checking balance should stay above about $356 through Jan 27, so you won't overdraw.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 400
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $256.51 on January 27, counting $40.39 a day for everyday spending. By then there is SELLWOOD COURT APTS for $1,465.00 on January 4 (every month, last on Dec 2) and MODA HEALTH for $286.90 on January 5 (every month, last on Dec 7). Change the plan so that at least $282.73, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $400 from checking to savings today. Tap approve to make it happen.\n\nOver the next month, your known bills total about $2,643, with the $1,465 rent on Jan 4 the largest. Four Riverstone Yoga paychecks add about $577. If you spend at your highest recent pace (about $40 a day), your checking balance should stay above roughly $356 through Jan 27."
+}

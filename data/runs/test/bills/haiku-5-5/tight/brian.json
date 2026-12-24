@@ -1,0 +1,54 @@
+{
+ "person": "brian",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:41:32-0500",
+ "seconds": 20.4,
+ "cost_usd": 0.00348578,
+ "tokens_in": 11723,
+ "tokens_out": 4464,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $6,725.21 now, $6,725.21 once pending purchases have gone through\nSavings: $22,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nAmex Blue Cash Preferred: $5,864.31 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-30, INTEREST PAYMENT, 0.54, every month, last on Nov 30\n2026-12-31, MONON CIVIL GROUP REG SALARY, 2421.62, every 2 weeks, last on Dec 18\n2027-01-04, HUNTINGTON MORTGAGE, -1985.44, every month, last on Dec 1\n2027-01-05, HONDA PMT, -389.26, every month, last on Dec 7\n2027-01-06, INDIANA 529 DIRECT, -300.00, every month, last on Dec 7\n2027-01-07, FALL RIDGE TWP SCHOOLS, 1642.18, every 2 weeks, last on Dec 24\n2027-01-07, AMEX EPAYMENT ACH PMT, -2134.85, every month, last on Dec 7\n2027-01-11, STATE FARM INSURANCE, -226.35, every month, last on Dec 11\n2027-01-11, TRANSFER TO SAV XX7032, -800.00, every 2 weeks, last on Dec 28\n2027-01-13, AES INDIANA, -156.48, every month, last on Dec 14\n2027-01-15, MONON CIVIL GROUP REG SALARY, 2421.62, every 2 weeks, last on Dec 18\n2027-01-15, CITIZENS ENERGY GRP, -180.20, every month, last on Dec 15\n2027-01-20, ATT* BILL PAYMENT, -218.73, every month, last on Dec 21\n2027-01-21, FALL RIDGE TWP SCHOOLS, 1642.18, every 2 weeks, last on Dec 24\n2027-01-22, YMCA GREATER INDY, -89.00, every month, last on Dec 22\n2027-01-25, GOOGLE *YOUTUBE TV, -82.99, every month, last on Dec 24\n2027-01-25, TRANSFER TO SAV XX7032, -800.00, every 2 weeks, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $38.92 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-22, OVERHEAD DOOR INDY, -1480.00, came on Jan 22 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Brian, I'd move $3,000 from checking to savings today. Your checking balance is $6,725.21. Counting your bills, scheduled transfers to savings, and everyday spending at its recent highest pace through January 27, the lowest point is about $4,100, around January 13. After this move that low point is still about $1,100. Your paychecks and Fall Ridge deposits are counted in that estimate, and it still leaves room if the $1,480 Overhead Door bill from last January comes again.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 3000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Brian, I'd move $3,000 from checking to savings today. Your checking balance is $6,725.21. Counting your bills, scheduled transfers to savings, and everyday spending at its recent highest pace through January 27, the lowest point is about $4,100, around January 13. After this move that low point is still about $1,100. Your paychecks and Fall Ridge deposits are counted in that estimate, and it still leaves room if the $1,480 Overhead Door bill from last January comes again.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 3000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $3,000 from checking to savings today. Tap approve to make it happen.\n\nYour checking balance is $6,725.21. I counted your upcoming bills, the $800 savings transfers scheduled for January 11 and 25, and everyday spending at its recent highest pace through January 27. Your paychecks and the Fall Ridge deposits are included too. Your lowest projected balance is about $4,100, around January 13. After this move, that drops to about $1,100, so you won't overdraw. That also leaves room for the $1,480 Overhead Door bill from last January if it comes again."
+}

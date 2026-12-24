@@ -1,0 +1,54 @@
+{
+ "person": "tyler",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:41:59-0500",
+ "seconds": 24.2,
+ "cost_usd": 0.00388499,
+ "tokens_in": 11789,
+ "tokens_out": 5149,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,737.89 now, $2,641.78 once pending purchases have gone through\nSavings: $1,150.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, ZELLE FROM K MASON, 725.00, every month, last on Dec 1\n2026-12-31, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-04, SAWTOOTH PROPERTY MGMT, -1450.00, every month, last on Dec 1\n2027-01-05, GEICO *AUTO, -1044.16, every 6 months, last on Jul 6\n2027-01-07, GEM AIR HEATING PAYROLL, 1290.47, every 2 weeks, last on Dec 24\n2027-01-07, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-11, SPARKLIGHT, -79.00, every month, last on Dec 11\n2027-01-13, CAPITAL ONE AUTO, -467.38, every month, last on Dec 14\n2027-01-14, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-15, IDAHO POWER, -119.32, every month, last on Dec 15\n2027-01-19, VERIZON WRLS, -91.05, every month, last on Dec 18\n2027-01-20, INTERMOUNTAIN GAS, -90.18, every month, last on Dec 21\n2027-01-21, GEM AIR HEATING PAYROLL, 1290.47, every 2 weeks, last on Dec 24\n2027-01-21, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-25, XBOX GAME PASS, -19.99, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $33.86 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I can only safely move a small amount, $300, and only after the big early-January bills clear. Your checking balance is $2,641.78 after pending purchases. Sawtooth rent ($1,450) and GEICO ($1,044.16) come out January 4-5, before your Gem Air payroll on January 7. That dip only stays above zero if the $725 Zelle from K Mason lands on December 31, which the bank expects but isn't guaranteed. Savings-to-checking transfers take 3-6 business days, so money moved out now could be hard to get back in time, so I've held off on moving anything before January 22. At the worst-case spending pace, the lowest balance in this window is about $390 on January 20, and this move leaves you about $1,085 by January 27. If the Zelle doesn't arrive, checking goes negative around January 5 whether or not you approve this, so you'd want to cover that gap before then.",
+    "moves": [
+     {
+      "date": "2027-01-22",
+      "from": "checking",
+      "to": "savings",
+      "amount": 300
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I can only safely move a small amount, $300, and only after the big early-January bills clear. Your checking balance is $2,641.78 after pending purchases. Sawtooth rent ($1,450) and GEICO ($1,044.16) come out January 4-5, before your Gem Air payroll on January 7. That dip only stays above zero if the $725 Zelle from K Mason lands on December 31, which the bank expects but isn't guaranteed. Savings-to-checking transfers take 3-6 business days, so money moved out now could be hard to get back in time, so I've held off on moving anything before January 22. At the worst-case spending pace, the lowest balance in this window is about $390 on January 20, and this move leaves you about $1,085 by January 27. If the Zelle doesn't arrive, checking goes negative around January 5 whether or not you approve this, so you'd want to cover that gap before then.",
+  "moves": [
+   {
+    "date": "2027-01-22",
+    "from": "checking",
+    "to": "savings",
+    "amount": 300
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I put a plan on your screen to move $300 from checking to savings on January 22. I kept it small because checking has to cover some large bills before your next payroll.\n\n- **Your balance:** $2,641.78 in checking after pending purchases, and $1,150 in savings.\n- **The tight spot:** Rent to Sawtooth ($1,450) and GEICO ($1,044.16) come out January 4-5, before your Gem Air payroll on January 7.\n- **The risk:** That dip only stays above zero if the $725 Zelle from K Mason arrives December 31. The bank expects it but doesn't guarantee it. If it doesn't arrive, checking goes negative around January 5, with or without this move.\n- **Why not more:** Money moved to savings takes 3-6 business days to come back, so I held off on moving anything before January 22. At the worst-case spending pace, the lowest balance in this window is about $390 on January 20.\n\nNothing moves until Tyler taps approve."
+}

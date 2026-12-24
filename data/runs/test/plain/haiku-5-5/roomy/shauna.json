@@ -1,0 +1,101 @@
+{
+ "person": "shauna",
+ "room": "roomy",
+ "arm": "plain",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:39:23-0500",
+ "seconds": 19.9,
+ "cost_usd": 0.0034712700000000003,
+ "tokens_in": 11976,
+ "tokens_out": 4474,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,348.27 now, $4,179.19 once pending purchases have gone through\nSavings: $1,450.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-28"
+   },
+   "answer": "43 transactions from 2026-11-28 to 2027-01-28. Date, description, amount.\n2026-12-28, STATER BROS 088, -75.49, pending\n2026-12-28, DUTCH BROS CA1108, -6.61, pending\n2026-12-28, ARCO #42217, -41.01, pending\n2026-12-27, ARCO #42217, -45.97, pending\n2026-12-26, DUTCH BROS CA1108, -5.57\n2026-12-25, ROSS STORES #0277, -42.52\n2026-12-25, IN-N-OUT #214, -21.97\n2026-12-25, DUTCH BROS CA1108, -11.87\n2026-12-24, STATER BROS 088, -59.92\n2026-12-24, FOOD 4 LESS #0372, -45.56\n2026-12-24, DUTCH BROS CA1108, -6.39\n2026-12-24, DISNEY PLUS, -11.99\n2026-12-24, ADP PAY INLAND FREIGHT, 1652.80\n2026-12-22, IN-N-OUT #214, -21.48\n2026-12-21, STATER BROS 088, -65.48\n2026-12-21, SPECTRUM, -60.00\n2026-12-21, SOCALGAS PAID SCGC, -60.55\n2026-12-21, RIVERSIDE PUBLIC UTIL, -119.36\n2026-12-20, DEL TACO 0418, -17.55\n2026-12-19, WM SUPERCENTER #5154, -68.37\n2026-12-18, DUTCH BROS CA1108, -9.78\n2026-12-17, WM SUPERCENTER #5154, -73.78\n2026-12-17, DUTCH BROS CA1108, -11.57\n2026-12-15, IN-N-OUT #214, -27.14\n2026-12-15, CA STATE DISBURSEMENT, 540.00\n2026-12-14, MERCURY INSURANCE, -212.70\n2026-12-14, HONDA PMT, -441.26\n2026-12-12, STATER BROS 088, -75.13\n2026-12-12, ROSS STORES #0277, -45.21\n2026-12-11, STATER BROS 088, -64.74\n2026-12-11, BGC GREATER RIVERSIDE, -140.00\n2026-12-11, ADP PAY INLAND FREIGHT, 1652.80\n2026-12-08, STATER BROS 088, -82.63\n2026-12-08, ARCO #42217, -38.22\n2026-12-07, WM SUPERCENTER #5154, -66.85\n2026-12-07, METRO BY T-MOBILE, -85.00\n2026-12-05, WM SUPERCENTER #5154, -88.43\n2026-12-04, DUTCH BROS CA1108, -8.45\n2026-12-03, STATER BROS 088, -59.09\n2026-12-01, MAGNOLIA TERRACE APTS, -1895.00\n2026-12-01, IN-N-OUT #214, -27.16\n2026-11-30, ARCO #42217, -52.58\n2026-11-29, STATER BROS 088, -30.34",
+   "rows": [
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    584,
+    583,
+    582,
+    581,
+    580,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $800 from checking to savings today. Checking has $4,179 once pending purchases clear. Over the next month, about $3,026 in bills are due (rent $1,895 on Jan 1, Honda and Mercury insurance around Jan 14, utilities and internet around Jan 21, and a few smaller bills), plus roughly $1,300 for groceries, gas, and everyday spending. Your paycheck deposits of about $1,653 should arrive around Jan 7 and Jan 21. Even if only the first paycheck arrives, the balance should stay positive, with about $500 or more left at the lowest point. Money moved back from savings to checking takes 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $800 from checking to savings today. Checking has $4,179 once pending purchases clear. Over the next month, about $3,026 in bills are due (rent $1,895 on Jan 1, Honda and Mercury insurance around Jan 14, utilities and internet around Jan 21, and a few smaller bills), plus roughly $1,300 for groceries, gas, and everyday spending. Your paycheck deposits of about $1,653 should arrive around Jan 7 and Jan 21. Even if only the first paycheck arrives, the balance should stay positive, with about $500 or more left at the lowest point. Money moved back from savings to checking takes 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you're happy with it.\n\nChecking has $4,179 once the pending purchases clear. Over the next month, about $3,026 in bills is due: rent of $1,895 on Jan 1, Honda and Mercury Insurance around Jan 14, utilities and Spectrum around Jan 21, and a few smaller bills. I also estimated about $1,300 for groceries, gas, and everyday spending, based on the last four weeks.\n\nI counted on your paycheck deposits of about $1,653 arriving around Jan 7 and Jan 21. If only the first one arrives, the balance should still stay positive, at roughly $500 or more at its lowest. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it."
+}

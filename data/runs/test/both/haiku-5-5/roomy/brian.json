@@ -1,0 +1,54 @@
+{
+ "person": "brian",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:41-0500",
+ "seconds": 17.9,
+ "cost_usd": 0.0029656399999999994,
+ "tokens_in": 11072,
+ "tokens_out": 3789,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $7,725.21 now, $7,725.21 once pending purchases have gone through\nSavings: $22,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nAmex Blue Cash Preferred: $5,864.31 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-30, INTEREST PAYMENT, 0.54, every month, last on Nov 30\n2026-12-31, MONON CIVIL GROUP REG SALARY, 2421.62, every 2 weeks, last on Dec 18\n2027-01-04, HUNTINGTON MORTGAGE, -1985.44, every month, last on Dec 1\n2027-01-05, HONDA PMT, -389.26, every month, last on Dec 7\n2027-01-06, INDIANA 529 DIRECT, -300.00, every month, last on Dec 7\n2027-01-07, FALL RIDGE TWP SCHOOLS, 1642.18, every 2 weeks, last on Dec 24\n2027-01-07, AMEX EPAYMENT ACH PMT, -2134.85, every month, last on Dec 7\n2027-01-11, STATE FARM INSURANCE, -226.35, every month, last on Dec 11\n2027-01-11, TRANSFER TO SAV XX7032, -800.00, every 2 weeks, last on Dec 28\n2027-01-13, AES INDIANA, -156.48, every month, last on Dec 14\n2027-01-15, MONON CIVIL GROUP REG SALARY, 2421.62, every 2 weeks, last on Dec 18\n2027-01-15, CITIZENS ENERGY GRP, -180.20, every month, last on Dec 15\n2027-01-20, ATT* BILL PAYMENT, -218.73, every month, last on Dec 21\n2027-01-21, FALL RIDGE TWP SCHOOLS, 1642.18, every 2 weeks, last on Dec 24\n2027-01-22, YMCA GREATER INDY, -89.00, every month, last on Dec 22\n2027-01-25, GOOGLE *YOUTUBE TV, -82.99, every month, last on Dec 24\n2027-01-25, TRANSFER TO SAV XX7032, -800.00, every 2 weeks, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $38.92 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-22, OVERHEAD DOOR INDY, -1480.00, came on Jan 22 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $4,000 from checking to savings today. Over the next month, your checking balance should bottom out around $5,170 in mid-January, even at your highest recent daily spending pace and with the possible $1,480 overhead door payment on Jan 22. Moving $4,000 still leaves a cushion of roughly $1,170 at that low point. Your savings will still have $26,800 to draw on if needed.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 4000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $4,000 from checking to savings today. Over the next month, your checking balance should bottom out around $5,170 in mid-January, even at your highest recent daily spending pace and with the possible $1,480 overhead door payment on Jan 22. Moving $4,000 still leaves a cushion of roughly $1,170 at that low point. Your savings will still have $26,800 to draw on if needed.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 4000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $4,000 from checking to savings today. Tap approve if you're happy with it.\n\nOver the next month, your checking balance should bottom out around $5,170 in mid-January. That estimate assumes your highest recent spending pace ($38.92 a day) and includes the possible $1,480 overhead door payment on Jan 22. After the $4,000 move, the lowest point would be about $1,170, so you stay positive throughout."
+}

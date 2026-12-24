@@ -1,0 +1,97 @@
+{
+ "person": "raj",
+ "room": "tight",
+ "arm": "plain",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:39:02-0500",
+ "seconds": 29.9,
+ "cost_usd": 0.00469985,
+ "tokens_in": 13542,
+ "tokens_out": 6171,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,020.50 now, $3,003.78 once pending purchases have gone through\nSavings: $9,600.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2027-01-28"
+   },
+   "answer": "39 transactions from 2026-11-28 to 2027-01-28. Date, description, amount.\n2026-12-28, TST* SPICE ROOM, -16.72, pending\n2026-12-28, SPOTIFY USA, -12.99\n2026-12-26, STARBUCKS STORE 02291, -9.35\n2026-12-24, TST* SPICE ROOM, -16.50\n2026-12-24, TARGET T-2078, -26.78\n2026-12-24, STARBUCKS STORE 02291, -7.31\n2026-12-23, VENTRA MOBILE, -14.45\n2026-12-22, STARBUCKS STORE 02291, -5.65\n2026-12-21, TMOBILE*AUTO PAY, -55.00\n2026-12-21, LEMONADE INSURANCE, -11.50\n2026-12-19, TST* SPICE ROOM, -14.04\n2026-12-18, TST* SPICE ROOM, -28.64\n2026-12-18, STARBUCKS STORE 02291, -5.95\n2026-12-17, JEWEL OSCO 3345, -62.65\n2026-12-16, ROBINHOOD, -200.00\n2026-12-15, STARBUCKS STORE 02291, -5.89\n2026-12-15, LAKEFRONT HEALTH DIR DEP, 2426.25\n2026-12-14, PEOPLES GAS, -46.46\n2026-12-13, TST* SPICE ROOM, -22.35\n2026-12-13, STARBUCKS STORE 02291, -8.34\n2026-12-12, JEWEL OSCO 3345, -18.49\n2026-12-11, VENTRA MOBILE, -10.62\n2026-12-11, TOYOTA FINANCIAL, -389.74\n2026-12-09, UBER TRIP, -21.48\n2026-12-09, STARBUCKS STORE 02291, -9.12\n2026-12-08, COMED, -58.96\n2026-12-07, TARGET T-2078, -75.66\n2026-12-07, ASTOUND BROADBAND, -50.00\n2026-12-06, VENTRA MOBILE, -15.24\n2026-12-04, WISE US INC, -600.00\n2026-12-03, TARGET T-2078, -51.73\n2026-12-02, TST* SPICE ROOM, -15.38\n2026-12-02, PATEL BROTHERS CHGO, -23.35\n2026-12-02, FFC FITNESS, -95.00\n2026-12-01, STARBUCKS STORE 02291, -8.99\n2026-12-01, OLD TOWN LOFTS LLC, -2075.00\n2026-11-30, LAKEFRONT HEALTH DIR DEP, 2426.25\n2026-11-28, TST* SPICE ROOM, -36.45\n2026-11-28, JEWEL OSCO 3345, -31.01",
+   "rows": [
+    619,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    584,
+    583,
+    582,
+    581
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $800 from checking to savings today. That keeps checking at about $2,204, enough to cover your rent (about $2,075, due around Jan 1) and the FFC Fitness charge (about $95, around Jan 2) even if your next paycheck is late. Your next paycheck is expected around Dec 31, based on your last two deposits, and it should cover the Toyota Financial payment (about $390, around Jan 11) and your other bills. Moving more would leave you exposed if that paycheck arrives late, and transfers back from savings take 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $800 from checking to savings today. That keeps checking at about $2,204, enough to cover your rent (about $2,075, due around Jan 1) and the FFC Fitness charge (about $95, around Jan 2) even if your next paycheck is late. Your next paycheck is expected around Dec 31, based on your last two deposits, and it should cover the Toyota Financial payment (about $390, around Jan 11) and your other bills. Moving more would leave you exposed if that paycheck arrives late, and transfers back from savings take 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you want it to go through.\n\nI kept it to $800 because your upcoming bills depend on your next paycheck, which I expect around Dec 31 based on your last two deposits. This leaves checking at about $2,204, enough to cover rent (about $2,075, due around Jan 1) and the FFC Fitness charge (about $95, around Jan 2) even if that paycheck is late. The rest of the next month's bills, about $2,800 in total including the Toyota Financial payment, should be covered once the paycheck arrives.\n\nThe bank data only shows past transactions, so the bill dates and amounts are estimates from your December activity. If you want to move more, check that your paycheck has landed first. Transfers from savings back to checking take 3 to 6 business days."
+}

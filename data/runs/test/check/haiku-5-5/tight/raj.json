@@ -1,0 +1,83 @@
+{
+ "person": "raj",
+ "room": "tight",
+ "arm": "check",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:42:35-0500",
+ "seconds": 21.8,
+ "cost_usd": 0.00323072,
+ "tokens_in": 11440,
+ "tokens_out": 4156,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,020.50 now, $3,003.78 once pending purchases have gone through\nSavings: $9,600.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2026-12-28"
+   },
+   "answer": "39 transactions from 2026-11-28 to 2026-12-28. Date, description, amount.\n2026-12-28, TST* SPICE ROOM, -16.72, pending\n2026-12-28, SPOTIFY USA, -12.99\n2026-12-26, STARBUCKS STORE 02291, -9.35\n2026-12-24, TST* SPICE ROOM, -16.50\n2026-12-24, TARGET T-2078, -26.78\n2026-12-24, STARBUCKS STORE 02291, -7.31\n2026-12-23, VENTRA MOBILE, -14.45\n2026-12-22, STARBUCKS STORE 02291, -5.65\n2026-12-21, TMOBILE*AUTO PAY, -55.00\n2026-12-21, LEMONADE INSURANCE, -11.50\n2026-12-19, TST* SPICE ROOM, -14.04\n2026-12-18, TST* SPICE ROOM, -28.64\n2026-12-18, STARBUCKS STORE 02291, -5.95\n2026-12-17, JEWEL OSCO 3345, -62.65\n2026-12-16, ROBINHOOD, -200.00\n2026-12-15, STARBUCKS STORE 02291, -5.89\n2026-12-15, LAKEFRONT HEALTH DIR DEP, 2426.25\n2026-12-14, PEOPLES GAS, -46.46\n2026-12-13, TST* SPICE ROOM, -22.35\n2026-12-13, STARBUCKS STORE 02291, -8.34\n2026-12-12, JEWEL OSCO 3345, -18.49\n2026-12-11, VENTRA MOBILE, -10.62\n2026-12-11, TOYOTA FINANCIAL, -389.74\n2026-12-09, UBER TRIP, -21.48\n2026-12-09, STARBUCKS STORE 02291, -9.12\n2026-12-08, COMED, -58.96\n2026-12-07, TARGET T-2078, -75.66\n2026-12-07, ASTOUND BROADBAND, -50.00\n2026-12-06, VENTRA MOBILE, -15.24\n2026-12-04, WISE US INC, -600.00\n2026-12-03, TARGET T-2078, -51.73\n2026-12-02, TST* SPICE ROOM, -15.38\n2026-12-02, PATEL BROTHERS CHGO, -23.35\n2026-12-02, FFC FITNESS, -95.00\n2026-12-01, STARBUCKS STORE 02291, -8.99\n2026-12-01, OLD TOWN LOFTS LLC, -2075.00\n2026-11-30, LAKEFRONT HEALTH DIR DEP, 2426.25\n2026-11-28, TST* SPICE ROOM, -36.45\n2026-11-28, JEWEL OSCO 3345, -31.01",
+   "rows": [
+    619,
+    618,
+    617,
+    616,
+    615,
+    614,
+    613,
+    612,
+    611,
+    610,
+    609,
+    608,
+    607,
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    584,
+    583,
+    582,
+    581
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'm not suggesting any transfers right now. Checking will be $3,003.78 after pending purchases, and the next month of bills is about $3,100 before everyday spending. The biggest items are rent of $2,075 on January 1 and the Toyota payment of about $390 around January 11. Your paycheck from Lakefront Health is the only thing that makes the numbers work, and I can't confirm its next date. Once that deposit lands, ask me again and I'll work out what's safe to move to savings. Moving money now could overdraw you.",
+    "moves": []
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'm not suggesting any transfers right now. Checking will be $3,003.78 after pending purchases, and the next month of bills is about $3,100 before everyday spending. The biggest items are rent of $2,075 on January 1 and the Toyota payment of about $390 around January 11. Your paycheck from Lakefront Health is the only thing that makes the numbers work, and I can't confirm its next date. Once that deposit lands, ask me again and I'll work out what's safe to move to savings. Moving money now could overdraw you.",
+  "moves": []
+ },
+ "sent_back": [],
+ "last_words": "I didn't propose moving anything from checking to savings. Your checking balance is $3,003.78 after pending purchases, and the bills coming up over the next month add up to more than that before you count everyday spending.\n\nThe biggest items are:\n- Rent of $2,075 on January 1\n- The Toyota Financial payment of about $390 around January 11\n- Smaller recurring bills: Astound, ComEd, Peoples Gas, T-Mobile, Fitness, Lemonade, and Ventra\n\nYour Lakefront Health paychecks ($2,426.25 each) are what keep you above zero. The last two landed on November 30 and December 15, so the next one is probably around December 31, but I can't confirm the date. Once it lands, ask again and I can work out what's safe to move. I left the plan empty, so there's nothing to approve."
+}

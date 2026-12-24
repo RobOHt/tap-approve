@@ -1,0 +1,54 @@
+{
+ "person": "keisha",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:47-0500",
+ "seconds": 16.4,
+ "cost_usd": 0.0024478599999999996,
+ "tokens_in": 9716,
+ "tokens_out": 3175,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,773.38 now, $2,773.38 once pending purchases have gone through\nSavings: $1,700.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, CAHABA HEIGHTS APTS, -1085.00, every month, last on Dec 1\n2027-01-05, ALFA INSURANCE, -132.45, every month, last on Dec 7\n2027-01-07, SOUTHERN PINE SUPPORT PAY, 1286.74, every 2 weeks, last on Dec 24\n2027-01-07, SPIRE ALABAMA, -71.94, every month, last on Dec 7\n2027-01-11, BOOST MOBILE, -50.00, every month, last on Dec 11\n2027-01-13, ALABAMA POWER, -158.17, every month, last on Dec 14\n2027-01-15, SPECTRUM, -65.00, every month, last on Dec 15\n2027-01-19, AIDVANTAGE STUDENT LN, -164.30, every month, last on Dec 21\n2027-01-20, BIRMINGHAM WATER WKS, -44.56, every month, last on Dec 21\n2027-01-21, SOUTHERN PINE SUPPORT PAY, 1286.74, every 2 weeks, last on Dec 24\n2027-01-22, PEACOCK, -10.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $28.72 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Checking has $2,773.38. Over the next month, bills total about $1,782 (rent, insurance, utilities, loan, and phone, among others), and everyday spending could run about $862. Your two support payments of $1,286.74 each (Jan 7 and Jan 21) cover part of that. Your lowest point is around $1,270 on Jan 5, just before the first support payment arrives. Moving $1,000 to savings today keeps checking above zero the whole time, with about $270 of cushion at the tightest point. Savings-to-checking transfers take 3 to 6 business days, so keep that in mind if you need the money back.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Checking has $2,773.38. Over the next month, bills total about $1,782 (rent, insurance, utilities, loan, and phone, among others), and everyday spending could run about $862. Your two support payments of $1,286.74 each (Jan 7 and Jan 21) cover part of that. Your lowest point is around $1,270 on Jan 5, just before the first support payment arrives. Moving $1,000 to savings today keeps checking above zero the whole time, with about $270 of cushion at the tightest point. Savings-to-checking transfers take 3 to 6 business days, so keep that in mind if you need the money back.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've proposed moving $1,000 from checking to savings today. It's waiting for you to approve it.\n\nChecking has $2,773.38. Over the next month, the bills I found total about $1,782, and everyday spending could run up to about $862. Your two support payments of $1,286.74 (Jan 7 and Jan 21) will cover part of that.\n\nThe tightest point is around Jan 5, just before the first support payment arrives. Even after the $1,000 move, checking stays above zero the whole time, with roughly $270 of cushion at that low point. I kept a buffer because a late support payment would leave little room. If you approve, you can move more after Jan 7 once that payment lands."
+}

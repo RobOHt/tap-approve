@@ -1,0 +1,54 @@
+{
+ "person": "stephanie",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:52-0500",
+ "seconds": 15.0,
+ "cost_usd": 0.0023532500000000003,
+ "tokens_in": 9727,
+ "tokens_out": 3019,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $5,536.48 now, $5,474.63 once pending purchases have gone through\nSavings: $13,300.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nChase Sapphire Preferred: $3,412.77 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PIEDMONT OUTDOOR CO SALARY, 2522.85, every 2 weeks, last on Dec 18\n2027-01-04, GLENWOOD PARK APTS, -1685.00, every month, last on Dec 1\n2027-01-05, SOFI STUDENT LOAN, -324.18, every month, last on Dec 7\n2027-01-06, ORANGETHEORY FITNESS, -109.00, every month, last on Dec 7\n2027-01-07, TRANSFER TO SAV XX1904, -350.00, every month, last on Dec 7\n2027-01-11, DUKE ENERGY, -115.89, every month, last on Dec 11\n2027-01-12, CHASE CREDIT CRD AUTOPAY, -1341.20, every month, last on Dec 14\n2027-01-15, PIEDMONT OUTDOOR CO SALARY, 2522.85, every 2 weeks, last on Dec 18\n2027-01-15, ENBRIDGE GAS NC, -75.97, every month, last on Dec 15\n2027-01-19, AUDIBLE, -14.95, every month, last on Dec 16\n2027-01-19, USAA P&C AUTOPAY, -104.60, every month, last on Dec 21\n2027-01-20, GOOGLE *FIBER, -70.00, every month, last on Dec 21\n2027-01-22, GOOGLE *FI, -58.40, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $24.80 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Stephanie, I'd move $2,500 from checking to savings today. Checking has $5,474.63 after pending purchases. Over the next month it covers your listed bills (about $4,249, including the $1,341.20 Chase autopay on Jan 12), everyday spending (up to about $769), and your two Piedmont paychecks ($2,522.85 on Dec 31 and Jan 15). The lowest point is around Jan 12, at roughly $3,675 before this move. After moving $2,500, it should stay near $1,175 or higher, so you won't overdraw even if spending runs high.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 2500
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Stephanie, I'd move $2,500 from checking to savings today. Checking has $5,474.63 after pending purchases. Over the next month it covers your listed bills (about $4,249, including the $1,341.20 Chase autopay on Jan 12), everyday spending (up to about $769), and your two Piedmont paychecks ($2,522.85 on Dec 31 and Jan 15). The lowest point is around Jan 12, at roughly $3,675 before this move. After moving $2,500, it should stay near $1,175 or higher, so you won't overdraw even if spending runs high.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 2500
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $2,500 from checking to savings today. Tap approve if you'd like it to go through.\n\nChecking has $5,474.63 after pending purchases. Over the next month, your listed bills total about $4,249, and everyday spending could reach about $769. Your two Piedmont paychecks of $2,522.85 each (Dec 31 and Jan 15) bring money back in. The lowest point is around Jan 12, when the Chase autopay goes out. Without the move, checking would bottom out near $3,675 then. After moving $2,500, it should stay around $1,175 or higher, so you shouldn't overdraw even with heavier spending.\n\nI kept a cushion rather than moving everything. If you want to move more, the lowest point leaves room for roughly another $500, but that would leave little margin."
+}

@@ -1,0 +1,72 @@
+{
+ "person": "rosa",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:32-0500",
+ "seconds": 20.4,
+ "cost_usd": 0.00327676,
+ "tokens_in": 16662,
+ "tokens_out": 4236,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,389.56 now, $1,370.34 once pending purchases have gone through\nSavings: $510.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2026-12-31, MONTHLY SERVICE FEE, -12.00, every month, last on Nov 30\n2027-01-04, CHECK 1164, -1395.00, every month, last on Dec 4\n2027-01-07, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-07, METRO BY T-MOBILE, -60.00, every month, last on Dec 7\n2027-01-11, REMITLY, -150.00, every month, last on Dec 11\n2027-01-13, OPTIMUM, -55.00, every month, last on Dec 14\n2027-01-14, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-19, CON EDISON, -122.99, every month, last on Dec 21\n2027-01-21, BRIGHT HANDS HOME CARE, 474.87, every week, last on Dec 24\n2027-01-21, NETFLIX.COM, -7.99, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $24.99 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Rosa, I'd move $150 from checking to savings today. Your biggest upcoming bill is the $1,395 check on Jan 4, and the lowest your checking gets is about $238 after that check, based on your recent daily spending. Moving $150 keeps roughly $88 of cushion there. This assumes the Bright Hands Home Care deposits arrive on schedule, starting Dec 31, so if one is late, check your balance before Jan 4.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 150
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $63.30 on January 6, counting $24.99 a day for everyday spending. By then there is CHECK 1164 for $1,395.00 on January 4 (every month, last on Dec 4) and MONTHLY SERVICE FEE for $12.00 on December 31 (every month, last on Nov 30). Change the plan so that at least $174.93, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Rosa, I'd move $38 from checking to savings today. Your biggest upcoming payment is the $1,395 check on Jan 4. Your checking account gets low right after that, so I've kept a full week of everyday spending (about $175) in checking at its lowest point. The Bright Hands Home Care deposits starting Dec 31 are counted in this, so if one arrives late, check your balance before Jan 4.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 38
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Rosa, I'd move $38 from checking to savings today. Your biggest upcoming payment is the $1,395 check on Jan 4. Your checking account gets low right after that, so I've kept a full week of everyday spending (about $175) in checking at its lowest point. The Bright Hands Home Care deposits starting Dec 31 are counted in this, so if one arrives late, check your balance before Jan 4.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 38
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $63.30 on January 6, counting $24.99 a day for everyday spending. By then there is CHECK 1164 for $1,395.00 on January 4 (every month, last on Dec 4) and MONTHLY SERVICE FEE for $12.00 on December 31 (every month, last on Nov 30). Change the plan so that at least $174.93, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $38 from checking to savings today. It's small because your checking balance gets tight after the $1,395 check on Jan 4.\n\nYour checking account has $1,370 once pending purchases clear. Between now and Jan 27, the bills include the $1,395 check, about $400 in other bills, and everyday spending of up to $25 a day. The Bright Hands Home Care deposits of $474.87 each week, starting Dec 31, are what keep the account afloat. The bank's projection leaves about $175 in checking at its lowest point, which is one week of everyday spending. That's the cushion I kept.\n\nIf a Bright Hands deposit arrives late, check your balance before Jan 4."
+}

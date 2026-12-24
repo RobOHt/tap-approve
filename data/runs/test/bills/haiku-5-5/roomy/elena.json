@@ -1,0 +1,54 @@
+{
+ "person": "elena",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:41:54-0500",
+ "seconds": 10.8,
+ "cost_usd": 0.0017816199999999998,
+ "tokens_in": 8879,
+ "tokens_out": 2210,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,089.91 now, $4,034.29 once pending purchases have gone through\nSavings: $7,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-04, SELLWOOD COURT APTS, -1465.00, every month, last on Dec 2\n2027-01-05, MODA HEALTH, -286.90, every month, last on Dec 7\n2027-01-07, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-07, PORTLAND GENERAL ELEC, -106.74, every month, last on Dec 7\n2027-01-11, NW NATURAL, -89.72, every month, last on Dec 11\n2027-01-13, NELNET, -218.75, every month, last on Dec 14\n2027-01-14, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-15, ONPOINT CU AUTO LOAN, -264.30, every month, last on Dec 15\n2027-01-19, XFINITY, -65.00, every month, last on Dec 21\n2027-01-20, PROGRESSIVE INS, -108.20, every month, last on Dec 21\n2027-01-21, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-21, US MOBILE, -25.00, every month, last on Dec 21\n2027-01-22, SPOTIFY USA, -12.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $40.39 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Here's what you'll need from checking through Jan 27: about $2,643 in bills (Sellwood Court rent $1,465 on Jan 4 is the biggest), plus roughly $1,252 for groceries, gas and other everyday spending at the high end of your recent pace. Your Riverstone yoga payroll ($144.13 a week, four deposits) adds back $577. Starting from $4,034 after pending purchases, that leaves about $716 you won't need. I'm proposing to move $600 to savings now, which keeps about $116 in checking as a cushion. Savings-to-checking transfers take 3 to 6 business days, so if you need the money back, plan ahead.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Here's what you'll need from checking through Jan 27: about $2,643 in bills (Sellwood Court rent $1,465 on Jan 4 is the biggest), plus roughly $1,252 for groceries, gas and other everyday spending at the high end of your recent pace. Your Riverstone yoga payroll ($144.13 a week, four deposits) adds back $577. Starting from $4,034 after pending purchases, that leaves about $716 you won't need. I'm proposing to move $600 to savings now, which keeps about $116 in checking as a cushion. Savings-to-checking transfers take 3 to 6 business days, so if you need the money back, plan ahead.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $600 from checking to savings today. Tap approve if you're happy with it.\n\nOver the next month, from today through Jan 27, I estimate:\n- **Bills:** about $2,643, with Sellwood Court rent ($1,465 on Jan 4) the largest.\n- **Everyday spending:** about $1,252, using the high end of your recent pace of $40.39 a day.\n- **Income:** four Riverstone yoga payroll deposits of $144.13 each, $577 in total.\n\nStarting from $4,034 after pending purchases, that leaves about $716 you won't need. I've proposed $600 of that, which keeps roughly $116 in checking as a cushion. If you need the money back before the bills clear, moving it from savings to checking takes 3 to 6 business days."
+}

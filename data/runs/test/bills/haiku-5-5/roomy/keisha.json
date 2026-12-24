@@ -1,0 +1,54 @@
+{
+ "person": "keisha",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:42:01-0500",
+ "seconds": 12.5,
+ "cost_usd": 0.0020513700000000003,
+ "tokens_in": 9095,
+ "tokens_out": 2627,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,773.38 now, $2,773.38 once pending purchases have gone through\nSavings: $1,700.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, CAHABA HEIGHTS APTS, -1085.00, every month, last on Dec 1\n2027-01-05, ALFA INSURANCE, -132.45, every month, last on Dec 7\n2027-01-07, SOUTHERN PINE SUPPORT PAY, 1286.74, every 2 weeks, last on Dec 24\n2027-01-07, SPIRE ALABAMA, -71.94, every month, last on Dec 7\n2027-01-11, BOOST MOBILE, -50.00, every month, last on Dec 11\n2027-01-13, ALABAMA POWER, -158.17, every month, last on Dec 14\n2027-01-15, SPECTRUM, -65.00, every month, last on Dec 15\n2027-01-19, AIDVANTAGE STUDENT LN, -164.30, every month, last on Dec 21\n2027-01-20, BIRMINGHAM WATER WKS, -44.56, every month, last on Dec 21\n2027-01-21, SOUTHERN PINE SUPPORT PAY, 1286.74, every 2 weeks, last on Dec 24\n2027-01-22, PEACOCK, -10.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $28.72 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $800 from checking to savings today. Over the next month, your bills total about $1,782, and everyday spending could run up to about $890. Your two Southern Pine paychecks (Jan 7 and Jan 21, $1,286.74 each) cover that. Even if you spend at the high end, your checking balance stays above $390 before the Jan 7 paycheck arrives, and it ends the month around $1,870. If you need this money back, a transfer from savings takes 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $800 from checking to savings today. Over the next month, your bills total about $1,782, and everyday spending could run up to about $890. Your two Southern Pine paychecks (Jan 7 and Jan 21, $1,286.74 each) cover that. Even if you spend at the high end, your checking balance stays above $390 before the Jan 7 paycheck arrives, and it ends the month around $1,870. If you need this money back, a transfer from savings takes 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you're happy with it.\n\nHere's the reasoning, through Jan 27:\n- **Bills:** about $1,782 (rent, insurance, utilities, student loan, phone, streaming, and others).\n- **Everyday spending:** up to about $890 at the high end of the last three months.\n- **Income:** two Southern Pine paychecks of $1,286.74 each, on Jan 7 and Jan 21.\n\nYour checking balance is the lowest just before the Jan 7 paycheck. Even at the high end of spending, it stays above about $390 then, and it ends the month around $1,870. The $800 comes from money you don't need in that window, so you won't overdraw. Moving money back from savings to checking takes 3 to 6 business days, so plan ahead if you'll need it."
+}

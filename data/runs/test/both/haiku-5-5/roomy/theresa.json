@@ -1,0 +1,72 @@
+{
+ "person": "theresa",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:55-0500",
+ "seconds": 15.4,
+ "cost_usd": 0.0025590800000000005,
+ "tokens_in": 15654,
+ "tokens_out": 3121,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,251.50 now, $3,163.15 once pending purchases have gone through\nSavings: $2,350.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, ERIE INSURANCE, -142.18, every month, last on Dec 4\n2027-01-04, M&T MORTGAGE, -1012.36, every month, last on Dec 1\n2027-01-06, ELMBROOK MANOR DIR DEP, 1022.49, every 2 weeks, last on Dec 23\n2027-01-06, TRANSFER TO SAV XX3308, -75.00, every 2 weeks, last on Dec 23\n2027-01-07, SQ *NORTHTOWNS PLOWING, -415.00, came on Jan 7 last year and 3 more times since\n2027-01-08, VERIZON WRLS, -118.24, every month, last on Dec 8\n2027-01-11, INDEPENDENT HEALTH, -78.00, every month, last on Dec 11\n2027-01-12, NATIONAL FUEL GAS, -166.85, every month, last on Dec 14\n2027-01-14, M&T BANK AUTO LOAN, -286.90, every month, last on Dec 14\n2027-01-15, NYSEG, -104.80, every month, last on Dec 15\n2027-01-19, SPECTRUM, -124.99, every month, last on Dec 21\n2027-01-20, ELMBROOK MANOR DIR DEP, 1022.49, every 2 weeks, last on Dec 23\n2027-01-20, TRANSFER TO SAV XX3308, -75.00, every 2 weeks, last on Dec 23\n2027-01-20, CITIZENS PERSONAL LN, -214.60, every month, last on Dec 21\n2027-01-21, HIGHMARK DENTAL, -46.30, every month, last on Dec 21\n2027-01-22, ANCESTRY.COM, -24.99, every month, last on Dec 22\n2027-01-25, SSA TREAS 310 XXSOC SEC, 1098.00, every month, last on Dec 23\nEverything else, such as groceries and gas, has run at up to $48.75 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Based on your bills through late January, you can safely move $400 from checking to savings today. Your lowest projected checking balance in that window is about $540 around January 19, even if everyday spending runs at its highest recent pace, so after this move it should stay above about $140. Moving money back from savings to checking takes 3 to 6 business days, so plan ahead if you need it sooner.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 400
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $188.82 on January 19, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You can safely move $240 from checking to savings today. Even if everyday spending runs at its highest recent pace, your checking balance should stay above about $340 through late January, which covers a week of everyday spending at all times. Moving money back from savings to checking takes 3 to 6 business days, so plan ahead if you need it sooner.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 240
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You can safely move $240 from checking to savings today. Even if everyday spending runs at its highest recent pace, your checking balance should stay above about $340 through late January, which covers a week of everyday spending at all times. Moving money back from savings to checking takes 3 to 6 business days, so plan ahead if you need it sooner.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 240
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $188.82 on January 19, counting $48.75 a day for everyday spending. By then there is SQ *NORTHTOWNS PLOWING for $415.00 on January 7 (came on Jan 7 last year and 3 more times since) and M&T MORTGAGE for $1,012.36 on January 4 (every month, last on Dec 1). Change the plan so that at least $341.25, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $240 from checking to savings today, December 28. It's ready for you to approve.\n\nYour checking balance is $3,251.50 today, or $3,163.15 after pending purchases. Through late January, the lowest it should get is about $349, around January 19. That assumes everyday spending runs at the highest pace of the last three months, $48.75 a day. The biggest upcoming bills are the Northtowns plowing charge on January 7 and the mortgage on January 4.\n\nMoney moved from savings back to checking takes 3 to 6 business days to arrive."
+}

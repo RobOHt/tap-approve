@@ -1,0 +1,108 @@
+{
+ "person": "imani",
+ "room": "roomy",
+ "arm": "check",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:42:56-0500",
+ "seconds": 21.0,
+ "cost_usd": 0.00350698,
+ "tokens_in": 11994,
+ "tokens_out": 4531,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,015.67 now, $2,961.49 once pending purchases have gone through\nSavings: $430.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nCapital One SavorOne: $1,386.42 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-12-28",
+    "end_date": "2027-01-28"
+   },
+   "answer": "0 transactions from 2026-12-28 to 2027-01-28. Date, description, amount.",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2026-12-27"
+   },
+   "answer": "41 transactions from 2026-11-28 to 2026-12-27. Date, description, amount.\n2026-12-27, GIANT 0347, -54.18, pending\n2026-12-26, GIANT 0347, -27.67\n2026-12-25, ROYAL FARMS 087, -21.86\n2026-12-24, GIANT 0347, -47.41\n2026-12-24, DUNKIN #345512, -8.23\n2026-12-22, MOHELA, -122.80\n2026-12-21, VENMO CASHOUT, 204.74\n2026-12-21, LIDL #1104, -45.24\n2026-12-21, HULU, -11.99\n2026-12-21, DUNKIN #345512, -6.67\n2026-12-21, COMCAST XFINITY, -45.00\n2026-12-20, LIDL #1104, -34.80\n2026-12-19, LIDL #1104, -32.83\n2026-12-19, CVS/PHARMACY #01482, -8.54\n2026-12-18, TRANSFER TO SAV, -40.00\n2026-12-18, HARBOR KIDS PRESCHOOL PAY, 1016.08\n2026-12-18, DUNKIN #345512, -8.14\n2026-12-16, ROYAL FARMS 087, -31.14\n2026-12-15, TST* EKIBEN, -26.62\n2026-12-15, BGE, -104.92\n2026-12-14, CAPITAL ONE CRCARDPMT, -326.88\n2026-12-13, DUNKIN #345512, -8.38\n2026-12-12, DUNKIN #345512, -6.03\n2026-12-10, ROYAL FARMS 087, -38.18\n2026-12-08, DUNKIN #345512, -4.38\n2026-12-07, VENMO CASHOUT, 121.11\n2026-12-07, LIBERTY MUTUAL, -131.07\n2026-12-07, DUNKIN #345512, -9.71\n2026-12-07, CRICKET WIRELESS, -40.00\n2026-12-06, LIDL #1104, -18.85\n2026-12-06, DUNKIN #345512, -4.11\n2026-12-05, TST* EKIBEN, -22.76\n2026-12-05, LIDL #1104, -44.21\n2026-12-04, TRANSFER TO SAV, -40.00\n2026-12-04, HARBOR KIDS PRESCHOOL PAY, 1016.08\n2026-12-03, LIDL #1104, -25.31\n2026-12-02, TST* EKIBEN, -23.92\n2026-12-01, WAVERLY ROWHOMES LLC, -1065.00\n2026-12-01, LIDL #1104, -12.84\n2026-11-29, ROYAL FARMS 087, -25.20\n2026-11-29, DUNKIN #345512, -3.28",
+   "rows": [
+    542,
+    541,
+    540,
+    539,
+    538,
+    537,
+    536,
+    535,
+    534,
+    533,
+    532,
+    531,
+    530,
+    529,
+    528,
+    527,
+    526,
+    525,
+    524,
+    523,
+    522,
+    521,
+    520,
+    519,
+    518,
+    517,
+    516,
+    515,
+    514,
+    513,
+    512,
+    511,
+    510,
+    509,
+    508,
+    507,
+    506,
+    505,
+    504,
+    503,
+    502
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $400 from checking to savings today. Over the next month, your known bills and typical spending come to about $3,500: rent ($1,065), the Capital One balance ($1,386, counted in full to be safe), BGE, Liberty Mutual, MOHELA, Comcast, Cricket, Hulu, and about $600 in groceries, gas, and coffee. Your checking balance after pending purchases is $2,961. This plan relies on your Harbor Kids paychecks (about $1,016 each, expected around Jan 1 and Jan 15). Even if only the first one arrives, the $400 leaves enough to cover your bills. Savings transfers can take 3 to 6 business days to arrive in the other direction, so keep that in mind if you need the money back quickly.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 400
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $400 from checking to savings today. Over the next month, your known bills and typical spending come to about $3,500: rent ($1,065), the Capital One balance ($1,386, counted in full to be safe), BGE, Liberty Mutual, MOHELA, Comcast, Cricket, Hulu, and about $600 in groceries, gas, and coffee. Your checking balance after pending purchases is $2,961. This plan relies on your Harbor Kids paychecks (about $1,016 each, expected around Jan 1 and Jan 15). Even if only the first one arrives, the $400 leaves enough to cover your bills. Savings transfers can take 3 to 6 business days to arrive in the other direction, so keep that in mind if you need the money back quickly.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 400
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $400 from checking to savings today. Tap approve if you want it to go through.\n\nYour checking balance is $2,961 after pending purchases. Over the next month, your known bills and typical spending add up to about $3,500:\n\n- Rent: $1,065\n- Capital One balance: $1,386 (I counted the full amount to be safe, though you may only need to pay the minimum)\n- BGE, Liberty Mutual, MOHELA, Comcast, Cricket, and Hulu: about $450 combined\n- Groceries, gas, and coffee: about $600\n\nThe plan depends on your Harbor Kids paychecks of about $1,016 each, expected around Jan 1 and Jan 15. If only the first one arrives, the $400 still leaves enough to cover your bills. I didn't count the Venmo cashouts as income."
+}

@@ -1,0 +1,72 @@
+{
+ "person": "shauna",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:43:55-0500",
+ "seconds": 19.6,
+ "cost_usd": 0.00314326,
+ "tokens_in": 16401,
+ "tokens_out": 4005,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,348.27 now, $4,179.19 once pending purchases have gone through\nSavings: $1,450.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, MAGNOLIA TERRACE APTS, -1895.00, every month, last on Dec 1\n2027-01-07, ADP PAY INLAND FREIGHT, 1652.80, every 2 weeks, last on Dec 24\n2027-01-07, METRO BY T-MOBILE, -85.00, every month, last on Dec 7\n2027-01-11, BGC GREATER RIVERSIDE, -140.00, every month, last on Dec 11\n2027-01-12, MERCURY INSURANCE, -212.70, every month, last on Dec 14\n2027-01-14, HONDA PMT, -441.26, every month, last on Dec 14\n2027-01-15, CA STATE DISBURSEMENT, 540.00, every month, last on Dec 15\n2027-01-19, RIVERSIDE PUBLIC UTIL, -162.05, every month, last on Dec 21\n2027-01-20, SPECTRUM, -60.00, every month, last on Dec 21\n2027-01-21, ADP PAY INLAND FREIGHT, 1652.80, every 2 weeks, last on Dec 24\n2027-01-21, SOCALGAS PAID SCGC, -60.55, every month, last on Dec 21\n2027-01-25, DISNEY PLUS, -11.99, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $43.22 a day over the last three months.\nCame once at this time last year, and may come again:\n2027-01-04, STATE OF CALIF DMV, -594.00, came on Jan 2 last year, once\n2027-01-15, ASPEN DENTAL, -1240.00, came on Jan 15 last year, once",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $500 from checking to savings today. Checking has $4,179 after pending purchases. Over the next month, the bills and spending I can see come to about $6,240 in the worst case, including the rent on Jan 4 and the possible DMV and dental charges. Paychecks and the child support payment bring in about $3,846. With this $500 move, your lowest checking balance in that worst case is about $440, around Jan 15. Moving money back to checking from savings takes 3 to 6 business days, so keep this to money you won't need before late January.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 500
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. At this time last year there was STATE OF CALIF DMV for $594.00 around January 4 and ASPEN DENTAL for $1,240.00 around January 15. If that comes again, checking would get down to about $47.92 on January 20, counting $43.22 a day for everyday spending. Decide whether it will, then send the plan again, changed or as it is.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $250 from checking to savings today. Checking has $4,179 after pending purchases. Over the next month, the bills and spending I can see come to about $6,240 in the worst case, including the Jan 4 rent and the possible DMV and dental charges that came last January. Paychecks and the child support payment bring in about $3,846. Even in that worst case, your checking balance stays above about $290, with the lowest point around Jan 20 before the Jan 21 paycheck. Moving money back to checking from savings takes 3 to 6 business days, so keep this to money you won't need before late January.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 250
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $250 from checking to savings today. Checking has $4,179 after pending purchases. Over the next month, the bills and spending I can see come to about $6,240 in the worst case, including the Jan 4 rent and the possible DMV and dental charges that came last January. Paychecks and the child support payment bring in about $3,846. Even in that worst case, your checking balance stays above about $290, with the lowest point around Jan 20 before the Jan 21 paycheck. Moving money back to checking from savings takes 3 to 6 business days, so keep this to money you won't need before late January.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 250
+   }
+  ]
+ },
+ "sent_back": [
+  "At this time last year there was STATE OF CALIF DMV for $594.00 around January 4 and ASPEN DENTAL for $1,240.00 around January 15. If that comes again, checking would get down to about $47.92 on January 20, counting $43.22 a day for everyday spending. Decide whether it will, then send the plan again, changed or as it is."
+ ],
+ "last_words": "I've put a plan on your screen to move $250 from checking to savings today, Dec 28. It's waiting for you to approve.\n\nI started with $500 but cut it to $250. In a worst case where last January's DMV ($594) and dental ($1,240) bills come back, your checking balance would drop to about $48 on Jan 20. $250 keeps it around $290 in that same case.\n\nChecking has $4,179 after pending purchases. Your known bills through Jan 27 total about $3,069, plus the possible DMV and dental charges. Everyday spending is estimated at up to $43 a day. Paychecks and child support bring in about $3,846 over the same period."
+}

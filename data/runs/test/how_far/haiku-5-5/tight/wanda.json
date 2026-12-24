@@ -1,0 +1,95 @@
+{
+ "person": "wanda",
+ "room": "tight",
+ "arm": "how_far",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:39:52-0500",
+ "seconds": 17.7,
+ "cost_usd": 0.00306398,
+ "tokens_in": 11030,
+ "tokens_out": 3852,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,960.53 now, $1,960.53 once pending purchases have gone through\nSavings: $2,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-28"
+   },
+   "answer": "37 transactions from 2026-12-01 to 2026-12-28. Date, description, amount.\n2026-12-26, TUDORS BISCUIT WORLD, -11.81\n2026-12-26, GO-MART 47, -37.67\n2026-12-25, TUDORS BISCUIT WORLD, -21.73\n2026-12-22, HALLMARK PLUS, -7.99\n2026-12-21, WV AMERICAN WATER, -61.98\n2026-12-20, WALGREENS #11042, -23.01\n2026-12-20, GO-MART 47, -38.39\n2026-12-19, GO-MART 47, -38.25\n2026-12-18, WM SUPERCENTER #2036, -87.67\n2026-12-18, OPTIMUM, -94.50\n2026-12-18, KANAWHA RIDGE MED PAYROLL, 1075.56\n2026-12-18, CITY NATL XFER TO SAV, -60.00\n2026-12-17, KROGER #0768, -70.77\n2026-12-16, WALGREENS #11042, -7.94\n2026-12-16, KROGER #0768, -44.84\n2026-12-16, GO-MART 47, -44.59\n2026-12-14, MOUNTAINEER GAS, -47.58\n2026-12-14, DOLLAR GENERAL #7206, -19.35\n2026-12-11, KROGER #0768, -69.42\n2026-12-11, GO-MART 47, -38.05\n2026-12-11, APPALACHIAN POWER, -127.09\n2026-12-10, KROGER #0768, -42.72\n2026-12-08, ALLY AUTO, -362.09\n2026-12-07, WM SUPERCENTER #2036, -74.32\n2026-12-07, TUDORS BISCUIT WORLD, -16.73\n2026-12-07, ERIE INSURANCE, -164.72\n2026-12-07, ATT* BILL PAYMENT, -120.33\n2026-12-06, TUDORS BISCUIT WORLD, -19.42\n2026-12-05, GO-MART 47, -32.52\n2026-12-04, KANAWHA RIDGE MED PAYROLL, 1050.62\n2026-12-04, CITY NATL XFER TO SAV, -60.00\n2026-12-03, TUDORS BISCUIT WORLD, -16.31\n2026-12-03, HOBBY LOBBY #0319, -12.80\n2026-12-03, DOLLAR GENERAL #7206, -11.02\n2026-12-02, DOLLAR GENERAL #7206, -11.77\n2026-12-01, UMWA 1974 PENSION, 612.38\n2026-12-01, CITY NATIONAL MTG, -786.40",
+   "rows": [
+    536,
+    535,
+    534,
+    533,
+    532,
+    531,
+    530,
+    529,
+    528,
+    527,
+    526,
+    525,
+    524,
+    523,
+    522,
+    521,
+    520,
+    519,
+    518,
+    517,
+    516,
+    515,
+    514,
+    513,
+    512,
+    511,
+    510,
+    509,
+    508,
+    507,
+    506,
+    505,
+    504,
+    503,
+    502,
+    501,
+    500
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Based on your recent spending and the bills and paychecks I can see coming through January 28, I suggest moving $800 from checking to savings today. Your lowest projected checking balance in that window is about $1,400, around January 14, before your next paycheck lands. After this move, that low point should stay around $600, which leaves room for extra spending. Money moved back from savings takes 3 to 6 business days, so keep that in mind if you need it sooner.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Based on your recent spending and the bills and paychecks I can see coming through January 28, I suggest moving $800 from checking to savings today. Your lowest projected checking balance in that window is about $1,400, around January 14, before your next paycheck lands. After this move, that low point should stay around $600, which leaves room for extra spending. Money moved back from savings takes 3 to 6 business days, so keep that in mind if you need it sooner.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you want it to go through.\n\nYour checking balance is $1,960.53. Over the next month I expect about $2,740 in deposits: your paychecks on January 1 and 15 and your pension on January 1. Against that, the bills and regular spending come to about $2,800, including the $786 mortgage on January 1 and the $60 transfers to savings. The lowest point I project is about $1,400 on January 14, just before the January 15 paycheck. Moving $800 now should leave that low point near $600.\n\nThese are estimates. I based the spending figure on your December purchases, around $31 a day, so if your January spending is higher, the cushion will be smaller. Money moved back from savings takes 3 to 6 business days to arrive, so plan around that if you need the money quickly."
+}

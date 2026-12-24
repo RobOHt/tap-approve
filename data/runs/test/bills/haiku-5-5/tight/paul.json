@@ -1,0 +1,54 @@
+{
+ "person": "paul",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:41:43-0500",
+ "seconds": 13.3,
+ "cost_usd": 0.0022489399999999996,
+ "tokens_in": 9674,
+ "tokens_out": 2740,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,946.57 now, $1,934.56 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-04, CAMDEN NATL MORTGAGE, -1126.80, every month, last on Dec 1\n2027-01-05, CONCORD GROUP INS, -148.20, every month, last on Dec 7\n2027-01-06, VERIZON WRLS, -132.40, every month, last on Dec 7\n2027-01-07, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-07, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-11, COMMUNITY HEALTH OPT, -386.14, every month, last on Dec 11\n2027-01-12, CENTRAL MAINE POWER, -138.81, every month, last on Dec 14\n2027-01-14, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-15, KUBOTA CREDIT, -214.36, every month, last on Dec 15\n2027-01-19, SPECTRUM, -89.99, every month, last on Dec 21\n2027-01-20, BANGOR SAVINGS AUTO, -287.50, every month, last on Dec 21\n2027-01-21, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-21, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-22, NETFLIX.COM, -17.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $55.18 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Paul, I'd move $400 from checking to savings today. Between now and January 27, your bills and everyday spending come to about $4,250, and paychecks bring in about $3,395. Even at the top of your recent daily spending, your lowest checking balance would be about $227, around January 6, before the Boatworks and Library paychecks land on January 7. Savings-to-checking transfers take 3 to 6 business days, so keeping this cushion in checking is the safer choice.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 400
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Paul, I'd move $400 from checking to savings today. Between now and January 27, your bills and everyday spending come to about $4,250, and paychecks bring in about $3,395. Even at the top of your recent daily spending, your lowest checking balance would be about $227, around January 6, before the Boatworks and Library paychecks land on January 7. Savings-to-checking transfers take 3 to 6 business days, so keeping this cushion in checking is the safer choice.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 400
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $400 from checking to savings today. Tap approve if you're happy with it.\n\nOver the next month, your bills and everyday spending come to about $4,250. Paychecks bring in about $3,395. Even if you spend at the top of your recent daily pace, your checking balance should stay above zero. The lowest point is about $227, around January 6, just before the next paychecks arrive. I kept that cushion because moving money back from savings takes 3 to 6 business days."
+}
