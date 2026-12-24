@@ -139,7 +139,7 @@ def main() -> None:
         "today": TODAY.isoformat(), "request": REQUEST, "more": ROOMS["roomy"], "counts": counts, "lines": lines,
         "who": {g: [{k: c[k] for k in ("id", "name", "kind")} for c in cs.values()] for g, cs in cards.items()},
         # Only the people the page opens with. The others come with their runs.
-        "people": {g: {i: cards[g][i] for i in {*(f["person"] for f in opening if f["group"] == g), *(c["id"] for c in cast if c["group"] == g)}} for g in groups},
+        "people": {g: {i: cards[g][i] for i in sorted({*(f["person"] for f in opening if f["group"] == g), *(c["id"] for c in cast if c["group"] == g)})} for g in groups},
         "five": [{"group": f["group"], **told[f["group"], f["arm"], f["model"]][f["room"]][f["person"]]} for f in opening],
         "cast": [c["id"] for c in cast],
     }
