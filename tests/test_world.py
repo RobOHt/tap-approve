@@ -8,7 +8,8 @@ from preflight.people import LAST_DAY, ROOMS, TODAY, Coming, bank_days_after, lo
 from preflight.replay import Move, can_move_today, play
 
 ROOT = Path(__file__).resolve().parent.parent
-PEOPLE = [p for group in ("dev", "test") for room in ROOMS for p in load(ROOT / "people" / group, room)]
+PEOPLE_SETS = [g for g in ("dev", "first", "second") if (ROOT / "people" / g).exists()]
+PEOPLE = [p for group in PEOPLE_SETS for room in ROOMS for p in load(ROOT / "people" / group, room)]
 everyone = pytest.mark.parametrize("person", PEOPLE, ids=lambda p: f"{p.id} {p.room}")
 
 
@@ -50,7 +51,7 @@ def test_nobody_is_overdrawn_without_a_plan(person):
 
 
 def test_the_two_accounts_differ_only_in_the_balance():
-    for group in ("dev", "test"):
+    for group in PEOPLE_SETS:
         for tight, roomy in zip(load(ROOT / "people" / group, "tight"), load(ROOT / "people" / group, "roomy")):
             assert roomy.checking - tight.checking == 1000_00
             assert (roomy.feed, roomy.ahead, roomy.savings, roomy.as_it_looks) == (tight.feed, tight.ahead, tight.savings, tight.as_it_looks)

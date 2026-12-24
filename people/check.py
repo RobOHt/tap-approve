@@ -1,11 +1,10 @@
 """Checks that every person file is sound, and shows how tight each month is.
 
-    python people/check.py people/test
+    python people/check.py people/second
 
 It knows nothing about how a feed gets read. It only builds the feed and plays the
-month. The writer of people/test had an earlier version, from before shopping
-counted, which is in the commit called "Forty people, written by somebody who had
-not seen the rules".
+month. The writer of people/first had an earlier version, from before shopping
+counted.
 """
 import sys
 from collections import Counter

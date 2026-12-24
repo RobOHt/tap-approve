@@ -1,6 +1,6 @@
-"""The rules as they were when the forty people were tested, kept so that those recordings can be checked.
+"""The rules as they were when the first forty people were tested, kept so that those recordings can be checked.
 
-The forty showed four gaps in them. preflight/bills.py has the rules as they are now.
+They showed four gaps in them. preflight/bills.py has the rules as they are now.
 """
 from __future__ import annotations
 

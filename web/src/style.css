@@ -124,6 +124,7 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.14; letter-spacing:
 
 /* The month */
 .result { scroll-margin-bottom: 24px; }
+.result:focus { outline: none; }
 .month-head { display: flex; justify-content: space-between; align-items: baseline; }
 .month-day { color: var(--soft); }
 .month-now { font-size: 1.7rem; font-weight: 650; letter-spacing: -.02em; }
@@ -171,9 +172,12 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.14; letter-spacing:
 /* The results */
 .tabs { display: inline-flex; margin: 28px 0 10px; border-radius: 999px; padding: 3px; background: var(--hair); }
 .tabs button { border: 0; background: none; border-radius: 999px; padding: 8px 18px; min-height: 40px; color: var(--soft); font-weight: 580; font-size: .95rem; }
-.tabs [aria-checked="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgb(0 0 0 / .14); }
+.tabs [aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgb(0 0 0 / .14); }
 .arm { display: grid; grid-template-columns: minmax(0, 280px) minmax(0, 1fr) 190px; gap: 32px; align-items: start; padding: 20px 0 14px; border-top: 1px solid var(--hair); }
-.arm h3 { font-size: 1.04rem; font-weight: 640; line-height: 1.3; }
+.arm h4 { font-size: 1.04rem; font-weight: 640; line-height: 1.3; margin: 0; }
+.model { font-size: 1.25rem; font-weight: 650; letter-spacing: -.01em; margin: 30px 0 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.model span { font-size: .92rem; font-weight: 400; letter-spacing: 0; color: var(--soft); }
+.arm-heads + div .model { margin-top: 14px; }
 .arm-name p { color: var(--soft); font-size: .9rem; line-height: 1.42; margin-top: 3px; }
 .strip { --gap: 3px; display: flex; gap: 11px; height: 38px; cursor: pointer; border-radius: 3px; }
 .group { flex: var(--n) 0 calc((var(--n) - 1) * var(--gap)); min-width: 0; display: flex; gap: var(--gap); }
@@ -184,7 +188,7 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.14; letter-spacing:
 .arm-heads h3 { font-size: .95rem; font-weight: 600; }
 .arm-heads .strip { height: auto; cursor: default; margin-top: 8px; }
 .arm-heads .group { color: var(--soft); font-size: .77rem; white-space: nowrap; }
-.arm-heads + .arm { border-top: 0; padding-top: 8px; }
+.model + .arm { border-top: 0; padding-top: 8px; }
 .arm-pick, .arm-roomy p { font-size: .92rem; color: var(--soft); margin-top: 7px; min-height: 1.6em; }
 .arm-pick strong, .arm-roomy strong { color: var(--ink); font-size: 1.25rem; font-weight: 660; letter-spacing: -.01em; }
 .arm-roomy { padding-top: 15px; }
@@ -247,6 +251,7 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.14; letter-spacing:
 .thinking span { width: 7px; height: 7px; border-radius: 50%; background: var(--soft); animation: blink 1.1s infinite; }
 .thinking span:nth-child(2) { animation-delay: .18s; }
 .thinking span:nth-child(3) { animation-delay: .36s; }
+@media (prefers-reduced-motion: reduce) { .thinking span { animation: none; } }
 @keyframes blink { 0%, 70%, 100% { opacity: .25; } 35% { opacity: 1; } }
 
 .foot { max-width: 1080px; margin: 0 auto; padding: 72px 24px 56px; color: var(--soft); font-size: .92rem; }
@@ -261,7 +266,7 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.14; letter-spacing:
   .dots { margin-top: 14px; gap: 8px; }
   .dots li { width: 28px; height: 28px; font-size: .8rem; }
   .who { padding-top: 14px; padding-bottom: 12px; }
-  .who dl { display: flex; gap: 20px; margin-top: 8px; }
+  .who dl { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 8px; }
   .who dl > div { display: flex; gap: 6px; align-items: baseline; }
   .who dd { font-size: 1.02rem; }
   .talk { padding-top: 14px; gap: 12px; }

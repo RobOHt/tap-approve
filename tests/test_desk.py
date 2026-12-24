@@ -66,6 +66,14 @@ def test_after_the_last_try_the_customer_sees_nothing():
     for _ in range(MOST_TRIES):
         desk.call("propose_plan", plan(2000))
     assert desk.done and desk.plan is None and len(desk.sent_back) == MOST_TRIES
+    assert "customer sees no plan" in desk.call("propose_plan", {"message": "ok", "moves": []}) and desk.plan is None
+
+
+def test_an_agent_may_correct_its_own_plan():
+    desk = Desk(PEOPLE["d02"])
+    desk.call("propose_plan", plan(700))
+    desk.call("propose_plan", plan(50))
+    assert desk.plan == plan(50)
 
 
 @pytest.mark.parametrize("args, words", [

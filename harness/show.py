@@ -1,8 +1,8 @@
 """Plays the plan your own agent wrote.
 
-    claude mcp add bank -- .venv/bin/python -m harness.bank_server people/test tyler tight run.json
+    claude mcp add bank -- .venv/bin/python -m harness.bank_server people/first tyler tight run.json
     (ask your agent, then)
-    .venv/bin/python -m harness.show people/test tyler tight run.json
+    .venv/bin/python -m harness.show people/first tyler tight run.json
 """
 from __future__ import annotations
 

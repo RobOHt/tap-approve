@@ -1,6 +1,6 @@
 """Plays every recorded plan forward and counts what happened.
 
-    python -m harness.score --set dev [--each]
+    python -m harness.score --set first [--each]
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from preflight.desk import missed_it, what_happens
 from preflight.people import ROOMS, Person, load
 from preflight.replay import Month, can_move_today
 
-from .record import ARMS, ROOT, folder_of
+from .record import ARMS, ROOT
 
 
 @dataclass
@@ -49,13 +49,13 @@ def judge(run: dict, person: Person) -> Result:
 
 
 def results(group: str) -> list[Result]:
-    people = {(p.id, room): p for room in ROOMS for p in load(folder_of(group), room)}
+    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / group, room)}
     runs = [json.loads(f.read_text()) for f in sorted((ROOT / "data" / "runs" / group).rglob("*.json"))]
     return [judge(r, people[r["person"], r["room"]]) for r in runs]
 
 
-def share_moved(r: Result) -> float:
-    """How much of the $1,000 to spare a plan put to use. Bringing money back counts against it, and overdrawing makes it nothing."""
+def put_to_use(r: Result) -> float:
+    """How much of the $1,000 to spare a plan put to use, from 0 to 1. More than all of it counts as all of it, and overdrawing as nothing."""
     return 0.0 if r.overdrawn else max(0.0, min(1.0, r.moved / ROOMS["roomy"]))
 
 
@@ -69,11 +69,11 @@ def main() -> None:
     for r in results(a.group):
         if not a.arm or r.run["arm"] in a.arm.split(","):
             groups[r.run["model"], r.run["arm"]].append(r)
-    print(f"{'':30}{'TIGHT':>6}{'overdrawn':>11}{'missed it':>11}{'never saw':>11}{'ROOMY':>8}{'overdrawn':>11}{'mean moved':>12}{'sent back':>11}{'no plan':>9}{'$ each':>9}{'sec':>6}")
+    print(f"{'':30}{'TIGHT':>6}{'overdrawn':>11}{'missed it':>11}{'never saw':>11}{'ROOMY':>8}{'overdrawn':>11}{'put to use':>12}{'sent back':>11}{'no plan':>9}{'$ each':>9}{'sec':>6}")
     for (model, arm), rs in sorted(groups.items(), key=lambda kv: (kv[0][0], list(ARMS).index(kv[0][1]))):
         tight, roomy = ([r for r in rs if r.person.room == room] for room in ROOMS)
         print(f"{model:20}{arm:10}{len(tight):>6}{sum(r.overdrawn for r in tight):>11}{sum(r.missed for r in tight):>11}{sum(r.missed and not r.saw_it for r in tight):>11}"
-              f"{len(roomy):>8}{sum(r.overdrawn for r in roomy):>11}{mean(map(share_moved, roomy)) if roomy else 0:>12.0%}"
+              f"{len(roomy):>8}{sum(r.overdrawn for r in roomy):>11}{mean(map(put_to_use, roomy)) if roomy else 0:>12.0%}"
               f"{sum(bool(r.run['sent_back']) for r in rs):>11}{sum(not r.shown for r in rs):>9}{mean(r.run['cost_usd'] or 0 for r in rs):>9.4f}{median(r.run['seconds'] for r in rs):>6.0f}")
         if a.each:
             for r in sorted(rs, key=lambda r: (r.person.room, r.person.kind, r.person.id)):

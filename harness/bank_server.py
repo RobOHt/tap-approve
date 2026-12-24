@@ -1,8 +1,8 @@
 """The bank tools for one person as an MCP server on stdin and stdout, for Claude Code to talk to.
 
-    python -m harness.bank_server people/test tyler tight run.json [how_far] [bills] [check] [before]
+    python -m harness.bank_server people/first tyler tight run.json [how_far] [bills] [check] [before]
 
-before uses the rules as they were when the forty people were tested.
+before uses the rules as they were when the first forty people were tested.
 """
 import asyncio
 import json

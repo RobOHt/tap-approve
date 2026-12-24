@@ -120,7 +120,10 @@ export function Phone({ person, words, before, run, lowest, tapped, onTap, onEnd
   const result = useRef<HTMLDivElement>(null);
   useEffect(() => setOver(false), [run]);
   useEffect(() => {
-    if (tapped) result.current?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" });
+    if (!tapped) return;
+    // The button that had the focus is gone, so hand it to what took its place.
+    result.current?.focus({ preventScroll: true });
+    result.current?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" });
   }, [tapped]);
 
   return (
@@ -147,7 +150,7 @@ export function Phone({ person, words, before, run, lowest, tapped, onTap, onEnd
           </>
         )}
         {run && tapped && (
-          <div className="result" ref={result}>
+          <div className="result" ref={result} tabIndex={-1} aria-label={`${person.name}'s month`} role="group">
             <Month days={run.days} without={person.days} events={events} play onEnd={() => { setOver(true); onEnd?.(); }} />
             {over && (
               <div className="after">

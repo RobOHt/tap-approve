@@ -23,7 +23,7 @@ export function Five() {
   const next = () => { setAt(at + 1); setOver(false); show(); };
   const again = (withLine: boolean) => { setAt(0); setTaps([]); setOver(false); setLowest(withLine); show(); };
   const run = five[at]!;
-  const person = findPerson(run.person, run.room);
+  const person = findPerson(run.group, run.person, run.room);
   const tapped: Tapped = taps[at] ?? null;
   const last = at === five.length - 1;
   const settled = taps.slice(0, over ? at + 1 : at);
@@ -56,7 +56,7 @@ export function Five() {
             const state = !known ? "" : r.overdrawn ? " is-bad" : " is-good";
             return (
               <li key={r.person} className={`${i === at ? "is-now" : ""}${state}`}>
-                <span className="sr">{`${findPerson(r.person).name}${known ? (r.overdrawn ? ", overdrew" : ", went fine") : i === at ? ", now" : ""}`}</span>
+                <span className="sr">{`${findPerson(r.group, r.person).name}${known ? (r.overdrawn ? ", overdrew" : ", went fine") : i === at ? ", now" : ""}`}</span>
                 <span aria-hidden="true">{known ? (r.overdrawn ? "\u2212" : "\u2713") : i + 1}</span>
               </li>
             );
@@ -71,12 +71,12 @@ export function Five() {
           <div className="tally-end">
             {lowest ? (
               <p>
-                That line is worked out from the whole bank feed by three plain rules, with no model. When something came only once, this time last year, it asks, because you know and the
-                feed doesn't. <a href="#results">See what else helped</a>
+                That line is worked out by three plain rules from the whole bank feed and what the linked card owes, with no model. When something came only once, this time last year, it asks,
+                because you know and the feed doesn't. I picked these five plans to show both kinds. <a href="#line">How often the line is right</a>
               </p>
             ) : (
               <>
-                <p>The screen shows what the agent found. It can't show what the agent never opened.</p>
+                <p>The screen shows what the agent found. It can't show what the agent never opened. I picked these five to show both kinds. <a href="#results">See all of them</a></p>
                 <button type="button" className="next" onClick={() => again(true)}>Try the same five with one more line</button>
               </>
             )}

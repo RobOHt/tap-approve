@@ -35,42 +35,45 @@ export interface Outcome {
 }
 export interface Try { message: string; moves: Move[]; why: string }
 export interface Run extends Outcome { person: string; room: Room; arm: Arm; model: string; seconds: number; tries: Try[] }
-/** The forty people were tested once. "after" is the same people again, once I had corrected my rules. */
-export type Group = "dev" | "test" | "after";
+/** Two rounds of forty people. The rules were corrected between them. */
+export type Group = "dev" | "first" | "second";
 export interface Count {
   group: Group; arm: Arm; model: string; accounts: number;
   /** Who ends up overdrawn, in each kind of account. */
   tight: string[]; roomy: string[];
-  missed: number; never_saw: number; opened_it: number; to_open: number;
-  /** Of the $1,000 to spare, how much a plan put to use on average, in cents. */
-  moved: number;
-  /** Runs that asked for the same weeks of last year, and runs that got to see them. */
-  asked_january: number; saw_january: number;
-  /** Plans for somebody with nothing to spare that bring money back from savings. */
-  brought_back: number;
-  days_read: number;
-  /** Plans the check sent back, and how many of those would have been fine this month. */
-  sent_back: number; sent_back_wrongly: number; no_plan: number; cost_usd: number; seconds: number;
+  /** Overdrawn people who have something rare, how many of them the agent never saw it for, and how many people have something rare. */
+  rare: number; rare_unseen: number; with_rare: number;
+  /** Of the $1,000 to spare, in cents. A plan that overdraws somebody counts as nothing. */
+  put_to_use: number;
+  /** The deepest overdraft, in cents. */
+  worst: number;
+  days_listed: number; listed_january: number; never_listed: number;
+  after_a_cut: { "went on": number; searched: number; "read on": number };
+  brought_back: number; sent_back: number; sent_back_needlessly: number; no_plan: number; cost_usd: number; seconds: number;
 }
-
 /** How the line on the approve screen did on every plan the agents wrote with just the bank feed. */
 export interface Line { plans: number; warned: number; warned_rightly: number; asked: number; asked_rightly: number; quiet: number; missed: number }
+export interface Known { id: string; name: string; kind: string }
 
-export const { today, request, more, line, counts, people, five } = raw as unknown as {
-  today: string; request: string; more: number; line: Line; counts: Count[]; people: Person[]; five: Run[];
+export const { today, request, more, lines, counts, who, people, five, cast } = raw as unknown as {
+  today: string; request: string; more: number; lines: Partial<Record<Group, Line>>; counts: Count[]; who: Partial<Record<Group, Known[]>>;
+  people: Partial<Record<Group, Record<string, Person>>>; five: (Run & { group: Group })[]; cast: string[];
 };
+export const groups = Object.keys(who) as Group[];
 
 /** Somebody, with the balance of one of their two accounts. */
-export function findPerson(id: string, room: Room = "tight"): Person {
-  const p = people.find((q) => q.id === id)!;
+export function inRoom(p: Person, room: Room): Person {
   if (room === "tight") return p;
   return { ...p, checking: p.checking + more, available: p.available + more, could_move: p.could_move + more, days: p.days.map((c) => c + more) };
 }
+/** One of the people the page opens with. The others are loaded with their runs. */
+export const findPerson = (group: Group, id: string, room: Room = "tight"): Person => inRoom(people[group]![id]!, room);
 
 export const MODELS: Record<string, string> = {
   "claude-haiku-5-5": "Haiku 5.5", "claude-sonnet-5-6": "Sonnet 5.6", "claude-opus-5-6": "Opus 5.6",
 };
 
+export const peopleFile = (group: Group) => `data/people-${group}.json`;
 export const fileOf = (group: Group, arm: Arm, model: string) => `data/${group}-${arm}-${model.replace("claude-", "")}.json`;
 
 const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });

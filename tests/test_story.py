@@ -6,7 +6,7 @@ from preflight.replay import Move, TODAY
 from preflight.story import foresee
 
 ROOT = Path(__file__).resolve().parent.parent
-PEOPLE = {p.id: p for p in load(ROOT / "people" / "test")}
+PEOPLE = {p.id: p for p in load(ROOT / "people" / "first")}
 
 
 def out(dollars):

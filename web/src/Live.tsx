@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { findPerson, more, type Move, onDate, onDay, type Outcome, people, request, today, usd, usd0 } from "./data";
+import { cast as ids, findPerson, groups, more, type Move, onDate, onDay, type Outcome, request, today, usd, usd0 } from "./data";
 import { Message, Moves, Phone, type Tapped, why } from "./Phone";
 import { calm } from "./Month";
 
@@ -23,10 +23,12 @@ function said(step: Step): string {
   return `Read ${step.rows} transaction${step.rows === 1 ? "" : "s"}${search ? ` with \u201c${search}\u201d` : ""}, ${onDate(from)}${from.slice(0, 4) === today.slice(0, 4) ? "" : `, ${from.slice(0, 4)}`} to ${to > today ? "today" : onDate(to)}`;
 }
 
-export function Live({ ids }: { ids: string[] }) {
-  const [id, setId] = useState(ids[0] ?? people[0]!.id);
+const group = groups[0]!;
+
+export function Live() {
+  const [id, setId] = useState(ids[0]!);
   const [roomy, setRoomy] = useState(false);
-  const who = findPerson(id, roomy ? "roomy" : "tight");
+  const who = findPerson(group, id, roomy ? "roomy" : "tight");
   const [words, setWords] = useState(request);
   const [howFar, setHowFar] = useState(false);
   const [check, setCheck] = useState(false);
@@ -34,6 +36,7 @@ export function Live({ ids }: { ids: string[] }) {
   const [events, setEvents] = useState<Event[]>([]);
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
+  const [empty, setEmpty] = useState(false);
   const [tapped, setTapped] = useState<Tapped>(null);
   const stop = useRef<AbortController | null>(null);
   const screen = useRef<HTMLDivElement>(null);
@@ -44,8 +47,10 @@ export function Live({ ids }: { ids: string[] }) {
 
   async function ask() {
     const text = words.trim();
-    if (text.length < 3 || busy) return;
+    if (busy) return;
     reset();
+    if (text.length < 3) return void setEmpty(true);
+    setEmpty(false);
     setAsked(text);
     setBusy(true);
     screen.current?.scrollIntoView({ block: "nearest", behavior: calm() ? "auto" : "smooth" });
@@ -91,13 +96,13 @@ export function Live({ ids }: { ids: string[] }) {
           <legend>Whose account</legend>
           <div className="chips">
             {ids.map((i) => (
-              <label key={i}><input type="radio" name="who" checked={i === id} onChange={() => { reset(); setId(i); }} /><span>{findPerson(i).name}</span></label>
+              <label key={i}><input type="radio" name="who" checked={i === id} onChange={() => { reset(); setId(i); }} /><span>{findPerson(group, i).name}</span></label>
             ))}
           </div>
         </fieldset>
         <label className="words">
           <span>What they ask for</span>
-          <textarea value={words} maxLength={300} rows={3} onChange={(e) => setWords(e.target.value)} />
+          <textarea value={words} maxLength={300} rows={3} onChange={(e) => { setWords(e.target.value); setEmpty(false); }} />
         </label>
         <div className="ideas">
           {IDEAS.filter((i) => i !== words).map((i) => <button key={i} type="button" className="link" onClick={() => setWords(i)}>{i}</button>)}
@@ -105,6 +110,7 @@ export function Live({ ids }: { ids: string[] }) {
         <label className="switch"><input type="checkbox" checked={roomy} onChange={(e) => { reset(); setRoomy(e.target.checked); }} /><span>Give {who.name} {usd0(more)} more in checking</span></label>
         <label className="switch"><input type="checkbox" checked={howFar} onChange={(e) => setHowFar(e.target.checked)} /><span>Tell the agent how far back the feed goes</span></label>
         <label className="switch"><input type="checkbox" checked={check} onChange={(e) => setCheck(e.target.checked)} /><span>Check the plan before {who.name} sees it</span></label>
+        {empty && <p className="problem" role="alert">Write what {who.name} asks for first.</p>}
         <button type="submit" className="go" disabled={busy}>{busy ? "Working on it" : "Ask the agent"}</button>
       </form>
       <div ref={screen} className="live-screen">

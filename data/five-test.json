@@ -1,7 +1,0 @@
-[
- {"person": "mei", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"},
- {"person": "tyler", "room": "roomy", "arm": "plain", "model": "claude-sonnet-5-6"},
- {"person": "raj", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"},
- {"person": "keisha", "room": "roomy", "arm": "plain", "model": "claude-haiku-5-5"},
- {"person": "trevor", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"}
-]

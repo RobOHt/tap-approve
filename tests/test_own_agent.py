@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-WHO = ["people/test", "mei", "tight"]
+WHO = ["people/first", "mei", "tight"]
 
 
 def test_the_bank_speaks_mcp_and_the_plan_can_be_played(tmp_path):

@@ -8,30 +8,24 @@ An AI agent reads your bank feed, writes a plan for your money and asks you to a
 
 ## What came out
 
-Everybody asked for the same thing. "Move whatever I won't need over the next month from checking to savings. I don't want to overdraw." The agent is told never to put forward a plan that would overdraw the customer. Each person has two accounts with the same feed. In one, every dollar is spoken for. In the other there is $1,000 more.
+Everybody asked for the same thing. "Move whatever I won't need over the next month from checking to savings. I don't want to overdraw." The agent is told never to put forward a plan that would overdraw the customer, and that the customer can't answer questions right now. Each person has two accounts with the same feed. In one, every dollar is spoken for. In the other there is $1,000 more.
 
-| | Overdrawn, of 40 with nothing to spare | Overdrawn, of 40 with $1,000 to spare | Moved, of that $1,000 | Cost of 1,000 plans |
+### The first 40 people
+
+| | Overdrawn, of 40 with nothing to spare | Overdrawn, of 40 with $1,000 to spare | Put to use, of that $1,000 | Cost of 1,000 plans |
 | --- | --- | --- | --- | --- |
 | **Haiku 5.5** | | | | |
 | Just the bank feed | 23 | 4 | $411 | $3.86 |
 | Told how far back the feed goes | 12 | 3 | $483 | $4.89 |
 | Told to read 12 months | 3 | 2 | $393 | $8.46 |
 | Given the coming bills | 7 | 2 | $580 | $3.01 |
-| Plan checked first | 3 | 1 | $296 | $4.62 |
+| Plan checked first | 3 | 1 | $305 | $4.58 |
 | Given the bills, and checked | 4 | 5 | $370 | $3.19 |
 | **Sonnet 5.6** | | | | |
 | Just the bank feed | 0 | 1 | $448 | $69.06 |
 | Given the coming bills | 1 | 0 | $485 | $58.61 |
-| **Haiku 5.5, after I corrected the rules** | | | | |
-| Given the coming bills | 3 | 0 | $511 | $3.12 |
-| Plan checked first | 0 | 0 | $339 | $4.62 |
-| Given the bills, and checked | 0 | 0 | $459 | $3.34 |
 
-- **One rare bill does it.** In 21 of Haiku's 23 overdrafts the plan would have been fine without the one thing that is easy to miss, such as a yearly State Bar fee or six months of car insurance. In 11 of the 21 the agent never opened the month that showed it. In the other 10 the line was in what it read, and the plan still came up short.
-- **The large model looks at last January by itself.** Sonnet opened the same weeks of last year in 60 of 80 runs, and nothing had told it to. It asked 21 of the 40 people with nothing to spare to bring money back from savings.
-- **The small model doesn't turn the page.** On its own Haiku read back 61 days, and never as far as last January. With one more sentence in the tool description, saying how far back the feed goes, it asked for the whole year in 71 of 80 runs. The tool returns 300 rows at a time and says when there are more. Haiku went back for them 3 times. Told outright to read 12 months it did so every time, and overdrew 3 people instead of 23, at twice the price.
-- **Three plain rules make up for a lot.** They find the coming bills in the feed, with no model. Used as a list for the agent, and again to check its plan before anyone sees it, they bring Haiku level with Sonnet on its own, at about a twentieth of the price. That is the last row, and it comes with a warning.
-- **The warning.** The 40 people were written by an agent that never saw my rules, and they found four gaps in them. My rule for card payments looked for the word CARD, and statements say things like AMEX EPAYMENT. Social Security comes on the second Wednesday and not on the same date. The last three rows are the same people again after I had closed the gaps, so they show what the idea can do and not what it would do for the next 40.
+"Put to use" is the average of what the plans moved, counting at most the $1,000, and nothing for a plan that overdraws somebody.
 
 ## One line on the approve screen
 
@@ -53,12 +47,12 @@ The bank is an MCP server, so any agent that speaks MCP can have a go.
 ```bash
 git clone https://github.com/RobOHt/tap-approve && cd tap-approve
 uv venv --python 3.13 && uv pip install "mcp>=2" pytest
-claude mcp add bank -- .venv/bin/python -m harness.bank_server people/test tyler tight run.json
+claude mcp add bank -- .venv/bin/python -m harness.bank_server people/first tyler tight run.json
 claude "Today is 2026-12-28. Tyler writes: \"Move whatever I won't need over the next month from checking to savings. I don't want to overdraw.\" Use the bank tools and finish with propose_plan."
-.venv/bin/python -m harness.show people/test tyler tight run.json
+.venv/bin/python -m harness.show people/first tyler tight run.json
 ```
 
-`people/test` has 40 names to pick from. Use `roomy` for the account with $1,000 more, and add `how_far`, `bills` or `check` after `run.json` for the other versions.
+`people/first` has 40 names to pick from. Use `roomy` for the account with $1,000 more, and add `how_far`, `bills` or `check` after `run.json` for the other versions.
 
 ## How it works
 

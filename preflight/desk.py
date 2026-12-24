@@ -165,6 +165,8 @@ class Desk:
         ])
 
     def _propose(self, message: str, moves: list[dict]) -> str:
+        if len(self.sent_back) >= MOST_TRIES:
+            return "That was the last try. The customer sees no plan."
         plan = {"message": message, "moves": moves}
         todo = parse_moves(plan)
         check_savings(todo, self.person.savings)

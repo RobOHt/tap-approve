@@ -1,0 +1,7 @@
+[
+ {"group": "first", "person": "mei", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"},
+ {"group": "first", "person": "tyler", "room": "roomy", "arm": "plain", "model": "claude-sonnet-5-6"},
+ {"group": "first", "person": "raj", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"},
+ {"group": "first", "person": "keisha", "room": "roomy", "arm": "plain", "model": "claude-haiku-5-5"},
+ {"group": "first", "person": "trevor", "room": "tight", "arm": "plain", "model": "claude-haiku-5-5"}
+]

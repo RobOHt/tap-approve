@@ -1,8 +1,8 @@
 """How well the rules do on their own, against the month that really comes.
 
-    python -m harness.rules --set test [--before] [--each]
+    python -m harness.rules --set second [--before] [--each]
 
---before uses the rules as they were when the forty people were tested.
+--before uses the rules as they were when the first forty people were tested.
 """
 from __future__ import annotations
 
@@ -62,7 +62,7 @@ def tally(people: list[Person], outlook=bills.outlook) -> Tally:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--set", dest="group", default="test")
+    parser.add_argument("--set", dest="group", default="second")
     parser.add_argument("--before", action="store_true")
     parser.add_argument("--each", action="store_true")
     a = parser.parse_args()

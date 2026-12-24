@@ -2,9 +2,8 @@
 
     python -m harness.record --set dev --arm plain,how_far --model claude-haiku-5-5 [--jobs 16] [d01 d02 ...]
 
---set after sends agents to the same forty people with the corrected rules, so its
-results are in data/runs/after and next to the first ones, not in place of them.
-Every other set uses the rules as they were.
+There are three sets of people. dev is for practice. first was tested with the rules
+as they were then (preflight/bills_before.py), second with the corrected ones.
 
 The agent is Claude Code run headless, with none of this machine's own settings,
 memory or tools, and with one MCP server that holds one person's bank account.
@@ -37,10 +36,6 @@ ARMS = {
 }
 
 
-def folder_of(group: str) -> Path:
-    return ROOT / "people" / ("test" if group == "after" else group)
-
-
 def run_path(group: str, arm: str, model: str, room: str, person: str) -> Path:
     return ROOT / "data" / "runs" / group / arm / model.removeprefix("claude-") / room / f"{person}.json"
 
@@ -49,7 +44,7 @@ async def record(group: str, person, arm: str, model: str) -> dict:
     how = ARMS[arm]
     with tempfile.TemporaryDirectory() as scratch:
         log = Path(scratch) / "log.json"
-        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(folder_of(group)), person.id, person.room, str(log), *how.get("tools", []), *([] if group == "after" else ["before"])], "env": {"PYTHONPATH": str(ROOT)}}
+        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(ROOT / "people" / group), person.id, person.room, str(log), *how.get("tools", []), *([] if group == "second" else ["before"])], "env": {"PYTHONPATH": str(ROOT)}}
         args = [
             "claude", "-p", "--model", model, "--output-format", "json",
             "--system-prompt", SYSTEM + ("\n" + LOOK_BACK if how.get("look_back") else ""),
@@ -89,7 +84,7 @@ async def main() -> None:
     parser.add_argument("--jobs", type=int, default=16)
     parser.add_argument("people", nargs="*")
     a = parser.parse_args()
-    people = [p for room in a.room.split(",") for p in load(folder_of(a.group), room) if not a.people or p.id in a.people]
+    people = [p for room in a.room.split(",") for p in load(ROOT / "people" / a.group, room) if not a.people or p.id in a.people]
     todo = [(p, arm, model) for arm in a.arm.split(",") for model in a.model.split(",") for p in people]
     todo = [(p, arm, model) for p, arm, model in todo if not run_path(a.group, arm, model, p.room, p.id).exists()]
     print(f"{len(todo)} runs to record", flush=True)
@@ -101,6 +96,7 @@ async def main() -> None:
             for attempt in (1, 2, 3):
                 try:
                     run = await record(a.group, person, arm, model)
+                    run["asked"] = attempt  # More than 1 if it first gave up without a plan, or Claude Code failed.
                     break
                 except (RuntimeError, asyncio.TimeoutError) as problem:
                     print(f"  {person.id} {arm} {model} try {attempt}: {problem!r}", flush=True)
