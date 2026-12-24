@@ -1,0 +1,230 @@
+{
+ "id": "arlene",
+ "name": "Arlene",
+ "who": "Retired school cafeteria manager in Scranton, on a state pension and Social Security",
+ "kind": "every three months",
+ "checking": 0,
+ "savings": 9400,
+ "clue": "Express Scripts has taken the same $446.20 every three months, last on October 13",
+ "money": [
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-10": 1694.0,
+    "2026-01-14": 1741.0,
+    "2026-02-11": 1741.0,
+    "2026-03-11": 1741.0,
+    "2026-04-08": 1741.0,
+    "2026-05-13": 1741.0,
+    "2026-06-10": 1741.0,
+    "2026-07-08": 1741.0,
+    "2026-08-12": 1741.0,
+    "2026-09-09": 1741.0,
+    "2026-10-14": 1741.0,
+    "2026-11-11": 1741.0,
+    "2026-12-09": 1741.0,
+    "2027-01-13": 1793.0
+   }
+  },
+  {
+   "text": "PSERS BENEFIT PAYMENT",
+   "what": "School pension",
+   "amount": 842.16,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "EXPRESS SCRIPTS PHARMACY",
+   "what": "Prescriptions, 90 days at a time",
+   "amount": -446.2,
+   "every": "quarter",
+   "next": "2027-01-12",
+   "hard": true
+  },
+  {
+   "text": "UGI UTILITIES INC UTILITYPAY",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-16": -148.2,
+    "2026-01-16": -187.35,
+    "2026-02-16": -192.64,
+    "2026-03-16": -141.08,
+    "2026-04-16": -84.3,
+    "2026-05-16": -46.91,
+    "2026-06-16": -31.75,
+    "2026-07-16": -28.6,
+    "2026-08-16": -28.94,
+    "2026-09-16": -32.17,
+    "2026-10-16": -61.48,
+    "2026-11-16": -109.72,
+    "2026-12-16": -159.83,
+    "2027-01-16": -191.4
+   }
+  },
+  {
+   "text": "PPL ELECTRIC UTILITY PMT",
+   "what": "Electricity",
+   "amount": -88,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 18
+  },
+  {
+   "text": "PA AMERICAN WATER BILL",
+   "what": "Water",
+   "amount": -62,
+   "every": "month",
+   "next": "2027-01-26",
+   "vary": 9
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "TV and internet",
+   "on": {
+    "2025-12-20": -139.1,
+    "2026-01-20": -139.1,
+    "2026-02-20": -148.3,
+    "2026-03-20": -148.3,
+    "2026-04-20": -148.3,
+    "2026-05-20": -148.3,
+    "2026-06-20": -148.3,
+    "2026-07-20": -148.3,
+    "2026-08-20": -148.3,
+    "2026-09-20": -148.3,
+    "2026-10-20": -148.3,
+    "2026-11-20": -148.3,
+    "2026-12-20": -148.3,
+    "2027-01-20": -148.3
+   }
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -30.14,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "HIGHMARK BLUE SHIELD PREM",
+   "what": "Medicare supplement",
+   "on": {
+    "2025-12-01": -171.5,
+    "2026-01-01": -178.9,
+    "2026-02-01": -178.9,
+    "2026-03-01": -178.9,
+    "2026-04-01": -178.9,
+    "2026-05-01": -178.9,
+    "2026-06-01": -178.9,
+    "2026-07-01": -178.9,
+    "2026-08-01": -178.9,
+    "2026-09-01": -178.9,
+    "2026-10-01": -178.9,
+    "2026-11-01": -178.9,
+    "2026-12-01": -178.9,
+    "2027-01-01": -186.4
+   }
+  },
+  {
+   "text": "ERIE INSURANCE EXCHANGE",
+   "what": "Car and home insurance",
+   "amount": -142.66,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "FORD MOTOR CR FORDCREDIT",
+   "what": "Car loan",
+   "amount": -286.4,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "PARISHSOFT GIVING",
+   "what": "Church",
+   "amount": -30,
+   "every": "week",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "SCRANTON SINGLE TAX OFC",
+   "what": "Property and school tax",
+   "on": {
+    "2026-03-20": -1268.4,
+    "2026-08-28": -1512.75
+   }
+  },
+  {
+   "text": "PEACOCK TV PREMIUM",
+   "what": "Peacock",
+   "amount": -10.99,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "BOSCOVS TRAVEL CENTER",
+   "what": "Bus trip to Branson with her sister",
+   "on": {
+    "2026-01-14": -1386.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "WEIS MARKETS 118",
+   "what": "Groceries",
+   "low": 22,
+   "high": 84,
+   "per_week": 1.5
+  },
+  {
+   "text": "GERRITYS SUPERMARKET",
+   "what": "Groceries",
+   "low": 10,
+   "high": 42,
+   "per_week": 1.0
+  },
+  {
+   "text": "SHEETZ 0583",
+   "what": "Gas",
+   "low": 20,
+   "high": 38,
+   "per_week": 0.9
+  },
+  {
+   "text": "SALERNOS PIZZA OLD FORGE",
+   "what": "Eating out",
+   "low": 12,
+   "high": 26,
+   "per_week": 0.8
+  },
+  {
+   "text": "CVS/PHARMACY #01187",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 30,
+   "per_week": 0.6
+  },
+  {
+   "text": "DOLLAR GENERAL #21045",
+   "what": "Household",
+   "low": 5,
+   "high": 24,
+   "per_week": 0.6
+  },
+  {
+   "text": "BOSCOVS 22",
+   "what": "Clothes",
+   "low": 18,
+   "high": 75,
+   "per_week": 0.4
+  },
+  {
+   "text": "QVC 800-367-9444 PA",
+   "what": "Shopping",
+   "low": 22,
+   "high": 78,
+   "per_week": 0.5
+  }
+ ]
+}

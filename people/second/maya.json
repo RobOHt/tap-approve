@@ -1,0 +1,198 @@
+{
+ "id": "maya",
+ "name": "Maya",
+ "who": "Student in Iowa City with a bookstore job and monthly money from her mother",
+ "kind": "uneven dates",
+ "checking": 0,
+ "savings": 1450,
+ "clue": "OmegaFi took chapter dues on January 26, March 10, August 31 and October 13, the big ones when a semester starts",
+ "money": [
+  {
+   "text": "RIVERBANK BOOKS PAYROLL",
+   "what": "Bookstore job",
+   "amount": 238,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 62
+  },
+  {
+   "text": "CEDAR VALLEY LABS PAYROLL",
+   "what": "Summer internship",
+   "on": {
+    "2026-06-12": 1386.2,
+    "2026-06-26": 1452.8,
+    "2026-07-10": 1452.8,
+    "2026-07-24": 1452.8,
+    "2026-08-07": 1319.45
+   }
+  },
+  {
+   "text": "ZELLE FROM PATRICIA LARSEN",
+   "what": "From her mother",
+   "amount": 800,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true
+  },
+  {
+   "text": "BURLINGTON ST APTS WEB PMTS",
+   "what": "Rent for a room",
+   "on": {
+    "2025-12-02": -655.0,
+    "2026-01-02": -655.0,
+    "2026-02-02": -655.0,
+    "2026-03-02": -655.0,
+    "2026-04-02": -655.0,
+    "2026-05-02": -655.0,
+    "2026-06-02": -655.0,
+    "2026-07-02": -655.0,
+    "2026-08-02": -685.0,
+    "2026-09-02": -685.0,
+    "2026-10-02": -685.0,
+    "2026-11-02": -685.0,
+    "2026-12-02": -685.0,
+    "2027-01-02": -685.0
+   }
+  },
+  {
+   "text": "OMEGAFI *CHAPTER DUES",
+   "what": "Sorority dues",
+   "on": {
+    "2026-01-26": -640.0,
+    "2026-03-10": -420.0,
+    "2026-08-31": -685.0,
+    "2026-10-13": -420.0,
+    "2027-01-25": -685.0
+   },
+   "hard": true
+  },
+  {
+   "text": "MIDAMERICAN ENERGY",
+   "what": "Her part of the power bill",
+   "amount": -41,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 13
+  },
+  {
+   "text": "MEDIACOM COMMUNICATIONS",
+   "what": "Internet",
+   "amount": -40,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify for students",
+   "on": {
+    "2025-12-12": -5.99,
+    "2026-01-12": -5.99,
+    "2026-02-12": -6.99,
+    "2026-03-12": -6.99,
+    "2026-04-12": -6.99,
+    "2026-05-12": -6.99,
+    "2026-06-12": -6.99,
+    "2026-07-12": -6.99,
+    "2026-08-12": -6.99,
+    "2026-09-12": -6.99,
+    "2026-10-12": -6.99,
+    "2026-11-12": -6.99,
+    "2026-12-12": -6.99,
+    "2027-01-12": -6.99
+   }
+  },
+  {
+   "text": "OPENAI *CHATGPT SUBSCR",
+   "what": "ChatGPT",
+   "amount": -20,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "AMAZON PRIME STUDENT",
+   "what": "Amazon Prime",
+   "amount": -7.49,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "APPLE.COM/BILL",
+   "what": "iCloud",
+   "amount": -0.99,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 5077",
+   "what": "Summer pay put away",
+   "on": {
+    "2026-08-10": -2900.0
+   }
+  },
+  {
+   "text": "AIRBNB * HMQ3XKTR",
+   "what": "Her part of a spring break house",
+   "on": {
+    "2026-02-19": -412.6
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HY-VEE 1290",
+   "what": "Groceries",
+   "low": 14,
+   "high": 64,
+   "per_week": 1.4
+  },
+  {
+   "text": "PANCHEROS 012",
+   "what": "Lunch",
+   "low": 10,
+   "high": 16,
+   "per_week": 1.5
+  },
+  {
+   "text": "CASEYS #2745",
+   "what": "Snacks and gas",
+   "low": 6,
+   "high": 32,
+   "per_week": 0.8
+  },
+  {
+   "text": "JAVA HOUSE WASHINGTON ST",
+   "what": "Coffee",
+   "low": 4,
+   "high": 10,
+   "per_week": 2.2
+  },
+  {
+   "text": "TST* PED MALL TAP",
+   "what": "Going out",
+   "low": 8,
+   "high": 30,
+   "per_week": 1.6
+  },
+  {
+   "text": "TARGET T-1764",
+   "what": "Shopping",
+   "low": 12,
+   "high": 70,
+   "per_week": 0.5
+  },
+  {
+   "text": "UBER *TRIP",
+   "what": "Rides",
+   "low": 7,
+   "high": 19,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #10451",
+   "what": "Drugstore",
+   "low": 5,
+   "high": 24,
+   "per_week": 0.3
+  }
+ ]
+}

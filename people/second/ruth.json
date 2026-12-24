@@ -1,0 +1,218 @@
+{
+ "id": "ruth",
+ "name": "Ruth",
+ "who": "Retired teacher in Maine, on a state pension and a little Social Security",
+ "kind": "card",
+ "checking": 0,
+ "savings": 8900,
+ "card": {
+  "name": "Discover it",
+  "owed": 2742.65
+ },
+ "clue": "Discover takes the whole balance on the 9th, usually about $400, and $2,742.65 is owed after a dental implant",
+ "money": [
+  {
+   "text": "MAINEPERS RETIREMENT",
+   "what": "Teacher's pension",
+   "amount": 2086.3,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-24": 742.0,
+    "2026-01-28": 763.0,
+    "2026-02-25": 763.0,
+    "2026-03-25": 763.0,
+    "2026-04-22": 763.0,
+    "2026-05-27": 763.0,
+    "2026-06-24": 763.0,
+    "2026-07-22": 763.0,
+    "2026-08-26": 763.0,
+    "2026-09-23": 763.0,
+    "2026-10-28": 763.0,
+    "2026-11-25": 763.0,
+    "2026-12-23": 763.0,
+    "2027-01-27": 786.0
+   }
+  },
+  {
+   "text": "DISCOVER E-PAYMENT",
+   "what": "Card, paid in full",
+   "on": {
+    "2025-12-09": -412.35,
+    "2026-01-09": -386.1,
+    "2026-02-09": -341.87,
+    "2026-03-09": -402.66,
+    "2026-04-09": -358.24,
+    "2026-05-09": -437.91,
+    "2026-06-09": -466.02,
+    "2026-07-09": -512.78,
+    "2026-08-09": -471.35,
+    "2026-09-09": -394.5,
+    "2026-10-09": -367.19,
+    "2026-11-09": -428.84,
+    "2026-12-09": -455.63,
+    "2027-01-09": -2742.65
+   },
+   "hard": true
+  },
+  {
+   "text": "CENTRAL MAINE POW CMP BILL",
+   "what": "Electricity, which also heats the house",
+   "on": {
+    "2025-12-16": -231.4,
+    "2026-01-16": -284.9,
+    "2026-02-16": -276.3,
+    "2026-03-16": -201.7,
+    "2026-04-16": -138.2,
+    "2026-05-16": -96.4,
+    "2026-06-16": -88.9,
+    "2026-07-16": -104.6,
+    "2026-08-16": -101.8,
+    "2026-09-16": -86.3,
+    "2026-10-16": -112.5,
+    "2026-11-16": -168.7,
+    "2026-12-16": -238.6,
+    "2027-01-16": -289.1
+   }
+  },
+  {
+   "text": "BRUNSWICK TOPSHAM WATER",
+   "what": "Water",
+   "amount": -36,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 4
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "TV and internet",
+   "on": {
+    "2025-12-13": -119.95,
+    "2026-01-13": -128.5,
+    "2026-02-13": -128.5,
+    "2026-03-13": -128.5,
+    "2026-04-13": -128.5,
+    "2026-05-13": -128.5,
+    "2026-06-13": -128.5,
+    "2026-07-13": -128.5,
+    "2026-08-13": -128.5,
+    "2026-09-13": -128.5,
+    "2026-10-13": -128.5,
+    "2026-11-13": -128.5,
+    "2026-12-13": -128.5,
+    "2027-01-13": -128.5
+   }
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -25.1,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "AETNA MEDICARE SUPP",
+   "what": "Medicare supplement",
+   "amount": -164.3,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "CONCORD GROUP INS",
+   "what": "Car and home insurance",
+   "amount": -137.2,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "TOWN OF BRUNSWICK TAX",
+   "what": "Property tax",
+   "amount": -1964.2,
+   "every": "6 months",
+   "next": "2027-04-15"
+  },
+  {
+   "text": "BATH SAVINGS LOAN PMT",
+   "what": "Loan for the heat pumps",
+   "amount": -218.4,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "CASCO BAY YMCA",
+   "what": "Pool",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "MAINE PUBLIC BROADCASTING",
+   "what": "Public radio",
+   "amount": -20,
+   "every": "month",
+   "next": "2027-01-06"
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HANNAFORD #8144",
+   "what": "Groceries",
+   "low": 24,
+   "high": 88,
+   "per_week": 1.4
+  },
+  {
+   "text": "SHAWS #0412",
+   "what": "Groceries",
+   "low": 10,
+   "high": 44,
+   "per_week": 0.5
+  },
+  {
+   "text": "RENYS TOPSHAM",
+   "what": "Household",
+   "low": 10,
+   "high": 60,
+   "per_week": 0.6
+  },
+  {
+   "text": "IRVING OIL 0382",
+   "what": "Gas",
+   "low": 24,
+   "high": 42,
+   "per_week": 0.7
+  },
+  {
+   "text": "AROMA JOES 71",
+   "what": "Coffee",
+   "low": 4,
+   "high": 9,
+   "per_week": 1.2
+  },
+  {
+   "text": "TST* MAINE ST FISH HOUSE",
+   "what": "Eating out",
+   "low": 18,
+   "high": 46,
+   "per_week": 0.9
+  },
+  {
+   "text": "WALGREENS #11927",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.5
+  },
+  {
+   "text": "SQ *TIDY COVE CLEANING",
+   "what": "Cleaner",
+   "low": 80,
+   "high": 90,
+   "per_week": 0.4
+  }
+ ]
+}

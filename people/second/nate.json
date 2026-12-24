@@ -1,0 +1,225 @@
+{
+ "id": "nate",
+ "name": "Nate",
+ "who": "Sells solar panels in Utah, paid a base every second Friday and commission on the 15th",
+ "kind": "card",
+ "checking": 0,
+ "savings": 5400,
+ "card": {
+  "name": "Apple Card",
+  "owed": 3486.12
+ },
+ "clue": "The Apple Card is paid in full on the last day of every month, usually about $1,100, and $3,486.12 is owed after a computer and holiday flights",
+ "money": [
+  {
+   "text": "WASATCH ROOF SOLAR PAYROLL",
+   "what": "Base pay",
+   "amount": 1412.6,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "WASATCH ROOF SOLAR COMM",
+   "what": "Commission",
+   "on": {
+    "2025-12-15": 3120.4,
+    "2026-01-15": 1684.2,
+    "2026-02-15": 1215.9,
+    "2026-03-15": 2460.3,
+    "2026-04-15": 3388.7,
+    "2026-05-15": 4102.5,
+    "2026-06-15": 4516.8,
+    "2026-07-15": 3974.1,
+    "2026-08-15": 3640.6,
+    "2026-09-15": 3218.2,
+    "2026-10-15": 2705.9,
+    "2026-11-15": 2180.4,
+    "2026-12-15": 1942.7,
+    "2027-01-15": 1530.8
+   }
+  },
+  {
+   "text": "APPLECARD GSBANK PAYMENT",
+   "what": "Card, paid in full",
+   "on": {
+    "2025-12-31": -1284.6,
+    "2026-01-31": -1018.35,
+    "2026-02-28": -942.71,
+    "2026-03-31": -1106.28,
+    "2026-04-30": -987.4,
+    "2026-05-31": -1162.93,
+    "2026-06-30": -1088.16,
+    "2026-07-31": -1240.07,
+    "2026-08-31": -1131.52,
+    "2026-09-30": -968.84,
+    "2026-10-31": -1054.3,
+    "2026-11-30": -1097.66,
+    "2026-12-31": -3486.12
+   },
+   "hard": true
+  },
+  {
+   "text": "SECURITY NATIONAL MTG",
+   "what": "Mortgage",
+   "amount": -2084.9,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "ROCKY MTN POWER BILL PAYMT",
+   "what": "Electricity",
+   "on": {
+    "2025-12-12": -96.2,
+    "2026-01-12": -104.8,
+    "2026-02-12": -98.3,
+    "2026-03-12": -87.9,
+    "2026-04-12": -82.4,
+    "2026-05-12": -94.6,
+    "2026-06-12": -141.3,
+    "2026-07-12": -198.7,
+    "2026-08-12": -191.2,
+    "2026-09-12": -136.8,
+    "2026-10-12": -89.5,
+    "2026-11-12": -88.1,
+    "2026-12-12": -99.4,
+    "2027-01-12": -107.6
+   }
+  },
+  {
+   "text": "ENBRIDGE GAS UT PAYMENT",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-21": -126.4,
+    "2026-01-21": -168.9,
+    "2026-02-21": -157.2,
+    "2026-03-21": -108.3,
+    "2026-04-21": -71.6,
+    "2026-05-21": -42.8,
+    "2026-06-21": -28.9,
+    "2026-07-21": -25.7,
+    "2026-08-21": -25.9,
+    "2026-09-21": -30.4,
+    "2026-10-21": -52.7,
+    "2026-11-21": -94.1,
+    "2026-12-21": -131.8,
+    "2027-01-21": -172.3
+   }
+  },
+  {
+   "text": "CITY OF OREM UTILITIES",
+   "what": "Water and trash",
+   "amount": -92,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 14
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phones",
+   "amount": -155,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "ALLY ALLY PAYMT",
+   "what": "Car loan",
+   "amount": -462.1,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "BEAR RIVER INSURANCE",
+   "what": "Car insurance",
+   "amount": -188.4,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "CH OF JC LDS DONATIONS",
+   "what": "Church",
+   "amount": -460,
+   "every": "month",
+   "next": "2027-01-03",
+   "any_day": true
+  },
+  {
+   "text": "ONLINE TRANSFER FROM SAV 8160",
+   "what": "From savings in a slow month",
+   "on": {
+    "2026-02-20": 1500.0
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 8160",
+   "what": "To savings in a good month",
+   "on": {
+    "2026-06-18": -1200.0
+   }
+  },
+  {
+   "text": "DISNEY PLUS",
+   "what": "Disney+",
+   "amount": -18.99,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "AIRBNB * HMXQ4ZKTRB",
+   "what": "Cabin for a ski week",
+   "on": {
+    "2026-01-16": -864.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SMITHS FOOD #4162",
+   "what": "Groceries",
+   "low": 38,
+   "high": 152,
+   "per_week": 1.0
+  },
+  {
+   "text": "COSTCO WHSE #0115",
+   "what": "Groceries",
+   "low": 70,
+   "high": 260,
+   "per_week": 0.4
+  },
+  {
+   "text": "MAVERIK #327",
+   "what": "Gas",
+   "low": 30,
+   "high": 58,
+   "per_week": 0.9
+  },
+  {
+   "text": "SWIG 021",
+   "what": "Drinks",
+   "low": 4,
+   "high": 14,
+   "per_week": 1.6
+  },
+  {
+   "text": "CAFE RIO 108",
+   "what": "Takeout",
+   "low": 18,
+   "high": 52,
+   "per_week": 0.5
+  },
+  {
+   "text": "WAL-MART #1768",
+   "what": "Shopping",
+   "low": 20,
+   "high": 95,
+   "per_week": 0.4
+  }
+ ]
+}

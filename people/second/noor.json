@@ -1,0 +1,198 @@
+{
+ "id": "noor",
+ "name": "Noor",
+ "who": "Medical resident in Dearborn, paid every second Thursday",
+ "kind": "every month",
+ "checking": 0,
+ "savings": 5200,
+ "card": {
+  "name": "Chase Freedom Unlimited",
+  "owed": 846.32
+ },
+ "money": [
+  {
+   "text": "WESTERN LAKES MED CTR PAYROLL",
+   "what": "Paycheck",
+   "on": {
+    "2025-12-11": 2034.62,
+    "2025-12-25": 2034.62,
+    "2026-01-08": 2034.62,
+    "2026-01-22": 2034.62,
+    "2026-02-05": 2034.62,
+    "2026-02-19": 2034.62,
+    "2026-03-05": 2034.62,
+    "2026-03-19": 2034.62,
+    "2026-04-02": 2034.62,
+    "2026-04-16": 2034.62,
+    "2026-04-30": 2034.62,
+    "2026-05-14": 2034.62,
+    "2026-05-28": 2034.62,
+    "2026-06-11": 2034.62,
+    "2026-06-25": 2034.62,
+    "2026-07-09": 2093.18,
+    "2026-07-23": 2093.18,
+    "2026-08-06": 2093.18,
+    "2026-08-20": 2093.18,
+    "2026-09-03": 2093.18,
+    "2026-09-17": 2093.18,
+    "2026-10-01": 2093.18,
+    "2026-10-15": 2093.18,
+    "2026-10-29": 2093.18,
+    "2026-11-12": 2093.18,
+    "2026-11-26": 2093.18,
+    "2026-12-10": 2093.18,
+    "2026-12-24": 2093.18,
+    "2027-01-07": 2093.18,
+    "2027-01-21": 2093.18
+   }
+  },
+  {
+   "text": "CHASE CREDIT CRD AUTOPAY",
+   "what": "Card, paid in full",
+   "on": {
+    "2025-12-20": -712.06,
+    "2026-01-20": -934.18,
+    "2026-02-20": -688.41,
+    "2026-03-20": -1020.77,
+    "2026-04-20": -764.25,
+    "2026-05-20": -802.93,
+    "2026-06-20": -911.5,
+    "2026-07-20": -1038.16,
+    "2026-08-20": -745.62,
+    "2026-09-20": -798.07,
+    "2026-10-20": -870.34,
+    "2026-11-20": -826.19,
+    "2026-12-20": -961.88,
+    "2027-01-20": -846.32
+   }
+  },
+  {
+   "text": "YSI*FAIRLANE TOWN APTS",
+   "what": "Rent",
+   "amount": -1380,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "DTE ENERGY PAYMENT",
+   "what": "Electricity and gas",
+   "amount": -92,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 24
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phone",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "HONDA PMT 8004451358",
+   "what": "Car loan",
+   "amount": -334.18,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "PROGRESSIVE *INSURANCE",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-10": -241.75,
+    "2026-01-10": -241.75,
+    "2026-02-10": -241.75,
+    "2026-03-10": -241.75,
+    "2026-04-10": -241.75,
+    "2026-05-10": -256.3,
+    "2026-06-10": -256.3,
+    "2026-07-10": -256.3,
+    "2026-08-10": -256.3,
+    "2026-09-10": -256.3,
+    "2026-10-10": -256.3,
+    "2026-11-10": -248.5,
+    "2026-12-10": -248.5,
+    "2027-01-10": -248.5
+   }
+  },
+  {
+   "text": "DEPT EDUCATION STUDENT LN",
+   "what": "Student loan",
+   "amount": -212.4,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "APPLE.COM/BILL",
+   "what": "iCloud",
+   "amount": -2.99,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "FID BKG SVC LLC MONEYLINE",
+   "what": "To a Roth account",
+   "amount": -375,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "FSMB USMLE STEP 3",
+   "what": "Board exam",
+   "on": {
+    "2026-03-09": -925.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0684",
+   "what": "Groceries",
+   "low": 24,
+   "high": 88,
+   "per_week": 1.2
+  },
+  {
+   "text": "WESTERN LAKES CAFETERIA",
+   "what": "Lunch at work",
+   "low": 6,
+   "high": 14,
+   "per_week": 2.6
+  },
+  {
+   "text": "TIM HORTONS #914782",
+   "what": "Coffee",
+   "low": 3,
+   "high": 9,
+   "per_week": 2.2
+  },
+  {
+   "text": "SPEEDWAY 08820",
+   "what": "Gas",
+   "low": 24,
+   "high": 44,
+   "per_week": 0.8
+  },
+  {
+   "text": "SQ *CEDAR BAKERY",
+   "what": "Bakery",
+   "low": 8,
+   "high": 32,
+   "per_week": 0.9
+  },
+  {
+   "text": "TARGET T-0862",
+   "what": "Shopping",
+   "low": 14,
+   "high": 78,
+   "per_week": 0.6
+  }
+ ]
+}

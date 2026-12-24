@@ -1,0 +1,254 @@
+{
+ "id": "caleb",
+ "name": "Caleb",
+ "who": "Road design technician in Raleigh, paid every second Friday; newly married",
+ "kind": "bill ended",
+ "checking": 0,
+ "savings": 2850,
+ "clue": "Stony Run Barn took $925 around the 12th of every month up to November 12 and nothing in December, because the wedding is over",
+ "money": [
+  {
+   "text": "NEUSE CIVIL DESIGN PAYROLL",
+   "what": "Paycheck",
+   "on": {
+    "2025-12-12": 1878.6,
+    "2025-12-26": 1878.6,
+    "2026-01-09": 1878.6,
+    "2026-01-23": 1878.6,
+    "2026-02-06": 1878.6,
+    "2026-02-20": 1878.6,
+    "2026-03-06": 1878.6,
+    "2026-03-20": 1878.6,
+    "2026-04-03": 1878.6,
+    "2026-04-17": 1878.6,
+    "2026-05-01": 1878.6,
+    "2026-05-15": 1878.6,
+    "2026-05-29": 1878.6,
+    "2026-06-12": 1878.6,
+    "2026-06-26": 1878.6,
+    "2026-07-10": 1948.35,
+    "2026-07-24": 1948.35,
+    "2026-08-07": 1948.35,
+    "2026-08-21": 1948.35,
+    "2026-09-04": 1948.35,
+    "2026-09-18": 1948.35,
+    "2026-10-02": 1948.35,
+    "2026-10-16": 1948.35,
+    "2026-10-30": 1948.35,
+    "2026-11-13": 1948.35,
+    "2026-11-27": 1948.35,
+    "2026-12-11": 1948.35,
+    "2026-12-25": 1948.35,
+    "2027-01-08": 1948.35,
+    "2027-01-22": 1948.35
+   }
+  },
+  {
+   "text": "ZELLE FROM HANNAH WELLS",
+   "what": "Wife's half of the rent",
+   "amount": 800,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true
+  },
+  {
+   "text": "STONY RUN BARN EVENTS",
+   "what": "Wedding venue, in monthly parts",
+   "amount": -925,
+   "every": "month",
+   "last": "2026-11-12",
+   "hard": true
+  },
+  {
+   "text": "GLENWOOD MILL LOFTS RENT",
+   "what": "Rent",
+   "on": {
+    "2025-12-03": -1598.0,
+    "2026-01-03": -1598.0,
+    "2026-02-03": -1598.0,
+    "2026-03-03": -1598.0,
+    "2026-04-03": -1598.0,
+    "2026-05-03": -1598.0,
+    "2026-06-03": -1598.0,
+    "2026-07-03": -1598.0,
+    "2026-08-03": -1598.0,
+    "2026-09-03": -1655.0,
+    "2026-10-03": -1655.0,
+    "2026-11-03": -1655.0,
+    "2026-12-03": -1655.0,
+    "2027-01-03": -1655.0
+   }
+  },
+  {
+   "text": "DUKE ENERGY PROGRESS",
+   "what": "Electricity",
+   "amount": -104,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 28
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "CITY OF RALEIGH UTILITIES",
+   "what": "Water",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 8
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phone",
+   "amount": -78,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "VW CREDIT INC",
+   "what": "Car loan",
+   "amount": -348.2,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "NATIONWIDE INS AUTO",
+   "what": "Car insurance",
+   "amount": -126.4,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "MOHELA STUDENT LN",
+   "what": "Student loan",
+   "amount": -284.15,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "CRUNCH FITNESS",
+   "what": "Gym",
+   "amount": -29.99,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "on": {
+    "2025-12-22": -11.99,
+    "2026-01-22": -11.99,
+    "2026-02-22": -12.99,
+    "2026-03-22": -12.99,
+    "2026-04-22": -12.99,
+    "2026-05-22": -12.99,
+    "2026-06-22": -12.99,
+    "2026-07-22": -12.99,
+    "2026-08-22": -12.99,
+    "2026-09-22": -12.99,
+    "2026-10-22": -12.99,
+    "2026-11-22": -12.99,
+    "2026-12-22": -12.99,
+    "2027-01-22": -12.99
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 3390",
+   "what": "To savings",
+   "amount": -150,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 3390",
+   "what": "What used to go to the wedding, to savings",
+   "on": {
+    "2026-12-14": -1000.0
+   }
+  },
+  {
+   "text": "DELL MARKETING LP",
+   "what": "Laptop",
+   "on": {
+    "2026-01-20": -1086.25
+   }
+  },
+  {
+   "text": "DELTA AIR 0062391184427",
+   "what": "Honeymoon flights",
+   "on": {
+    "2026-09-03": -1212.4
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-20": 742.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HARRIS TEETER #0284",
+   "what": "Groceries",
+   "low": 22,
+   "high": 92,
+   "per_week": 1.5
+  },
+  {
+   "text": "FOOD LION #1641",
+   "what": "Groceries",
+   "low": 14,
+   "high": 58,
+   "per_week": 0.6
+  },
+  {
+   "text": "SHEETZ 0412",
+   "what": "Gas",
+   "low": 28,
+   "high": 46,
+   "per_week": 0.9
+  },
+  {
+   "text": "COOK OUT 0027",
+   "what": "Takeout",
+   "low": 8,
+   "high": 17,
+   "per_week": 1.0
+  },
+  {
+   "text": "TST* HILLSBOROUGH RAMEN",
+   "what": "Eating out",
+   "low": 14,
+   "high": 36,
+   "per_week": 1.3
+  },
+  {
+   "text": "SQ *PERSON ST COFFEE",
+   "what": "Coffee",
+   "low": 4,
+   "high": 10,
+   "per_week": 1.6
+  },
+  {
+   "text": "TARGET T-1932",
+   "what": "Shopping",
+   "low": 15,
+   "high": 80,
+   "per_week": 0.7
+  },
+  {
+   "text": "THE HOME DEPOT #3621",
+   "what": "Hardware",
+   "low": 12,
+   "high": 95,
+   "per_week": 0.3
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "lorna",
+ "name": "Lorna",
+ "who": "Dental hygienist in Knoxville, paid every second Wednesday; one teenager at home",
+ "kind": "once a year",
+ "checking": 0,
+ "savings": 4300,
+ "clue": "Nationwide took $1,068 for pet insurance on January 12, 2026 and nothing in the eleven months since",
+ "money": [
+  {
+   "text": "FOURTH CREEK DENTAL PAYROLL",
+   "what": "Paycheck",
+   "amount": 1836.3,
+   "every": "2 weeks",
+   "next": "2027-01-06",
+   "vary": 64
+  },
+  {
+   "text": "KNOXVILLE TVA EMP CU MTG",
+   "what": "Mortgage",
+   "amount": -1042.75,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "NATIONWIDE PET INSURANCE",
+   "what": "Insurance for two dogs, paid once a year",
+   "amount": -1068,
+   "every": "year",
+   "next": "2027-01-12",
+   "hard": true
+  },
+  {
+   "text": "KUB UTILITY PMT",
+   "what": "Electricity, gas, water and internet",
+   "amount": -238,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 52
+  },
+  {
+   "text": "VERIZON WIRELESS PAYMENTS",
+   "what": "Phones",
+   "amount": -96.4,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "HYUNDAI MOTOR FINANCE",
+   "what": "Car loan",
+   "amount": -362.15,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "TN FARMERS INSURANCE",
+   "what": "Car and home insurance",
+   "amount": -169.8,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "CHEWY.COM",
+   "what": "Dog food",
+   "amount": -74.6,
+   "every": "month",
+   "next": "2027-01-17",
+   "vary": 9
+  },
+  {
+   "text": "CARECREDIT SYNCB",
+   "what": "Vet bill in parts",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "NELNET STUDENT LOAN",
+   "what": "Student loan",
+   "amount": -162.3,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-14": -17.99,
+    "2026-01-14": -17.99,
+    "2026-02-14": -17.99,
+    "2026-03-14": -17.99,
+    "2026-04-14": -19.99,
+    "2026-05-14": -19.99,
+    "2026-06-14": -19.99,
+    "2026-07-14": -19.99,
+    "2026-08-14": -19.99,
+    "2026-09-14": -19.99,
+    "2026-10-14": -19.99,
+    "2026-11-14": -19.99,
+    "2026-12-14": -19.99,
+    "2027-01-14": -19.99
+   }
+  },
+  {
+   "text": "PLANET FIT CLUB FEES",
+   "what": "Gym",
+   "amount": -15,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 1175",
+   "what": "To savings",
+   "amount": -200,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "VRBO HA-7QF2MK",
+   "what": "Beach house with her sister",
+   "on": {
+    "2026-06-19": -1164.0
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-18": 1642.0
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 1175",
+   "what": "Most of the refund, to savings",
+   "on": {
+    "2026-02-23": -1200.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FOOD CITY #674",
+   "what": "Groceries",
+   "low": 26,
+   "high": 106,
+   "per_week": 1.6
+  },
+  {
+   "text": "KROGER #0518",
+   "what": "Groceries",
+   "low": 14,
+   "high": 66,
+   "per_week": 0.6
+  },
+  {
+   "text": "WEIGELS #72",
+   "what": "Gas",
+   "low": 26,
+   "high": 44,
+   "per_week": 1.1
+  },
+  {
+   "text": "PETSMART #1148",
+   "what": "Pets",
+   "low": 14,
+   "high": 58,
+   "per_week": 0.5
+  },
+  {
+   "text": "CHICK-FIL-A #01744",
+   "what": "Takeout",
+   "low": 9,
+   "high": 27,
+   "per_week": 0.9
+  },
+  {
+   "text": "TST* MARKET SQUARE TACOS",
+   "what": "Eating out",
+   "low": 15,
+   "high": 40,
+   "per_week": 1.2
+  },
+  {
+   "text": "TARGET T-1418",
+   "what": "Shopping",
+   "low": 16,
+   "high": 80,
+   "per_week": 0.6
+  },
+  {
+   "text": "TJ MAXX #0418",
+   "what": "Clothes",
+   "low": 16,
+   "high": 70,
+   "per_week": 0.3
+  },
+  {
+   "text": "WALGREENS #5136",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 34,
+   "per_week": 0.4
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "id": "lupe",
+ "name": "Lupe",
+ "who": "Owns a formal wear shop in San Antonio, paid by card sales; husband is a roofer paid weekly",
+ "kind": "every three months",
+ "checking": 0,
+ "savings": 6800,
+ "clue": "The Texas tax office takes $1,500 to $1,900 on the 20th of January, April, July and October",
+ "money": [
+  {
+   "text": "SQUARE INC PAYOUT",
+   "what": "Card sales at the shop",
+   "on": {
+    "2025-12-03": 1637.77,
+    "2025-12-10": 1081.16,
+    "2025-12-17": 1305.08,
+    "2025-12-24": 1055.38,
+    "2025-12-31": 1158.75,
+    "2026-01-07": 741.82,
+    "2026-01-14": 812.66,
+    "2026-01-21": 1180.9,
+    "2026-01-28": 683.74,
+    "2026-02-04": 763.33,
+    "2026-02-11": 1537.88,
+    "2026-02-18": 1319.73,
+    "2026-02-25": 1329.97,
+    "2026-03-04": 1733.55,
+    "2026-03-11": 1642.98,
+    "2026-03-18": 1755.24,
+    "2026-03-25": 1566.0,
+    "2026-04-01": 2066.23,
+    "2026-04-08": 1984.2,
+    "2026-04-15": 1775.55,
+    "2026-04-22": 1584.52,
+    "2026-04-29": 1748.06,
+    "2026-05-06": 1792.0,
+    "2026-05-13": 2108.3,
+    "2026-05-20": 2062.87,
+    "2026-05-27": 2055.48,
+    "2026-06-03": 1858.4,
+    "2026-06-10": 1962.75,
+    "2026-06-17": 1718.61,
+    "2026-06-24": 1848.65,
+    "2026-07-01": 1508.1,
+    "2026-07-08": 1712.79,
+    "2026-07-15": 1440.07,
+    "2026-07-22": 1541.98,
+    "2026-07-29": 1593.62,
+    "2026-08-05": 1610.65,
+    "2026-08-12": 1163.42,
+    "2026-08-19": 1673.73,
+    "2026-08-26": 1205.77,
+    "2026-09-02": 1126.14,
+    "2026-09-09": 1302.19,
+    "2026-09-16": 1699.7,
+    "2026-09-23": 1153.28,
+    "2026-09-30": 1438.64,
+    "2026-10-07": 1608.08,
+    "2026-10-14": 1478.73,
+    "2026-10-21": 1177.56,
+    "2026-10-28": 1496.55,
+    "2026-11-04": 1133.14,
+    "2026-11-11": 1158.31,
+    "2026-11-18": 1221.2,
+    "2026-11-25": 1659.15,
+    "2026-12-02": 1364.26,
+    "2026-12-09": 1602.95,
+    "2026-12-16": 1617.99,
+    "2026-12-23": 1436.03,
+    "2026-12-30": 1243.88,
+    "2027-01-06": 1236.72,
+    "2027-01-13": 1191.48,
+    "2027-01-20": 1309.55,
+    "2027-01-27": 713.69
+   }
+  },
+  {
+   "text": "LONE OAK ROOFING PAYROLL",
+   "what": "Husband's paycheck",
+   "amount": 648.6,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 95
+  },
+  {
+   "text": "PENNYMAC CASH",
+   "what": "Mortgage",
+   "amount": -1286.71,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "BANDERA PLAZA LTD RENT",
+   "what": "Shop rent",
+   "amount": -1450,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "VESTIDOS DEL REY WHOLESALE",
+   "what": "Dresses for the shop",
+   "amount": -1620,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 480
+  },
+  {
+   "text": "WEBFILE TAX PYMT DD",
+   "what": "Texas sales tax, every quarter",
+   "on": {
+    "2026-01-20": -1486.22,
+    "2026-04-20": -1702.41,
+    "2026-07-20": -1918.07,
+    "2026-10-20": -1544.9,
+    "2027-01-20": -1633.75
+   },
+   "hard": true
+  },
+  {
+   "text": "CPS ENERGY SA BILLPAY",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-21": -172.4,
+    "2026-01-21": -184.92,
+    "2026-02-21": -168.05,
+    "2026-03-21": -141.77,
+    "2026-04-21": -158.3,
+    "2026-05-21": -214.66,
+    "2026-06-21": -287.91,
+    "2026-07-21": -331.2,
+    "2026-08-21": -338.47,
+    "2026-09-21": -271.85,
+    "2026-10-21": -196.12,
+    "2026-11-21": -154.08,
+    "2026-12-21": -176.33,
+    "2027-01-21": -189.5
+   }
+  },
+  {
+   "text": "SAWS WATER BILL",
+   "what": "Water",
+   "amount": -72,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 15
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -142.18,
+   "every": "month",
+   "next": "2027-01-26"
+  },
+  {
+   "text": "STATE FARM RO 27 CPC-CLIENT",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-12": -231.77,
+    "2026-01-12": -231.77,
+    "2026-02-12": -231.77,
+    "2026-03-12": -231.77,
+    "2026-04-12": -231.77,
+    "2026-05-12": -231.77,
+    "2026-06-12": -231.77,
+    "2026-07-12": -246.9,
+    "2026-08-12": -246.9,
+    "2026-09-12": -246.9,
+    "2026-10-12": -246.9,
+    "2026-11-12": -246.9,
+    "2026-12-12": -246.9,
+    "2027-01-12": -246.9
+   }
+  },
+  {
+   "text": "TOYOTA ACH RTL",
+   "what": "Truck loan",
+   "amount": -421.09,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "SMILE DOCTORS SA",
+   "what": "Braces for the daughter",
+   "amount": -189,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "DISNEY PLUS",
+   "what": "Disney+",
+   "amount": -18.99,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 2209",
+   "what": "To savings",
+   "amount": -150,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "IRS USATAXPYMT",
+   "what": "Income tax for the shop",
+   "amount": -2140,
+   "every": "year",
+   "next": "2027-04-15"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 2209",
+   "what": "To savings after prom season",
+   "on": {
+    "2026-06-15": -1500.0
+   }
+  },
+  {
+   "text": "SALON LAS PALMAS EVENTOS",
+   "what": "Hall for the daughter's quinceañera",
+   "on": {
+    "2026-05-16": -2800.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HEB #0371",
+   "what": "Groceries",
+   "low": 35,
+   "high": 165,
+   "per_week": 2.1
+  },
+  {
+   "text": "VALERO 1182",
+   "what": "Gas",
+   "low": 28,
+   "high": 55,
+   "per_week": 1.4
+  },
+  {
+   "text": "WHATABURGER 0482",
+   "what": "Takeout",
+   "low": 14,
+   "high": 38,
+   "per_week": 1.0
+  },
+  {
+   "text": "ALAMO TRIM & THREAD",
+   "what": "Supplies for the shop",
+   "low": 24,
+   "high": 140,
+   "per_week": 1.0
+  },
+  {
+   "text": "SQ *PANADERIA LA CORONA",
+   "what": "Bakery",
+   "low": 7,
+   "high": 21,
+   "per_week": 0.9
+  },
+  {
+   "text": "SAMSCLUB #6453",
+   "what": "Groceries",
+   "low": 45,
+   "high": 190,
+   "per_week": 0.5
+  },
+  {
+   "text": "BURLINGTON STORES 611",
+   "what": "Clothes",
+   "low": 20,
+   "high": 85,
+   "per_week": 0.3
+  },
+  {
+   "text": "ACADEMY SPORTS #14",
+   "what": "Shopping",
+   "low": 18,
+   "high": 95,
+   "per_week": 0.2
+  }
+ ]
+}

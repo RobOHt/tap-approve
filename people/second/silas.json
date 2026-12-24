@@ -1,0 +1,226 @@
+{
+ "id": "silas",
+ "name": "Silas",
+ "who": "Aircraft mechanic in Anchorage, paid every second Friday, with veterans' disability",
+ "kind": "card",
+ "checking": 0,
+ "savings": 6600,
+ "card": {
+  "name": "USAA Preferred Cash Rewards",
+  "owed": 3912.77
+ },
+ "clue": "USAA takes the whole card balance on the 11th, usually about $690, and $3,912.77 is owed after a new transmission",
+ "money": [
+  {
+   "text": "TURNAGAIN AERO SVCS PAYROLL",
+   "what": "Paycheck",
+   "amount": 2164.1,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 120
+  },
+  {
+   "text": "VACP TREAS 310 XXVA BENEF",
+   "what": "Veterans' disability benefit",
+   "on": {
+    "2025-12-01": 1395.93,
+    "2026-01-01": 1435.02,
+    "2026-02-01": 1435.02,
+    "2026-03-01": 1435.02,
+    "2026-04-01": 1435.02,
+    "2026-05-01": 1435.02,
+    "2026-06-01": 1435.02,
+    "2026-07-01": 1435.02,
+    "2026-08-01": 1435.02,
+    "2026-09-01": 1435.02,
+    "2026-10-01": 1435.02,
+    "2026-11-01": 1435.02,
+    "2026-12-01": 1435.02,
+    "2027-01-01": 1478.07
+   }
+  },
+  {
+   "text": "USAA CREDIT CARD PAYMENT",
+   "what": "Card, paid in full",
+   "on": {
+    "2025-12-11": -688.2,
+    "2026-01-11": -741.55,
+    "2026-02-11": -612.48,
+    "2026-03-11": -580.36,
+    "2026-04-11": -655.71,
+    "2026-05-11": -702.13,
+    "2026-06-11": -634.9,
+    "2026-07-11": -811.27,
+    "2026-08-11": -768.44,
+    "2026-09-11": -597.62,
+    "2026-10-11": -671.05,
+    "2026-11-11": -729.38,
+    "2026-12-11": -846.91,
+    "2027-01-11": -3912.77
+   },
+   "hard": true
+  },
+  {
+   "text": "GLOBAL CU MORTGAGE",
+   "what": "Mortgage",
+   "amount": -2196.4,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "CHUGACH ELECTRIC ASSN",
+   "what": "Electricity",
+   "amount": -148,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 29
+  },
+  {
+   "text": "ENSTAR NATURAL GAS",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-19": -198.6,
+    "2026-01-19": -231.4,
+    "2026-02-19": -224.8,
+    "2026-03-19": -186.9,
+    "2026-04-19": -132.5,
+    "2026-05-19": -84.6,
+    "2026-06-19": -58.2,
+    "2026-07-19": -51.7,
+    "2026-08-19": -54.9,
+    "2026-09-19": -76.3,
+    "2026-10-19": -118.4,
+    "2026-11-19": -167.2,
+    "2026-12-19": -204.1,
+    "2027-01-19": -236.7
+   }
+  },
+  {
+   "text": "AWWU WATER ANCHORAGE",
+   "what": "Water",
+   "amount": -118.6,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "GCI COMMUNICATION",
+   "what": "Internet",
+   "amount": -129.99,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -121.3,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "USAA P&C INT AUTOPAY",
+   "what": "Car insurance",
+   "amount": -182.25,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "GM FINANCIAL GMF PYMT",
+   "what": "Truck loan",
+   "amount": -538.4,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "THE ALASKA CLUB",
+   "what": "Gym",
+   "amount": -89,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-09": -17.99,
+    "2026-01-09": -17.99,
+    "2026-02-09": -17.99,
+    "2026-03-09": -17.99,
+    "2026-04-09": -19.99,
+    "2026-05-09": -19.99,
+    "2026-06-09": -19.99,
+    "2026-07-09": -19.99,
+    "2026-08-09": -19.99,
+    "2026-09-09": -19.99,
+    "2026-10-09": -19.99,
+    "2026-11-09": -19.99,
+    "2026-12-09": -19.99,
+    "2027-01-09": -19.99
+   }
+  },
+  {
+   "text": "STATE OF ALASKA PFD",
+   "what": "Alaska's yearly dividend",
+   "on": {
+    "2026-10-01": 1000.0
+   }
+  },
+  {
+   "text": "SPORTSMANS WHSE ANCHORAGE",
+   "what": "Hunting gear",
+   "on": {
+    "2026-08-14": -684.5
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "CARRS #1805",
+   "what": "Groceries",
+   "low": 32,
+   "high": 138,
+   "per_week": 1.2
+  },
+  {
+   "text": "FRED MEYER #0018",
+   "what": "Groceries",
+   "low": 26,
+   "high": 120,
+   "per_week": 0.8
+  },
+  {
+   "text": "COSTCO WHSE #0063",
+   "what": "Groceries",
+   "low": 80,
+   "high": 290,
+   "per_week": 0.6
+  },
+  {
+   "text": "TESORO 2GO 62114",
+   "what": "Gas",
+   "low": 34,
+   "high": 64,
+   "per_week": 1.0
+  },
+  {
+   "text": "KALADI BROTHERS 07",
+   "what": "Coffee",
+   "low": 5,
+   "high": 13,
+   "per_week": 1.8
+  },
+  {
+   "text": "SQ *SPENARD PIZZA",
+   "what": "Eating out",
+   "low": 18,
+   "high": 52,
+   "per_week": 0.9
+  },
+  {
+   "text": "HOLIDAY STATION 0612",
+   "what": "Snacks",
+   "low": 4,
+   "high": 18,
+   "per_week": 0.8
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "id": "quinn",
+ "name": "Quinn",
+ "who": "Freelance video editor in Tacoma, with one monthly client and others who pay by the job",
+ "kind": "uneven dates",
+ "checking": 0,
+ "savings": 11800,
+ "clue": "The accountants billed on January 7, April 8 and September 30, and the January bill is for year-end forms",
+ "money": [
+  {
+   "text": "HARBOR & PINE MEDIA ACH PMT",
+   "what": "Steady client",
+   "amount": 2400,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "STRIPE TRANSFER",
+   "what": "Other clients",
+   "on": {
+    "2025-12-11": 1850.0,
+    "2026-01-16": 1240.0,
+    "2026-02-05": 2560.0,
+    "2026-02-27": 1280.0,
+    "2026-03-19": 2910.0,
+    "2026-04-23": 2075.0,
+    "2026-05-14": 1790.0,
+    "2026-06-10": 3720.0,
+    "2026-07-02": 1015.0,
+    "2026-07-30": 2290.0,
+    "2026-08-21": 1680.0,
+    "2026-09-17": 2850.0,
+    "2026-10-15": 2260.0,
+    "2026-11-12": 2585.0,
+    "2026-12-10": 1930.0,
+    "2027-01-14": 1725.0
+   }
+  },
+  {
+   "text": "PROCTOR ST APTS WEB PMTS",
+   "what": "Rent",
+   "on": {
+    "2025-12-01": -1495.0,
+    "2026-01-01": -1495.0,
+    "2026-02-01": -1495.0,
+    "2026-03-01": -1495.0,
+    "2026-04-01": -1495.0,
+    "2026-05-01": -1495.0,
+    "2026-06-01": -1560.0,
+    "2026-07-01": -1560.0,
+    "2026-08-01": -1560.0,
+    "2026-09-01": -1560.0,
+    "2026-10-01": -1560.0,
+    "2026-11-01": -1560.0,
+    "2026-12-01": -1560.0,
+    "2027-01-01": -1560.0
+   }
+  },
+  {
+   "text": "LINDQVIST ROWE CPA PLLC",
+   "what": "Accountant",
+   "on": {
+    "2026-01-07": -675.0,
+    "2026-04-08": -950.0,
+    "2026-09-30": -540.0,
+    "2027-01-06": -700.0
+   },
+   "hard": true
+  },
+  {
+   "text": "TACOMA PUBLIC UTILITIES",
+   "what": "Electricity and water",
+   "amount": -112,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 34
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "Internet",
+   "amount": -95,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "GOOGLE *FI",
+   "what": "Phone",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-23",
+   "vary": 4
+  },
+  {
+   "text": "ADOBE *PREMIERE PRO",
+   "what": "Video software",
+   "amount": -22.99,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "EPIDEMIC SOUND AB",
+   "what": "Music for videos",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "KAISER PERMANENTE WA PREM",
+   "what": "Health insurance",
+   "on": {
+    "2025-12-05": -312.7,
+    "2026-01-05": -386.15,
+    "2026-02-05": -386.15,
+    "2026-03-05": -386.15,
+    "2026-04-05": -386.15,
+    "2026-05-05": -386.15,
+    "2026-06-05": -386.15,
+    "2026-07-05": -386.15,
+    "2026-08-05": -386.15,
+    "2026-09-05": -386.15,
+    "2026-10-05": -386.15,
+    "2026-11-05": -386.15,
+    "2026-12-05": -386.15,
+    "2027-01-05": -418.4
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 3386",
+   "what": "Set aside for income tax",
+   "amount": -1150,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "PEMCO INSURANCE",
+   "what": "Car insurance",
+   "amount": -498.2,
+   "every": "6 months",
+   "next": "2027-04-02"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "on": {
+    "2025-12-09": -11.99,
+    "2026-01-09": -11.99,
+    "2026-02-09": -12.99,
+    "2026-03-09": -12.99,
+    "2026-04-09": -12.99,
+    "2026-05-09": -12.99,
+    "2026-06-09": -12.99,
+    "2026-07-09": -12.99,
+    "2026-08-09": -12.99,
+    "2026-09-09": -12.99,
+    "2026-10-09": -12.99,
+    "2026-11-09": -12.99,
+    "2026-12-09": -12.99,
+    "2027-01-09": -12.99
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER FROM SAV 3386",
+   "what": "From savings for a computer",
+   "on": {
+    "2026-09-08": 1500.0
+   }
+  },
+  {
+   "text": "APPLE.COM/US",
+   "what": "New computer",
+   "on": {
+    "2026-09-08": -2599.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SAFEWAY #1594",
+   "what": "Groceries",
+   "low": 22,
+   "high": 88,
+   "per_week": 1.4
+  },
+  {
+   "text": "METROPOLITAN MARKET 07",
+   "what": "Groceries",
+   "low": 16,
+   "high": 58,
+   "per_week": 0.6
+  },
+  {
+   "text": "TRADER JOE'S #157",
+   "what": "Groceries",
+   "low": 24,
+   "high": 76,
+   "per_week": 0.5
+  },
+  {
+   "text": "SHELL OIL 57444",
+   "what": "Gas",
+   "low": 30,
+   "high": 54,
+   "per_week": 0.6
+  },
+  {
+   "text": "SQ *SIXTH AVE ROASTERS",
+   "what": "Coffee",
+   "low": 4,
+   "high": 13,
+   "per_week": 2.6
+  },
+  {
+   "text": "TST* HILLTOP TERIYAKI",
+   "what": "Eating out",
+   "low": 13,
+   "high": 27,
+   "per_week": 1.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 12,
+   "high": 90,
+   "per_week": 1.0
+  },
+  {
+   "text": "REI #51 TACOMA",
+   "what": "Clothes",
+   "low": 20,
+   "high": 120,
+   "per_week": 0.15
+  }
+ ]
+}

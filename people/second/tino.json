@@ -1,0 +1,239 @@
+{
+ "id": "tino",
+ "name": "Tino",
+ "who": "Sawmill worker in Missoula, now on unemployment; wife paid every second Friday by a bakery",
+ "kind": "pay ended",
+ "checking": 0,
+ "savings": 6300,
+ "clue": "The mill's weekly pay stopped after November 20, severance came on December 4 and state unemployment began on December 8",
+ "money": [
+  {
+   "text": "BITTERROOT TIMBER PAYROLL",
+   "what": "Paycheck",
+   "amount": 864.5,
+   "every": "week",
+   "last": "2026-11-20",
+   "vary": 118,
+   "hard": true
+  },
+  {
+   "text": "BITTERROOT TIMBER SEVERANCE",
+   "what": "Severance from the mill",
+   "on": {
+    "2026-12-04": 2600.0
+   }
+  },
+  {
+   "text": "MT UNEMPLOYMENT UI BENEFIT",
+   "what": "Unemployment benefit",
+   "on": {
+    "2026-12-08": 612.0,
+    "2026-12-15": 612.0,
+    "2026-12-22": 612.0,
+    "2026-12-29": 612.0,
+    "2027-01-05": 612.0,
+    "2027-01-12": 612.0,
+    "2027-01-19": 612.0,
+    "2027-01-26": 612.0
+   }
+  },
+  {
+   "text": "RATTLESNAKE BAKEHOUSE PAYROLL",
+   "what": "Wife's paycheck",
+   "amount": 658.3,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 44
+  },
+  {
+   "text": "CLEARWATER CU MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1386.2,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "NORTHWESTERN ENER ENERGY PMT",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-18": -198.4,
+    "2026-01-18": -241.2,
+    "2026-02-18": -232.8,
+    "2026-03-18": -176.5,
+    "2026-04-18": -128.3,
+    "2026-05-18": -94.1,
+    "2026-06-18": -88.6,
+    "2026-07-18": -102.9,
+    "2026-08-18": -101.4,
+    "2026-09-18": -92.8,
+    "2026-10-18": -118.7,
+    "2026-11-18": -161.3,
+    "2026-12-18": -204.9,
+    "2027-01-18": -246.5
+   }
+  },
+  {
+   "text": "CITY OF MISSOULA WATER",
+   "what": "Water",
+   "amount": -44,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 7
+  },
+  {
+   "text": "CHARTER SPECTRUM",
+   "what": "Internet",
+   "amount": -79.99,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "VERIZON WIRELESS PAYMENTS",
+   "what": "Phones",
+   "amount": -118.3,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "STATE FARM RO 27 CPC-CLIENT",
+   "what": "Car and home insurance",
+   "on": {
+    "2025-12-08": -159.2,
+    "2026-01-08": -159.2,
+    "2026-02-08": -159.2,
+    "2026-03-08": -159.2,
+    "2026-04-08": -159.2,
+    "2026-05-08": -168.4,
+    "2026-06-08": -168.4,
+    "2026-07-08": -168.4,
+    "2026-08-08": -168.4,
+    "2026-09-08": -168.4,
+    "2026-10-08": -168.4,
+    "2026-11-08": -168.4,
+    "2026-12-08": -168.4,
+    "2027-01-08": -168.4
+   }
+  },
+  {
+   "text": "FIRST INTERSTATE BK LOAN",
+   "what": "Truck loan",
+   "amount": -412.7,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "NELNET CAMPUS COMMERCE",
+   "what": "Daughter's college, in monthly parts",
+   "amount": -465,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "POLARIS SYNCB PAYMENT",
+   "what": "Snowmobile loan",
+   "amount": -186,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "MISSOULA CO TREASURER",
+   "what": "Property tax",
+   "on": {
+    "2026-05-29": -1218.6,
+    "2026-11-30": -1218.6
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 1407",
+   "what": "To savings",
+   "on": {
+    "2026-07-24": -1200.0
+   }
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-07": -7.99,
+    "2026-01-07": -7.99,
+    "2026-02-07": -7.99,
+    "2026-03-07": -7.99,
+    "2026-04-07": -8.99,
+    "2026-05-07": -8.99,
+    "2026-06-07": -8.99,
+    "2026-07-07": -8.99,
+    "2026-08-07": -8.99,
+    "2026-09-07": -8.99,
+    "2026-10-07": -8.99,
+    "2026-11-07": -8.99,
+    "2026-12-07": -8.99,
+    "2027-01-07": -8.99
+   }
+  },
+  {
+   "text": "GARDEN CITY STOVE & SPA",
+   "what": "Wood stove",
+   "on": {
+    "2026-09-12": -2140.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "ROSAUERS #31",
+   "what": "Groceries",
+   "low": 30,
+   "high": 126,
+   "per_week": 1.5
+  },
+  {
+   "text": "ALBERTSONS #2024",
+   "what": "Groceries",
+   "low": 14,
+   "high": 68,
+   "per_week": 0.7
+  },
+  {
+   "text": "TOWN PUMP #8810",
+   "what": "Gas",
+   "low": 34,
+   "high": 72,
+   "per_week": 1.3
+  },
+  {
+   "text": "MURDOCHS RANCH & HOME 07",
+   "what": "Hardware",
+   "low": 16,
+   "high": 120,
+   "per_week": 0.6
+  },
+  {
+   "text": "COSTCO WHSE #0067",
+   "what": "Groceries",
+   "low": 70,
+   "high": 250,
+   "per_week": 0.5
+  },
+  {
+   "text": "SQ *HIGGINS AVE TAPROOM",
+   "what": "Bar",
+   "low": 12,
+   "high": 38,
+   "per_week": 0.8
+  },
+  {
+   "text": "TST* CLARK FORK PIZZA",
+   "what": "Eating out",
+   "low": 16,
+   "high": 42,
+   "per_week": 0.7
+  },
+  {
+   "text": "WALGREENS #9862",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.4
+  }
+ ]
+}

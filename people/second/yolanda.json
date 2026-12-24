@@ -1,0 +1,221 @@
+{
+ "id": "yolanda",
+ "name": "Yolanda",
+ "who": "Warehouse supervisor in Rialto, California, paid weekly; her grown daughter shares the house",
+ "kind": "uneven dates",
+ "checking": 0,
+ "savings": 2750,
+ "clue": "The imaging center billed on January 14, May 6 and September 22, about every four months, and most in January",
+ "money": [
+  {
+   "text": "INLAND CROSSDOCK PAYROLL",
+   "what": "Paycheck",
+   "amount": 984.8,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 72
+  },
+  {
+   "text": "ZELLE FROM DANIELA REYES",
+   "what": "Daughter's part of the house",
+   "amount": 600,
+   "every": "month",
+   "next": "2027-01-02",
+   "any_day": true
+  },
+  {
+   "text": "ARROWHEAD IMAGING MED GRP",
+   "what": "Scans since her cancer",
+   "on": {
+    "2026-01-14": -712.4,
+    "2026-05-06": -436.1,
+    "2026-09-22": -418.75,
+    "2027-01-13": -725.0
+   },
+   "hard": true
+  },
+  {
+   "text": "LAKEVIEW LN SRV MTG PYMT",
+   "what": "Mortgage",
+   "amount": -1842.16,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "SO CAL EDISON CO BILL PAYMT",
+   "what": "Electricity",
+   "on": {
+    "2025-12-19": -131.2,
+    "2026-01-19": -126.8,
+    "2026-02-19": -118.4,
+    "2026-03-19": -112.9,
+    "2026-04-19": -124.6,
+    "2026-05-19": -158.7,
+    "2026-06-19": -231.8,
+    "2026-07-19": -308.4,
+    "2026-08-19": -316.9,
+    "2026-09-19": -262.3,
+    "2026-10-19": -171.5,
+    "2026-11-19": -122.8,
+    "2026-12-19": -134.1,
+    "2027-01-19": -129.6
+   }
+  },
+  {
+   "text": "SOCALGAS PAID SCGC",
+   "what": "Gas",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 27
+  },
+  {
+   "text": "WEST VALLEY WATER DIST",
+   "what": "Water",
+   "amount": -68,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 12
+  },
+  {
+   "text": "BURRTEC WASTE IND",
+   "what": "Trash",
+   "amount": -41.3,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "SPECTRUM 855-707-7328 CA",
+   "what": "Internet",
+   "amount": -85,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "METRO BY T-MOBILE",
+   "what": "Phones",
+   "amount": -120,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "MERCURY INSURANCE SVCS",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-07": -186.4,
+    "2026-01-07": -186.4,
+    "2026-02-07": -186.4,
+    "2026-03-07": -186.4,
+    "2026-04-07": -186.4,
+    "2026-05-07": -186.4,
+    "2026-06-07": -186.4,
+    "2026-07-07": -186.4,
+    "2026-08-07": -203.15,
+    "2026-09-07": -203.15,
+    "2026-10-07": -203.15,
+    "2026-11-07": -203.15,
+    "2026-12-07": -203.15,
+    "2027-01-07": -203.15
+   }
+  },
+  {
+   "text": "KIA FINANCE AMERI",
+   "what": "Car loan",
+   "amount": -372.88,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "CHUZE FITNESS",
+   "what": "Gym",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-06": -17.99,
+    "2026-01-06": -17.99,
+    "2026-02-06": -17.99,
+    "2026-03-06": -17.99,
+    "2026-04-06": -19.99,
+    "2026-05-06": -19.99,
+    "2026-06-06": -19.99,
+    "2026-07-06": -19.99,
+    "2026-08-06": -19.99,
+    "2026-09-06": -19.99,
+    "2026-10-06": -19.99,
+    "2026-11-06": -19.99,
+    "2026-12-06": -19.99,
+    "2027-01-06": -19.99
+   }
+  },
+  {
+   "text": "VIVA AEROBUS 1391180254",
+   "what": "Flights to Guadalajara",
+   "on": {
+    "2026-07-08": -568.4
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "STATER BROS #091",
+   "what": "Groceries",
+   "low": 28,
+   "high": 118,
+   "per_week": 1.6
+  },
+  {
+   "text": "CARDENAS MARKETS 22",
+   "what": "Groceries",
+   "low": 18,
+   "high": 74,
+   "per_week": 1.1
+  },
+  {
+   "text": "ARCO #42877 AMPM",
+   "what": "Gas",
+   "low": 30,
+   "high": 58,
+   "per_week": 1.5
+  },
+  {
+   "text": "FOOD 4 LESS #382",
+   "what": "Groceries",
+   "low": 20,
+   "high": 70,
+   "per_week": 0.4
+  },
+  {
+   "text": "COSTCO WHSE #0627",
+   "what": "Groceries",
+   "low": 60,
+   "high": 220,
+   "per_week": 0.35
+  },
+  {
+   "text": "DEL TACO 0412",
+   "what": "Lunch",
+   "low": 9,
+   "high": 22,
+   "per_week": 1.4
+  },
+  {
+   "text": "ROSS STORES #0418",
+   "what": "Clothes",
+   "low": 16,
+   "high": 62,
+   "per_week": 0.5
+  },
+  {
+   "text": "WALGREENS #6217",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.5
+  }
+ ]
+}

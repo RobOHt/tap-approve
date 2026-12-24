@@ -1,0 +1,231 @@
+{
+ "id": "bernice",
+ "name": "Bernice",
+ "who": "Widow in Birmingham, on Social Security, a small pension and a weekly cleaning job",
+ "kind": "once a year",
+ "checking": 0,
+ "savings": 3900,
+ "clue": "Cook's Pest Control took $428 for termites on January 20, 2026, and a termite contract is renewed every year",
+ "money": [
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-17": 1512.0,
+    "2026-01-21": 1554.0,
+    "2026-02-18": 1554.0,
+    "2026-03-18": 1554.0,
+    "2026-04-15": 1554.0,
+    "2026-05-20": 1554.0,
+    "2026-06-17": 1554.0,
+    "2026-07-15": 1554.0,
+    "2026-08-19": 1554.0,
+    "2026-09-16": 1554.0,
+    "2026-10-21": 1554.0,
+    "2026-11-18": 1554.0,
+    "2026-12-16": 1554.0,
+    "2027-01-20": 1600.0
+   }
+  },
+  {
+   "text": "WARRIOR PIPE PENSION TR",
+   "what": "Husband's pension",
+   "amount": 486.2,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "MAGIC CITY JANITORIAL PAYROLL",
+   "what": "Evening cleaning job",
+   "amount": 124,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 24
+  },
+  {
+   "text": "REGIONS MORTGAGE PMT",
+   "what": "Mortgage",
+   "amount": -541.8,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "ALABAMA POWER C APCO",
+   "what": "Electricity",
+   "on": {
+    "2025-12-15": -141.2,
+    "2026-01-15": -168.9,
+    "2026-02-15": -159.3,
+    "2026-03-15": -121.4,
+    "2026-04-15": -108.6,
+    "2026-05-15": -128.7,
+    "2026-06-15": -181.9,
+    "2026-07-15": -216.3,
+    "2026-08-15": -219.8,
+    "2026-09-15": -186.1,
+    "2026-10-15": -126.4,
+    "2026-11-15": -118.5,
+    "2026-12-15": -146.7,
+    "2027-01-15": -171.3
+   }
+  },
+  {
+   "text": "SPIRE ALABAMA BILLPAY",
+   "what": "Gas",
+   "on": {
+    "2025-12-22": -86.3,
+    "2026-01-22": -118.4,
+    "2026-02-22": -112.9,
+    "2026-03-22": -74.6,
+    "2026-04-22": -46.2,
+    "2026-05-22": -31.8,
+    "2026-06-22": -27.4,
+    "2026-07-22": -26.1,
+    "2026-08-22": -26.3,
+    "2026-09-22": -27.9,
+    "2026-10-22": -38.6,
+    "2026-11-22": -61.2,
+    "2026-12-22": -89.7,
+    "2027-01-22": -121.5
+   }
+  },
+  {
+   "text": "CENTRAL ALABAMA WATER",
+   "what": "Water",
+   "amount": -67,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 11
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phone and internet",
+   "amount": -96.15,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "ALFA INSURANCE DRAFT",
+   "what": "Car and home insurance",
+   "amount": -188.3,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "LIBERTY NATIONAL LIFE",
+   "what": "Burial policy",
+   "amount": -58.72,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "COOKS PEST CONTROL TERMITE",
+   "what": "Termite contract, once a year",
+   "amount": -428,
+   "every": "year",
+   "next": "2027-01-19",
+   "hard": true
+  },
+  {
+   "text": "GIVELIFY* MT ZION BAPT",
+   "what": "Church",
+   "amount": -55,
+   "every": "week",
+   "next": "2027-01-03",
+   "any_day": true
+  },
+  {
+   "text": "HUMANA INC INS PYMT",
+   "what": "Drug plan",
+   "amount": -41.2,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "LEGACY COMMUNITY FCU LOAN",
+   "what": "Car loan",
+   "amount": -188.6,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "BELK SYNCB PAYMENT",
+   "what": "Store card, a fixed amount",
+   "amount": -45,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "HULU 877-824-4858 CA",
+   "what": "Hulu",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "MATTRESS FIRM 0147",
+   "what": "Mattress",
+   "on": {
+    "2026-01-03": -899.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PIGGLY WIGGLY #214",
+   "what": "Groceries",
+   "low": 18,
+   "high": 76,
+   "per_week": 1.5
+  },
+  {
+   "text": "PUBLIX #1447",
+   "what": "Groceries",
+   "low": 10,
+   "high": 48,
+   "per_week": 0.7
+  },
+  {
+   "text": "WAL-MART #0764",
+   "what": "Shopping",
+   "low": 18,
+   "high": 84,
+   "per_week": 0.8
+  },
+  {
+   "text": "CHEVRON 0093214",
+   "what": "Gas",
+   "low": 22,
+   "high": 38,
+   "per_week": 0.8
+  },
+  {
+   "text": "MILOS HAMBURGERS 14",
+   "what": "Lunch",
+   "low": 7,
+   "high": 16,
+   "per_week": 0.9
+  },
+  {
+   "text": "DOLLAR GENERAL #03318",
+   "what": "Household",
+   "low": 5,
+   "high": 26,
+   "per_week": 0.8
+  },
+  {
+   "text": "WALGREENS #5892",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 34,
+   "per_week": 0.5
+  },
+  {
+   "text": "SQ *FOURTH AVE WINGS",
+   "what": "Eating out",
+   "low": 9,
+   "high": 18,
+   "per_week": 0.5
+  }
+ ]
+}

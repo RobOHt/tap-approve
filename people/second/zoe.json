@@ -1,0 +1,200 @@
+{
+ "id": "zoe",
+ "name": "Zoe",
+ "who": "Hair stylist in Tulsa, paid weekly by clients' cards and tips",
+ "kind": "no name",
+ "checking": 0,
+ "savings": 1700,
+ "clue": "Venmo pays $860 to the same person on the 1st of every month",
+ "money": [
+  {
+   "text": "SQUARE INC PAYOUT",
+   "what": "Clients who pay by card",
+   "amount": 812,
+   "every": "week",
+   "next": "2026-12-30",
+   "vary": 196
+  },
+  {
+   "text": "VENMO CASHOUT",
+   "what": "Tips and clients by Venmo",
+   "amount": 186,
+   "every": "week",
+   "next": "2027-01-03",
+   "vary": 78,
+   "any_day": true
+  },
+  {
+   "text": "VENMO *RENATA COLE",
+   "what": "Her chair at the salon",
+   "amount": -860,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true,
+   "hard": true
+  },
+  {
+   "text": "WOODLAND PARK APTS WEB PMTS",
+   "what": "Rent",
+   "amount": -1015,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "AEP PSO ELECTRIC PMT",
+   "what": "Electricity",
+   "amount": -97,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 33
+  },
+  {
+   "text": "OKLAHOMA NATURAL GAS",
+   "what": "Gas",
+   "amount": -44,
+   "every": "month",
+   "next": "2027-01-21",
+   "vary": 19
+  },
+  {
+   "text": "COX COMM TULSA",
+   "what": "Internet",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phone",
+   "amount": -75,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "NISSAN AUTO LOAN NMAC",
+   "what": "Car loan",
+   "amount": -318.7,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "PROGRESSIVE *INSURANCE",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-20": -129.9,
+    "2026-01-20": -129.9,
+    "2026-02-20": -129.9,
+    "2026-03-20": -136.4,
+    "2026-04-20": -136.4,
+    "2026-05-20": -136.4,
+    "2026-06-20": -136.4,
+    "2026-07-20": -136.4,
+    "2026-08-20": -136.4,
+    "2026-09-20": -136.4,
+    "2026-10-20": -136.4,
+    "2026-11-20": -136.4,
+    "2026-12-20": -136.4,
+    "2027-01-20": -136.4
+   }
+  },
+  {
+   "text": "BCBS OKLAHOMA PREMIUM",
+   "what": "Health insurance",
+   "on": {
+    "2025-12-05": -158.3,
+    "2026-01-05": -214.8,
+    "2026-02-05": -214.8,
+    "2026-03-05": -214.8,
+    "2026-04-05": -214.8,
+    "2026-05-05": -214.8,
+    "2026-06-05": -214.8,
+    "2026-07-05": -214.8,
+    "2026-08-05": -214.8,
+    "2026-09-05": -214.8,
+    "2026-10-05": -214.8,
+    "2026-11-05": -214.8,
+    "2026-12-05": -214.8,
+    "2027-01-05": -231.6
+   }
+  },
+  {
+   "text": "VAGARO INC",
+   "what": "Booking app",
+   "amount": -35,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 9043",
+   "what": "Set aside for income tax",
+   "amount": -250,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "SOUTHWES 5262391187034",
+   "what": "Hair show in Dallas",
+   "on": {
+    "2026-05-21": -386.4
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SALLY BEAUTY #2114",
+   "what": "Hair color for work",
+   "low": 18,
+   "high": 95,
+   "per_week": 1.1
+  },
+  {
+   "text": "COSMOPROF 0412",
+   "what": "Hair color for work",
+   "low": 30,
+   "high": 140,
+   "per_week": 0.5
+  },
+  {
+   "text": "REASORS #21",
+   "what": "Groceries",
+   "low": 22,
+   "high": 84,
+   "per_week": 1.4
+  },
+  {
+   "text": "QT 0091",
+   "what": "Gas",
+   "low": 24,
+   "high": 42,
+   "per_week": 0.9
+  },
+  {
+   "text": "BRAUMS #214",
+   "what": "Takeout",
+   "low": 8,
+   "high": 22,
+   "per_week": 0.9
+  },
+  {
+   "text": "TST* CHERRY ST KITCHEN",
+   "what": "Eating out",
+   "low": 14,
+   "high": 40,
+   "per_week": 1.0
+  },
+  {
+   "text": "SQ *BROOKSIDE ESPRESSO",
+   "what": "Coffee",
+   "low": 4,
+   "high": 9,
+   "per_week": 1.8
+  },
+  {
+   "text": "TARGET T-1861",
+   "what": "Shopping",
+   "low": 15,
+   "high": 85,
+   "per_week": 0.5
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "denise",
+ "name": "Denise",
+ "who": "Paralegal in Richmond, paid every second Friday; lives with her father",
+ "kind": "no name",
+ "checking": 0,
+ "savings": 3600,
+ "clue": "Zelle sends $1,480 to the same person on the 2nd of every month",
+ "money": [
+  {
+   "text": "HALLAM & BRIDGE LAW PAYROLL",
+   "what": "Paycheck",
+   "amount": 2044.9,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "ZELLE TO BEATRICE ADJEI",
+   "what": "Helper who looks after her father",
+   "amount": -1480,
+   "every": "month",
+   "next": "2027-01-02",
+   "any_day": true,
+   "hard": true
+  },
+  {
+   "text": "PHH MORTGAGE PYMT",
+   "what": "Mortgage",
+   "amount": -1146.22,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "DOMINION ENERGY BILLPAY",
+   "what": "Electricity",
+   "amount": -126,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 37
+  },
+  {
+   "text": "CITY OF RICHMOND DPU",
+   "what": "Gas, water and trash",
+   "on": {
+    "2025-12-20": -171.3,
+    "2026-01-20": -214.6,
+    "2026-02-20": -209.8,
+    "2026-03-20": -158.2,
+    "2026-04-20": -118.4,
+    "2026-05-20": -92.6,
+    "2026-06-20": -84.1,
+    "2026-07-20": -81.9,
+    "2026-08-20": -83.3,
+    "2026-09-20": -86.7,
+    "2026-10-20": -101.5,
+    "2026-11-20": -139.8,
+    "2026-12-20": -177.2,
+    "2027-01-20": -218.9
+   }
+  },
+  {
+   "text": "VERIZON FIOS AUTOPAY",
+   "what": "Internet",
+   "amount": -74.99,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "CRICKET WIRELESS",
+   "what": "Phones",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "ERIE INSURANCE EXCHANGE",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-15": -94.1,
+    "2026-01-15": -94.1,
+    "2026-02-15": -94.1,
+    "2026-03-15": -94.1,
+    "2026-04-15": -94.1,
+    "2026-05-15": -94.1,
+    "2026-06-15": -94.1,
+    "2026-07-15": -98.6,
+    "2026-08-15": -98.6,
+    "2026-09-15": -98.6,
+    "2026-10-15": -98.6,
+    "2026-11-15": -98.6,
+    "2026-12-15": -98.6,
+    "2027-01-15": -98.6
+   }
+  },
+  {
+   "text": "NAVY FEDERAL CU CARD PMT",
+   "what": "Card, a fixed amount",
+   "amount": -140,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "BRITBOX 212-223-1400 NY",
+   "what": "BritBox",
+   "amount": -10.99,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "RIVER CITY TRANSMISSION",
+   "what": "Car repair",
+   "on": {
+    "2026-01-22": -1640.0
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-03-03": 1386.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FOOD LION #1284",
+   "what": "Groceries",
+   "low": 24,
+   "high": 98,
+   "per_week": 1.6
+  },
+  {
+   "text": "KROGER #0533",
+   "what": "Groceries",
+   "low": 12,
+   "high": 62,
+   "per_week": 0.6
+  },
+  {
+   "text": "WAWA 8642",
+   "what": "Gas",
+   "low": 24,
+   "high": 42,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #02217",
+   "what": "Drugstore",
+   "low": 8,
+   "high": 48,
+   "per_week": 0.8
+  },
+  {
+   "text": "COOK OUT 0114",
+   "what": "Takeout",
+   "low": 8,
+   "high": 18,
+   "per_week": 0.8
+  },
+  {
+   "text": "TST* CARYTOWN SUSHI",
+   "what": "Eating out",
+   "low": 16,
+   "high": 42,
+   "per_week": 0.7
+  },
+  {
+   "text": "SQ *SHOCKOE COFFEE",
+   "what": "Coffee",
+   "low": 4,
+   "high": 9,
+   "per_week": 1.4
+  },
+  {
+   "text": "TARGET T-1507",
+   "what": "Shopping",
+   "low": 15,
+   "high": 70,
+   "per_week": 0.6
+  }
+ ]
+}

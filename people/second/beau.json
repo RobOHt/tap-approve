@@ -1,0 +1,239 @@
+{
+ "id": "beau",
+ "name": "Beau",
+ "who": "Pipeline welder from Louisiana, paid weekly plus a daily allowance; two small children",
+ "kind": "once a year",
+ "checking": 0,
+ "savings": 8700,
+ "clue": "The hunting club took $1,650 on January 8, 2026, and club dues come once a year",
+ "money": [
+  {
+   "text": "DELTA STAR PIPELINE PAYROLL",
+   "what": "Paycheck",
+   "amount": 1262.4,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 168
+  },
+  {
+   "text": "DELTA STAR PIPELINE PERDIEM",
+   "what": "Allowance for days away",
+   "amount": 420,
+   "every": "week",
+   "next": "2026-12-30",
+   "vary": 65
+  },
+  {
+   "text": "CARRINGTON MTG PAYMENT",
+   "what": "Mortgage",
+   "amount": -1294.8,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "PINEY WOODS RV PARK",
+   "what": "Spot for the camper near the job",
+   "amount": -575,
+   "every": "month",
+   "next": "2027-01-02"
+  },
+  {
+   "text": "FORD MOTOR CR FORDCREDIT",
+   "what": "Loan on his work truck",
+   "amount": -1086.5,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "BMO RV LOAN PMT",
+   "what": "Camper loan",
+   "amount": -318.44,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "CYPRESS BEND HUNTING CLUB",
+   "what": "Hunting club dues, once a year",
+   "amount": -1650,
+   "every": "year",
+   "next": "2027-01-08",
+   "hard": true
+  },
+  {
+   "text": "SWEPCO AEP BILL PAY",
+   "what": "Electricity",
+   "on": {
+    "2025-12-18": -128.6,
+    "2026-01-18": -141.9,
+    "2026-02-18": -133.4,
+    "2026-03-18": -108.7,
+    "2026-04-18": -102.5,
+    "2026-05-18": -138.9,
+    "2026-06-18": -198.4,
+    "2026-07-18": -247.6,
+    "2026-08-18": -251.8,
+    "2026-09-18": -202.3,
+    "2026-10-18": -128.1,
+    "2026-11-18": -104.6,
+    "2026-12-18": -131.7,
+    "2027-01-18": -144.2
+   }
+  },
+  {
+   "text": "CENTERPOINT ENERGY",
+   "what": "Gas",
+   "amount": -46,
+   "every": "month",
+   "next": "2027-01-21",
+   "vary": 24
+  },
+  {
+   "text": "CITY OF BOSSIER CITY",
+   "what": "Water",
+   "amount": -63,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 9
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -158.2,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "OPTIMUM 7839",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "STATE FARM RO 27 CPC-CLIENT",
+   "what": "Car and home insurance",
+   "on": {
+    "2025-12-13": -342.16,
+    "2026-01-13": -342.16,
+    "2026-02-13": -342.16,
+    "2026-03-13": -342.16,
+    "2026-04-13": -342.16,
+    "2026-05-13": -342.16,
+    "2026-06-13": -361.9,
+    "2026-07-13": -361.9,
+    "2026-08-13": -361.9,
+    "2026-09-13": -361.9,
+    "2026-10-13": -361.9,
+    "2026-11-13": -361.9,
+    "2026-12-13": -361.9,
+    "2027-01-13": -361.9
+   }
+  },
+  {
+   "text": "CAPITAL ONE CRCARDPMT",
+   "what": "Card, a fixed amount",
+   "amount": -250,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-10": -17.99,
+    "2026-01-10": -17.99,
+    "2026-02-10": -17.99,
+    "2026-03-10": -17.99,
+    "2026-04-10": -19.99,
+    "2026-05-10": -19.99,
+    "2026-06-10": -19.99,
+    "2026-07-10": -19.99,
+    "2026-08-10": -19.99,
+    "2026-09-10": -19.99,
+    "2026-10-10": -19.99,
+    "2026-11-10": -19.99,
+    "2026-12-10": -19.99,
+    "2027-01-10": -19.99
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 7702",
+   "what": "To savings",
+   "amount": -100,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "AIRGAS USA LLC",
+   "what": "New welding machine",
+   "on": {
+    "2026-03-17": -3250.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "BROOKSHIRES #44",
+   "what": "Groceries",
+   "low": 38,
+   "high": 156,
+   "per_week": 1.5
+  },
+  {
+   "text": "SUPER 1 FOODS #612",
+   "what": "Groceries",
+   "low": 16,
+   "high": 72,
+   "per_week": 0.7
+  },
+  {
+   "text": "CIRCLE K # 05117",
+   "what": "Gas and diesel",
+   "low": 42,
+   "high": 98,
+   "per_week": 2.3
+  },
+  {
+   "text": "RAISING CANES 0142",
+   "what": "Takeout",
+   "low": 11,
+   "high": 34,
+   "per_week": 1.0
+  },
+  {
+   "text": "SONIC DRIVE IN #3318",
+   "what": "Lunch",
+   "low": 7,
+   "high": 21,
+   "per_week": 1.1
+  },
+  {
+   "text": "WAL-MART #0448",
+   "what": "Shopping",
+   "low": 24,
+   "high": 130,
+   "per_week": 1.0
+  },
+  {
+   "text": "ACADEMY SPORTS #203",
+   "what": "Hunting and fishing",
+   "low": 22,
+   "high": 180,
+   "per_week": 0.35
+  },
+  {
+   "text": "TST* BAYOU CRAWFISH HOUSE",
+   "what": "Eating out",
+   "low": 24,
+   "high": 64,
+   "per_week": 0.6
+  },
+  {
+   "text": "WALGREENS #7741",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.4
+  }
+ ]
+}

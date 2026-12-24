@@ -1,0 +1,189 @@
+{
+ "id": "tess",
+ "name": "Tess",
+ "who": "Shift lead at a coffee roaster in Portland, paid weekly with card tips; walks dogs on the side",
+ "kind": "every month",
+ "checking": 0,
+ "savings": 640,
+ "money": [
+  {
+   "text": "SELLWOOD COFFEE WORKS PAYROLL",
+   "what": "Paycheck with tips",
+   "amount": 558.2,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 46
+  },
+  {
+   "text": "ROVER.COM PAYMENTS",
+   "what": "Dog walking",
+   "amount": 96,
+   "every": "2 weeks",
+   "next": "2027-01-05",
+   "vary": 41
+  },
+  {
+   "text": "ZEGO*LINDEN COURT APTS",
+   "what": "Rent",
+   "amount": -1265,
+   "every": "month",
+   "next": "2027-01-02"
+  },
+  {
+   "text": "PORTLAND GENERAL BILL PAY",
+   "what": "Electricity",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 17
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "Internet",
+   "amount": -45,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "VISIBLE SERVICE LLC",
+   "what": "Phone",
+   "amount": -25,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "NELNET STUDENT LOAN",
+   "what": "Student loan",
+   "amount": -138.77,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "LEMONADE INSURANCE",
+   "what": "Renters insurance",
+   "amount": -11.42,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "SQ *ROSE CITY COUNSELING",
+   "what": "Counselor",
+   "amount": -40,
+   "every": "2 weeks",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "CIRCUIT BOULDERING GYM",
+   "what": "Climbing gym",
+   "amount": -89,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "on": {
+    "2025-12-24": -11.99,
+    "2026-01-24": -11.99,
+    "2026-02-24": -12.99,
+    "2026-03-24": -12.99,
+    "2026-04-24": -12.99,
+    "2026-05-24": -12.99,
+    "2026-06-24": -12.99,
+    "2026-07-24": -12.99,
+    "2026-08-24": -12.99,
+    "2026-09-24": -12.99,
+    "2026-10-24": -12.99,
+    "2026-11-24": -12.99,
+    "2026-12-24": -12.99,
+    "2027-01-24": -12.99
+   }
+  },
+  {
+   "text": "HULU 877-824-4858 CA",
+   "what": "Hulu",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "CAPITAL ONE CRCARDPMT",
+   "what": "Card, a fixed amount",
+   "amount": -120,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "ALASKA AIR 0272144871203",
+   "what": "Flight home",
+   "on": {
+    "2026-06-11": -418.4
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-03-04": 604.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FRED MEYER #0140",
+   "what": "Groceries",
+   "low": 18,
+   "high": 72,
+   "per_week": 1.6
+  },
+  {
+   "text": "WINCO FOODS #41",
+   "what": "Groceries",
+   "low": 22,
+   "high": 66,
+   "per_week": 0.5
+  },
+  {
+   "text": "TRIMET HOP FASTPASS",
+   "what": "Bus and train",
+   "low": 10,
+   "high": 20,
+   "per_week": 0.9
+  },
+  {
+   "text": "PLAID PANTRY 84",
+   "what": "Snacks",
+   "low": 4,
+   "high": 15,
+   "per_week": 1.1
+  },
+  {
+   "text": "TST* DIVISION ST TACOS",
+   "what": "Eating out",
+   "low": 11,
+   "high": 27,
+   "per_week": 1.2
+  },
+  {
+   "text": "SQ *ALBERTA TAPROOM",
+   "what": "Bar",
+   "low": 9,
+   "high": 31,
+   "per_week": 1.1
+  },
+  {
+   "text": "POWELLS BOOKS BURNSIDE",
+   "what": "Books",
+   "low": 9,
+   "high": 38,
+   "per_week": 0.4
+  },
+  {
+   "text": "BUFFALO EXCHANGE 016",
+   "what": "Clothes",
+   "low": 14,
+   "high": 48,
+   "per_week": 0.3
+  }
+ ]
+}

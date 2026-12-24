@@ -1,0 +1,208 @@
+{
+ "id": "kai",
+ "name": "Kai",
+ "who": "Drives for Uber and DoorDash in Las Vegas, paid weekly by both",
+ "kind": "every month",
+ "checking": 0,
+ "savings": 420,
+ "money": [
+  {
+   "text": "UBER TECHNOLOGIES EDI PAYMNT",
+   "what": "Uber driving",
+   "amount": 707,
+   "every": "week",
+   "next": "2026-12-29",
+   "vary": 190
+  },
+  {
+   "text": "DOORDASH, INC. DOORDASH",
+   "what": "Food deliveries",
+   "amount": 168,
+   "every": "week",
+   "next": "2026-12-30",
+   "vary": 85
+  },
+  {
+   "text": "SILVERADO PALMS WEB PMTS",
+   "what": "Rent",
+   "on": {
+    "2025-12-03": -1340.0,
+    "2026-01-03": -1340.0,
+    "2026-02-03": -1340.0,
+    "2026-03-03": -1340.0,
+    "2026-04-03": -1340.0,
+    "2026-05-03": -1340.0,
+    "2026-06-03": -1340.0,
+    "2026-07-03": -1340.0,
+    "2026-08-03": -1385.0,
+    "2026-09-03": -1385.0,
+    "2026-10-03": -1385.0,
+    "2026-11-03": -1385.0,
+    "2026-12-03": -1385.0,
+    "2027-01-03": -1385.0
+   }
+  },
+  {
+   "text": "NV ENERGY SOUTH NPC PYMT",
+   "what": "Electricity",
+   "on": {
+    "2025-12-18": -84.22,
+    "2026-01-18": -91.05,
+    "2026-02-18": -82.47,
+    "2026-03-18": -79.6,
+    "2026-04-18": -96.31,
+    "2026-05-18": -148.77,
+    "2026-06-18": -221.9,
+    "2026-07-18": -268.14,
+    "2026-08-18": -259.36,
+    "2026-09-18": -193.02,
+    "2026-10-18": -118.45,
+    "2026-11-18": -83.9,
+    "2026-12-18": -88.16,
+    "2027-01-18": -93.41
+   }
+  },
+  {
+   "text": "SOUTHWEST GAS PAYMENT",
+   "what": "Gas",
+   "amount": -34,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 12
+  },
+  {
+   "text": "COX COMM LAS VEGAS",
+   "what": "Internet",
+   "amount": -61,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phone",
+   "amount": -60,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "WESTLAKE FINANCIAL PAYMENT",
+   "what": "Car loan",
+   "amount": -418.62,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "PROGRESSIVE *INSURANCE",
+   "what": "Car insurance for drivers",
+   "on": {
+    "2025-12-20": -249.1,
+    "2026-01-20": -249.1,
+    "2026-02-20": -249.1,
+    "2026-03-20": -249.1,
+    "2026-04-20": -249.1,
+    "2026-05-20": -249.1,
+    "2026-06-20": -262.4,
+    "2026-07-20": -262.4,
+    "2026-08-20": -262.4,
+    "2026-09-20": -262.4,
+    "2026-10-20": -262.4,
+    "2026-11-20": -262.4,
+    "2026-12-20": -262.4,
+    "2027-01-20": -262.4
+   }
+  },
+  {
+   "text": "AFFIRM * PAY",
+   "what": "Phone in parts",
+   "amount": -58.21,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "GOOGLE *YOUTUBEPREMIUM",
+   "what": "YouTube",
+   "amount": -13.99,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "EOS FITNESS CLUB DUES",
+   "what": "Gym",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "MONTHLY SERVICE FEE",
+   "what": "Bank fee",
+   "amount": -12,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "SPRING MOUNTAIN DENTAL",
+   "what": "Crown on a tooth",
+   "on": {
+    "2026-01-13": -1150.0
+   }
+  },
+  {
+   "text": "DISCOUNT TIRE NVL 14",
+   "what": "Four tires",
+   "on": {
+    "2026-08-17": -612.44
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "ARCO #42190 AMPM",
+   "what": "Gas",
+   "low": 22,
+   "high": 46,
+   "per_week": 3.0
+  },
+  {
+   "text": "SMITHS FOOD #4358",
+   "what": "Groceries",
+   "low": 15,
+   "high": 78,
+   "per_week": 1.2
+  },
+  {
+   "text": "IN-N-OUT BURGER #243",
+   "what": "Lunch",
+   "low": 8,
+   "high": 19,
+   "per_week": 1.3
+  },
+  {
+   "text": "7-ELEVEN 34881",
+   "what": "Drinks",
+   "low": 3,
+   "high": 13,
+   "per_week": 2.5
+  },
+  {
+   "text": "TERRIBLE HERBST CAR WASH",
+   "what": "Car wash",
+   "low": 10,
+   "high": 20,
+   "per_week": 0.5
+  },
+  {
+   "text": "WAL-MART #5269",
+   "what": "Shopping",
+   "low": 15,
+   "high": 80,
+   "per_week": 0.8
+  },
+  {
+   "text": "SQ *LOS PRIMOS TACOS",
+   "what": "Eating out",
+   "low": 9,
+   "high": 18,
+   "per_week": 1.1
+  }
+ ]
+}

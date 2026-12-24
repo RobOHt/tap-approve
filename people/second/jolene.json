@@ -1,0 +1,190 @@
+{
+ "id": "jolene",
+ "name": "Jolene",
+ "who": "Vet technician in Lexington, Kentucky, paid every second Friday; tends bar on weekends",
+ "kind": "no name",
+ "checking": 0,
+ "savings": 1900,
+ "clue": "A paper check for the same amount, $610 since August, clears between the 5th and the 8th of every month",
+ "money": [
+  {
+   "text": "BLUEGRASS EQUINE HOSP PAYROLL",
+   "what": "Paycheck",
+   "amount": 1416.7,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 74
+  },
+  {
+   "text": "BACKSTRETCH TAVERN PAYROLL",
+   "what": "Weekend bar job",
+   "amount": 168,
+   "every": "week",
+   "next": "2027-01-04",
+   "vary": 44
+  },
+  {
+   "text": "CHECK",
+   "what": "Board for her horse",
+   "on": {
+    "2025-12-05": -575.0,
+    "2026-01-07": -575.0,
+    "2026-02-06": -575.0,
+    "2026-03-05": -575.0,
+    "2026-04-08": -575.0,
+    "2026-05-06": -575.0,
+    "2026-06-05": -575.0,
+    "2026-07-08": -575.0,
+    "2026-08-06": -610.0,
+    "2026-09-08": -610.0,
+    "2026-10-07": -610.0,
+    "2026-11-06": -610.0,
+    "2026-12-08": -610.0,
+    "2027-01-07": -610.0
+   },
+   "hard": true
+  },
+  {
+   "text": "HAMBURG FARMS APTS WEB PMTS",
+   "what": "Rent",
+   "amount": -985,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "KU UTILITIES BILL PMT",
+   "what": "Electricity",
+   "amount": -96,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 29
+  },
+  {
+   "text": "CHARTER SPECTRUM",
+   "what": "Internet",
+   "amount": -60,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phone",
+   "amount": -68,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "KENTUCKY FARM BUREAU",
+   "what": "Car insurance",
+   "amount": -119.6,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "CHRYSLER CAPITAL PMT",
+   "what": "Truck loan",
+   "amount": -438.9,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "NELNET STUDENT LOAN",
+   "what": "Student loan",
+   "amount": -146.2,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "SMARTPAK EQUINE",
+   "what": "Supplements for the horse",
+   "amount": -86.5,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "on": {
+    "2025-12-13": -11.99,
+    "2026-01-13": -11.99,
+    "2026-02-13": -12.99,
+    "2026-03-13": -12.99,
+    "2026-04-13": -12.99,
+    "2026-05-13": -12.99,
+    "2026-06-13": -12.99,
+    "2026-07-13": -12.99,
+    "2026-08-13": -12.99,
+    "2026-09-13": -12.99,
+    "2026-10-13": -12.99,
+    "2026-11-13": -12.99,
+    "2026-12-13": -12.99,
+    "2027-01-13": -12.99
+   }
+  },
+  {
+   "text": "DOVER SADDLERY",
+   "what": "Saddle",
+   "on": {
+    "2026-04-14": -1150.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0784",
+   "what": "Groceries",
+   "low": 20,
+   "high": 82,
+   "per_week": 1.5
+  },
+  {
+   "text": "TRACTOR SUPPLY #0518",
+   "what": "Horse and yard",
+   "low": 14,
+   "high": 78,
+   "per_week": 0.9
+  },
+  {
+   "text": "THORNTONS 0231",
+   "what": "Gas",
+   "low": 30,
+   "high": 54,
+   "per_week": 1.1
+  },
+  {
+   "text": "MCDONALDS F13422",
+   "what": "Breakfast",
+   "low": 6,
+   "high": 14,
+   "per_week": 1.3
+  },
+  {
+   "text": "TST* MANCHESTER ST PIZZA",
+   "what": "Eating out",
+   "low": 14,
+   "high": 36,
+   "per_week": 1.0
+  },
+  {
+   "text": "SQ *CHEVY CHASE COFFEE",
+   "what": "Coffee",
+   "low": 4,
+   "high": 9,
+   "per_week": 1.6
+  },
+  {
+   "text": "WAL-MART #0571",
+   "what": "Shopping",
+   "low": 15,
+   "high": 80,
+   "per_week": 0.5
+  },
+  {
+   "text": "CVS/PHARMACY #06331",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 30,
+   "per_week": 0.3
+  }
+ ]
+}

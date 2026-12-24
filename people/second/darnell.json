@@ -1,0 +1,262 @@
+{
+ "id": "darnell",
+ "name": "Darnell",
+ "who": "Drives a roll-off truck in Baltimore, paid every second Friday; wife works in a school kitchen",
+ "kind": "every month",
+ "checking": 0,
+ "savings": 3150,
+ "money": [
+  {
+   "text": "PATAPSCO ROLLOFF SVC PAYROLL",
+   "what": "Paycheck",
+   "amount": 1942.4,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 92
+  },
+  {
+   "text": "HARFORD DINING SVC PAYROLL",
+   "what": "Wife's paycheck",
+   "amount": 702.15,
+   "every": "2 weeks",
+   "next": "2027-01-01",
+   "vary": 58
+  },
+  {
+   "text": "MR COOPER NSM DBAMR.COOPER",
+   "what": "Mortgage",
+   "on": {
+    "2025-12-05": -1581.92,
+    "2026-01-05": -1581.92,
+    "2026-02-05": -1581.92,
+    "2026-03-05": -1581.92,
+    "2026-04-05": -1581.92,
+    "2026-05-05": -1581.92,
+    "2026-06-05": -1581.92,
+    "2026-07-05": -1581.92,
+    "2026-08-05": -1581.92,
+    "2026-09-05": -1624.38,
+    "2026-10-05": -1624.38,
+    "2026-11-05": -1624.38,
+    "2026-12-05": -1624.38,
+    "2027-01-05": -1624.38
+   }
+  },
+  {
+   "text": "BGE PAYMENTS UTIL_BIL",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-19": -218.4,
+    "2026-01-19": -264.17,
+    "2026-02-19": -271.95,
+    "2026-03-19": -198.03,
+    "2026-04-19": -141.36,
+    "2026-05-19": -118.72,
+    "2026-06-19": -152.09,
+    "2026-07-19": -189.44,
+    "2026-08-19": -184.61,
+    "2026-09-19": -143.27,
+    "2026-10-19": -112.8,
+    "2026-11-19": -156.35,
+    "2026-12-19": -231.08,
+    "2027-01-19": -268.9
+   }
+  },
+  {
+   "text": "BALTIMORE CITY WATER",
+   "what": "Water",
+   "amount": -94,
+   "every": "month",
+   "next": "2027-01-22",
+   "vary": 16
+  },
+  {
+   "text": "COMCAST BALTIMORE",
+   "what": "Internet",
+   "on": {
+    "2025-12-14": -79.0,
+    "2026-01-14": -79.0,
+    "2026-02-14": -79.0,
+    "2026-03-14": -79.0,
+    "2026-04-14": -79.0,
+    "2026-05-14": -79.0,
+    "2026-06-14": -79.0,
+    "2026-07-14": -94.0,
+    "2026-08-14": -94.0,
+    "2026-09-14": -94.0,
+    "2026-10-14": -94.0,
+    "2026-11-14": -94.0,
+    "2026-12-14": -94.0,
+    "2027-01-14": -94.0
+   }
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -186.22,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-09": -208.15,
+    "2026-01-09": -208.15,
+    "2026-02-09": -208.15,
+    "2026-03-09": -221.4,
+    "2026-04-09": -221.4,
+    "2026-05-09": -221.4,
+    "2026-06-09": -221.4,
+    "2026-07-09": -221.4,
+    "2026-08-09": -221.4,
+    "2026-09-09": -214.6,
+    "2026-10-09": -214.6,
+    "2026-11-09": -214.6,
+    "2026-12-09": -214.6,
+    "2027-01-09": -214.6
+   }
+  },
+  {
+   "text": "CAPITAL ONE AUTO CARPAY",
+   "what": "His truck loan",
+   "amount": -389.15,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "TOYOTA ACH RTL",
+   "what": "Her car loan",
+   "amount": -312.44,
+   "every": "month",
+   "next": "2027-01-26"
+  },
+  {
+   "text": "Y CENTRAL MD AFTERCARE",
+   "what": "Aftercare for two kids",
+   "amount": -118,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-03": -17.99,
+    "2026-01-03": -17.99,
+    "2026-02-03": -17.99,
+    "2026-03-03": -17.99,
+    "2026-04-03": -19.99,
+    "2026-05-03": -19.99,
+    "2026-06-03": -19.99,
+    "2026-07-03": -19.99,
+    "2026-08-03": -19.99,
+    "2026-09-03": -19.99,
+    "2026-10-03": -19.99,
+    "2026-11-03": -19.99,
+    "2026-12-03": -19.99,
+    "2027-01-03": -19.99
+   }
+  },
+  {
+   "text": "PLANET FIT CLUB FEES",
+   "what": "Gym",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "MARINER FINANCE PMT",
+   "what": "Personal loan",
+   "amount": -262.35,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 7731",
+   "what": "To savings",
+   "amount": -150,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "RAYMOUR & FLANIGAN 114",
+   "what": "Sofa",
+   "on": {
+    "2026-01-10": -1248.0
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-25": 2318.0
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 7731",
+   "what": "Part of the refund, to savings",
+   "on": {
+    "2026-03-02": -1500.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "GIANT 0347",
+   "what": "Groceries",
+   "low": 35,
+   "high": 148,
+   "per_week": 1.9
+  },
+  {
+   "text": "WAWA 8127",
+   "what": "Gas",
+   "low": 24,
+   "high": 48,
+   "per_week": 1.1
+  },
+  {
+   "text": "ROYAL FARMS #214",
+   "what": "Lunch",
+   "low": 7,
+   "high": 17,
+   "per_week": 2.1
+  },
+  {
+   "text": "WAL-MART #1899",
+   "what": "Shopping",
+   "low": 18,
+   "high": 110,
+   "per_week": 0.6
+  },
+  {
+   "text": "CHICK-FIL-A #02214",
+   "what": "Takeout",
+   "low": 18,
+   "high": 46,
+   "per_week": 0.8
+  },
+  {
+   "text": "ROSS STORES #1182",
+   "what": "Clothes",
+   "low": 18,
+   "high": 72,
+   "per_week": 0.3
+  },
+  {
+   "text": "WALGREENS #7352",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 34,
+   "per_week": 0.4
+  },
+  {
+   "text": "ATM WITHDRAWAL 07731 EASTERN",
+   "what": "Cash",
+   "low": 40,
+   "high": 100,
+   "per_week": 0.8
+  }
+ ]
+}

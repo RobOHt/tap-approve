@@ -1,0 +1,221 @@
+{
+ "id": "paige",
+ "name": "Paige",
+ "who": "HR manager in Hartford, paid on the 15th and the last day, with alimony; two children",
+ "kind": "uneven dates",
+ "checking": 0,
+ "savings": 9800,
+ "clue": "Camp Birch Cove took money on January 12, March 2 and May 4, so signing up starts in January",
+ "money": [
+  {
+   "text": "CONSTITUTION MUTUAL PAYROLL",
+   "what": "Paycheck",
+   "amount": 2424.15,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "ZELLE FROM MARTIN BRANDT",
+   "what": "Alimony and child support",
+   "amount": 1400,
+   "every": "month",
+   "next": "2027-01-17",
+   "any_day": true
+  },
+  {
+   "text": "NEWREZ-SHELLPOIN ACH PMT",
+   "what": "Mortgage",
+   "amount": -2148.92,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "CAMP BIRCH COVE",
+   "what": "Summer camp for two, in parts",
+   "on": {
+    "2026-01-12": -800.0,
+    "2026-03-02": -1450.0,
+    "2026-05-04": -1450.0,
+    "2027-01-11": -850.0
+   },
+   "hard": true
+  },
+  {
+   "text": "EVERSOURCE WEB_PAY",
+   "what": "Electricity",
+   "amount": -168,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 46
+  },
+  {
+   "text": "CT NATURAL GAS CNG",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-22": -152.9,
+    "2026-01-22": -208.4,
+    "2026-02-22": -213.7,
+    "2026-03-22": -161.2,
+    "2026-04-22": -97.8,
+    "2026-05-22": -52.6,
+    "2026-06-22": -36.4,
+    "2026-07-22": -31.9,
+    "2026-08-22": -31.2,
+    "2026-09-22": -35.5,
+    "2026-10-22": -62.7,
+    "2026-11-22": -118.3,
+    "2026-12-22": -163.4,
+    "2027-01-22": -212.8
+   }
+  },
+  {
+   "text": "THE METRO DISTRICT MDC",
+   "what": "Water",
+   "amount": -61,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 9
+  },
+  {
+   "text": "COMCAST CABLE COMM",
+   "what": "Internet",
+   "amount": -89.99,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "VERIZON WIRELESS PAYMENTS",
+   "what": "Phones",
+   "amount": -164.11,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "TRAVELERS PERS INS",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-12": -149.75,
+    "2026-01-12": -149.75,
+    "2026-02-12": -149.75,
+    "2026-03-12": -149.75,
+    "2026-04-12": -149.75,
+    "2026-05-12": -149.75,
+    "2026-06-12": -158.3,
+    "2026-07-12": -158.3,
+    "2026-08-12": -158.3,
+    "2026-09-12": -158.3,
+    "2026-10-12": -158.3,
+    "2026-11-12": -158.3,
+    "2026-12-12": -158.3,
+    "2027-01-12": -158.3
+   }
+  },
+  {
+   "text": "VW CREDIT INC",
+   "what": "Car loan",
+   "amount": -389.47,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "YWCA HARTFORD AFTERSCHOOL",
+   "what": "After-school care",
+   "amount": -115,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "ORANGETHEORY FITNESS",
+   "what": "Gym",
+   "amount": -109,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "DISNEY PLUS",
+   "what": "Disney+",
+   "amount": -18.99,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "AMAZON PRIME ANNUAL",
+   "what": "Amazon Prime",
+   "amount": -139,
+   "every": "year",
+   "next": "2027-07-16"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 9920",
+   "what": "To savings",
+   "amount": -500,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "APPLE STORE #R287",
+   "what": "Laptop",
+   "on": {
+    "2026-01-02": -1299.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "STOP & SHOP 0628",
+   "what": "Groceries",
+   "low": 36,
+   "high": 146,
+   "per_week": 1.6
+  },
+  {
+   "text": "BIG Y FOODS #42",
+   "what": "Groceries",
+   "low": 14,
+   "high": 64,
+   "per_week": 0.6
+  },
+  {
+   "text": "DUNKIN #341870",
+   "what": "Coffee",
+   "low": 4,
+   "high": 14,
+   "per_week": 2.2
+  },
+  {
+   "text": "SUNOCO 0374215300",
+   "what": "Gas",
+   "low": 28,
+   "high": 46,
+   "per_week": 1.0
+  },
+  {
+   "text": "TST* PARK ROAD PIZZA",
+   "what": "Eating out",
+   "low": 26,
+   "high": 58,
+   "per_week": 1.2
+  },
+  {
+   "text": "TARGET T-1177",
+   "what": "Shopping",
+   "low": 20,
+   "high": 110,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #00958",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 42,
+   "per_week": 0.6
+  },
+  {
+   "text": "TJ MAXX #0342",
+   "what": "Clothes",
+   "low": 18,
+   "high": 75,
+   "per_week": 0.3
+  }
+ ]
+}

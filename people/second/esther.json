@@ -1,0 +1,203 @@
+{
+ "id": "esther",
+ "name": "Esther",
+ "who": "Hospice social worker in Cleveland Heights, paid on the 15th and the last day; one son at home",
+ "kind": "every six months",
+ "checking": 0,
+ "savings": 4100,
+ "clue": "Beth Shalom took $1,140 on January 12 and again on July 10",
+ "money": [
+  {
+   "text": "CUYAHOGA COMFORT CARE PAYROLL",
+   "what": "Paycheck",
+   "amount": 2168.75,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "THIRD FEDERAL S&L LOAN PMT",
+   "what": "Mortgage",
+   "amount": -1286.4,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "ENBRIDGE GAS OHIO",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-13": -118.9,
+    "2026-01-13": -161.25,
+    "2026-02-13": -168.4,
+    "2026-03-13": -121.77,
+    "2026-04-13": -76.3,
+    "2026-05-13": -48.12,
+    "2026-06-13": -38.6,
+    "2026-07-13": -36.9,
+    "2026-08-13": -37.15,
+    "2026-09-13": -39.4,
+    "2026-10-13": -54.8,
+    "2026-11-13": -88.25,
+    "2026-12-13": -126.7,
+    "2027-01-13": -164.1
+   }
+  },
+  {
+   "text": "FIRSTENERGY OPCO FE ECHECK",
+   "what": "Electricity",
+   "amount": -104,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 28
+  },
+  {
+   "text": "CLEVELAND WATER DEPT",
+   "what": "Water",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-25",
+   "vary": 8
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones and internet",
+   "amount": -141.6,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "SUBARU MOTORS FIN CHASE",
+   "what": "Car loan",
+   "amount": -341.77,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "PROGRESSIVE *INSURANCE",
+   "what": "Car insurance",
+   "on": {
+    "2025-12-16": -121.35,
+    "2026-01-16": -121.35,
+    "2026-02-16": -121.35,
+    "2026-03-16": -121.35,
+    "2026-04-16": -128.8,
+    "2026-05-16": -128.8,
+    "2026-06-16": -128.8,
+    "2026-07-16": -128.8,
+    "2026-08-16": -128.8,
+    "2026-09-16": -128.8,
+    "2026-10-16": -134.15,
+    "2026-11-16": -134.15,
+    "2026-12-16": -134.15,
+    "2027-01-16": -134.15
+   }
+  },
+  {
+   "text": "AIDVANTAGE STUDENT LN",
+   "what": "Her own student loan",
+   "amount": -262.18,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "SHULCLOUD* BETH SHALOM",
+   "what": "Synagogue dues, twice a year",
+   "amount": -1140,
+   "every": "6 months",
+   "next": "2027-01-10",
+   "hard": true
+  },
+  {
+   "text": "CMSS MUSIC LESSONS",
+   "what": "Son's cello lessons",
+   "amount": -176,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "NYTIMES*NYTIMES DISC",
+   "what": "Newspaper",
+   "amount": -17,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "HELP.HBOMAX.COM",
+   "what": "HBO Max",
+   "amount": -18.49,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 0914",
+   "what": "To savings",
+   "amount": -300,
+   "every": "month",
+   "next": "2027-01-02"
+  },
+  {
+   "text": "SOUTHWES 5262384410927",
+   "what": "Trip to see colleges",
+   "on": {
+    "2026-04-07": -742.9
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HEINENS #12",
+   "what": "Groceries",
+   "low": 28,
+   "high": 124,
+   "per_week": 1.5
+  },
+  {
+   "text": "MARCS 46",
+   "what": "Groceries",
+   "low": 12,
+   "high": 58,
+   "per_week": 0.7
+  },
+  {
+   "text": "GETGO #3217",
+   "what": "Gas",
+   "low": 26,
+   "high": 46,
+   "per_week": 0.8
+  },
+  {
+   "text": "PHOENIX COFFEE LEE RD",
+   "what": "Coffee",
+   "low": 4,
+   "high": 12,
+   "per_week": 1.8
+  },
+  {
+   "text": "TST* COVENTRY NOODLE",
+   "what": "Eating out",
+   "low": 14,
+   "high": 38,
+   "per_week": 1.1
+  },
+  {
+   "text": "TARGET T-2071",
+   "what": "Shopping",
+   "low": 18,
+   "high": 88,
+   "per_week": 0.5
+  },
+  {
+   "text": "WALGREENS #4410",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.5
+  },
+  {
+   "text": "LOGANBERRY BOOKS",
+   "what": "Books",
+   "low": 9,
+   "high": 34,
+   "per_week": 0.25
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "roy",
+ "name": "Roy",
+ "who": "Shipyard welder in Wisconsin, paid every Thursday; wife works at a credit union",
+ "kind": "uneven dates",
+ "checking": 0,
+ "savings": 5600,
+ "clue": "The marina billed on January 8, April 13 and October 7, and the January one holds the slip for the summer",
+ "money": [
+  {
+   "text": "BAYFRONT SHIPYARD PAYROLL",
+   "what": "Paycheck",
+   "amount": 888.4,
+   "every": "week",
+   "next": "2026-12-31",
+   "vary": 112
+  },
+  {
+   "text": "DOOR BAY CREDIT UN PAYROLL",
+   "what": "Wife's paycheck",
+   "amount": 772.35,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "US BANK HOME MTG",
+   "what": "Mortgage",
+   "amount": -1174.5,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "LIGHTHOUSE POINT MARINA",
+   "what": "Boat slip and winter storage",
+   "on": {
+    "2026-01-08": -850.0,
+    "2026-04-13": -1640.0,
+    "2026-10-07": -1185.0,
+    "2027-01-07": -875.0
+   },
+   "hard": true
+  },
+  {
+   "text": "WPS WI PUBLIC SERVICE",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-18": -198.4,
+    "2026-01-18": -241.7,
+    "2026-02-18": -236.2,
+    "2026-03-18": -178.9,
+    "2026-04-18": -131.5,
+    "2026-05-18": -102.3,
+    "2026-06-18": -118.6,
+    "2026-07-18": -142.8,
+    "2026-08-18": -139.4,
+    "2026-09-18": -108.2,
+    "2026-10-18": -114.7,
+    "2026-11-18": -158.3,
+    "2026-12-18": -206.9,
+    "2027-01-18": -244.1
+   }
+  },
+  {
+   "text": "STURGEON BAY UTILITIES",
+   "what": "Water",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-21",
+   "vary": 7
+  },
+  {
+   "text": "CELLCOM WIRELESS",
+   "what": "Phones",
+   "amount": -118.75,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "CHARTER SPECTRUM",
+   "what": "Internet",
+   "amount": -79.99,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "FORD MOTOR CR FORDCREDIT",
+   "what": "Truck loan",
+   "amount": -486.2,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "BOILERMAKERS LOCAL DUES",
+   "what": "Union dues",
+   "amount": -62,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "NWTC PAYMENT PLAN",
+   "what": "Son's welding certificate, in parts",
+   "amount": -298,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "DOOR CO MED CTR PAYPLAN",
+   "what": "Hospital bill in parts",
+   "amount": -85,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "CAPITAL ONE CRCARDPMT",
+   "what": "Card, a fixed amount",
+   "amount": -200,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-08": -17.99,
+    "2026-01-08": -17.99,
+    "2026-02-08": -17.99,
+    "2026-03-08": -17.99,
+    "2026-04-08": -19.99,
+    "2026-05-08": -19.99,
+    "2026-06-08": -19.99,
+    "2026-07-08": -19.99,
+    "2026-08-08": -19.99,
+    "2026-09-08": -19.99,
+    "2026-10-08": -19.99,
+    "2026-11-08": -19.99,
+    "2026-12-08": -19.99,
+    "2027-01-08": -19.99
+   }
+  },
+  {
+   "text": "AMERICAN FAMILY INS",
+   "what": "Car insurance",
+   "amount": -688.3,
+   "every": "6 months",
+   "next": "2027-03-05"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 8812",
+   "what": "To savings",
+   "amount": -150,
+   "every": "week",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-03-11": 1870.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PICK N SAVE #871",
+   "what": "Groceries",
+   "low": 34,
+   "high": 142,
+   "per_week": 1.5
+  },
+  {
+   "text": "KWIK TRIP 41200",
+   "what": "Gas",
+   "low": 30,
+   "high": 68,
+   "per_week": 1.8
+  },
+  {
+   "text": "CULVERS OF STURGEON BAY",
+   "what": "Takeout",
+   "low": 14,
+   "high": 38,
+   "per_week": 0.9
+  },
+  {
+   "text": "FLEET FARM 2400",
+   "what": "Hardware",
+   "low": 18,
+   "high": 130,
+   "per_week": 0.7
+  },
+  {
+   "text": "SQ *DOCKSIDE TAP",
+   "what": "Bar",
+   "low": 14,
+   "high": 42,
+   "per_week": 1.3
+  },
+  {
+   "text": "TARGET T-2173",
+   "what": "Shopping",
+   "low": 18,
+   "high": 88,
+   "per_week": 0.5
+  },
+  {
+   "text": "WEST MARINE #1187",
+   "what": "Boat parts",
+   "low": 15,
+   "high": 160,
+   "per_week": 0.2
+  },
+  {
+   "text": "WALGREENS #6120",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "gwen",
+ "name": "Gwen",
+ "who": "Hotel night auditor in Honolulu, paid on the 15th and the last day; sells some pottery online",
+ "kind": "every three months",
+ "checking": 0,
+ "savings": 2300,
+ "clue": "The potters guild takes $465 once a quarter, in January, April, July and October",
+ "money": [
+  {
+   "text": "PALI SANDS HOTEL PAYROLL",
+   "what": "Paycheck",
+   "amount": 1746.3,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "ETSY INC PAYOUT",
+   "what": "Pottery sold online",
+   "amount": 165,
+   "every": "month",
+   "next": "2027-01-05",
+   "vary": 90
+  },
+  {
+   "text": "KAIMUKI RENTALS WEB PMTS",
+   "what": "Rent",
+   "on": {
+    "2025-12-03": -1695.0,
+    "2026-01-03": -1695.0,
+    "2026-02-03": -1695.0,
+    "2026-03-03": -1695.0,
+    "2026-04-03": -1695.0,
+    "2026-05-03": -1695.0,
+    "2026-06-03": -1695.0,
+    "2026-07-03": -1695.0,
+    "2026-08-03": -1695.0,
+    "2026-09-03": -1695.0,
+    "2026-10-03": -1760.0,
+    "2026-11-03": -1760.0,
+    "2026-12-03": -1760.0,
+    "2027-01-03": -1760.0
+   }
+  },
+  {
+   "text": "HAWAIIAN ELECTRIC HECO",
+   "what": "Electricity",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 22
+  },
+  {
+   "text": "HAWAIIAN TELCOM BILL",
+   "what": "Internet",
+   "amount": -55,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phone",
+   "amount": -50,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Car insurance",
+   "amount": -84.15,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "KIA FINANCE AMERI",
+   "what": "Car loan",
+   "amount": -261.9,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "HAWAII POTTERS GUILD",
+   "what": "Studio space, every quarter",
+   "amount": -465,
+   "every": "quarter",
+   "next": "2027-01-11",
+   "hard": true
+  },
+  {
+   "text": "24 HOUR FITNESS USA",
+   "what": "Gym",
+   "amount": -42.99,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "on": {
+    "2025-12-27": -11.99,
+    "2026-01-27": -11.99,
+    "2026-02-27": -12.99,
+    "2026-03-27": -12.99,
+    "2026-04-27": -12.99,
+    "2026-05-27": -12.99,
+    "2026-06-27": -12.99,
+    "2026-07-27": -12.99,
+    "2026-08-27": -12.99,
+    "2026-09-27": -12.99,
+    "2026-10-27": -12.99,
+    "2026-11-27": -12.99,
+    "2026-12-27": -12.99,
+    "2027-01-27": -12.99
+   }
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-18": -17.99,
+    "2026-01-18": -17.99,
+    "2026-02-18": -17.99,
+    "2026-03-18": -17.99,
+    "2026-04-18": -19.99,
+    "2026-05-18": -19.99,
+    "2026-06-18": -19.99,
+    "2026-07-18": -19.99,
+    "2026-08-18": -19.99,
+    "2026-09-18": -19.99,
+    "2026-10-18": -19.99,
+    "2026-11-18": -19.99,
+    "2026-12-18": -19.99,
+    "2027-01-18": -19.99
+   }
+  },
+  {
+   "text": "HAWAIIAN AIR 1732104418267",
+   "what": "Trip to Oregon",
+   "on": {
+    "2026-08-12": -612.8
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FOODLAND #08",
+   "what": "Groceries",
+   "low": 18,
+   "high": 84,
+   "per_week": 1.5
+  },
+  {
+   "text": "TIMES SUPERMARKET 21",
+   "what": "Groceries",
+   "low": 12,
+   "high": 58,
+   "per_week": 0.8
+  },
+  {
+   "text": "LONGS DRUGS #9214",
+   "what": "Drugstore",
+   "low": 6,
+   "high": 38,
+   "per_week": 0.7
+  },
+  {
+   "text": "ZIPPYS KAIMUKI",
+   "what": "Eating out",
+   "low": 11,
+   "high": 27,
+   "per_week": 1.5
+  },
+  {
+   "text": "7-ELEVEN 54033",
+   "what": "Snacks",
+   "low": 4,
+   "high": 13,
+   "per_week": 1.6
+  },
+  {
+   "text": "ALOHA GAS 0127",
+   "what": "Gas",
+   "low": 28,
+   "high": 48,
+   "per_week": 0.6
+  },
+  {
+   "text": "DON QUIJOTE HONOLULU",
+   "what": "Shopping",
+   "low": 15,
+   "high": 80,
+   "per_week": 0.7
+  },
+  {
+   "text": "SQ *KOKO HEAD PLATE LUNCH",
+   "what": "Lunch",
+   "low": 12,
+   "high": 19,
+   "per_week": 1.0
+  }
+ ]
+}

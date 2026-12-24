@@ -1,0 +1,233 @@
+{
+ "id": "uma",
+ "name": "Uma",
+ "who": "Pharmacist in New Jersey, paid every second Thursday; husband in software, paid twice a month",
+ "kind": "card",
+ "checking": 0,
+ "savings": 31500,
+ "card": {
+  "name": "JetBlue Plus Card",
+  "owed": 5870.35
+ },
+ "clue": "Barclays takes the whole balance on the 13th, usually about $1,500, and $5,870.35 is owed after flights to India for four",
+ "money": [
+  {
+   "text": "GARDEN STATE RX PAYROLL",
+   "what": "Paycheck",
+   "amount": 3306.7,
+   "every": "2 weeks",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "PISCATAWAY SYSTEMS PAYROLL",
+   "what": "Husband's paycheck",
+   "amount": 2558.25,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "BARCLAYCARD US CREDITCARD",
+   "what": "Card, paid in full",
+   "on": {
+    "2025-12-13": -1612.4,
+    "2026-01-13": -1488.93,
+    "2026-02-13": -1356.2,
+    "2026-03-13": -1521.77,
+    "2026-04-13": -1402.18,
+    "2026-05-13": -1467.35,
+    "2026-06-13": -1689.04,
+    "2026-07-13": -1733.5,
+    "2026-08-13": -1544.26,
+    "2026-09-13": -1431.87,
+    "2026-10-13": -1498.6,
+    "2026-11-13": -1576.15,
+    "2026-12-13": -1804.72,
+    "2027-01-13": -5870.35
+   },
+   "hard": true
+  },
+  {
+   "text": "VALLEY NATIONAL BANK MTG",
+   "what": "Mortgage",
+   "amount": -3412.66,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "on": {
+    "2025-12-10": -24.99,
+    "2026-01-10": -24.99,
+    "2026-02-10": -24.99,
+    "2026-03-10": -24.99,
+    "2026-04-10": -26.99,
+    "2026-05-10": -26.99,
+    "2026-06-10": -26.99,
+    "2026-07-10": -26.99,
+    "2026-08-10": -26.99,
+    "2026-09-10": -26.99,
+    "2026-10-10": -26.99,
+    "2026-11-10": -26.99,
+    "2026-12-10": -26.99,
+    "2027-01-10": -26.99
+   }
+  },
+  {
+   "text": "EDISON TWP TAX",
+   "what": "Property tax",
+   "amount": -2684,
+   "every": "quarter",
+   "next": "2027-02-05"
+  },
+  {
+   "text": "PSEG PUBLIC SERVICE",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-19": -246.1,
+    "2026-01-19": -312.7,
+    "2026-02-19": -304.9,
+    "2026-03-19": -228.3,
+    "2026-04-19": -164.8,
+    "2026-05-19": -132.6,
+    "2026-06-19": -198.4,
+    "2026-07-19": -268.9,
+    "2026-08-19": -272.5,
+    "2026-09-19": -204.1,
+    "2026-10-19": -138.6,
+    "2026-11-19": -182.7,
+    "2026-12-19": -258.3,
+    "2027-01-19": -318.4
+   }
+  },
+  {
+   "text": "MIDDLESEX WATER CO",
+   "what": "Water",
+   "amount": -64,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 10
+  },
+  {
+   "text": "OPTIMUM 7839",
+   "what": "Internet",
+   "amount": -90,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "VERIZON WIRELESS PAYMENTS",
+   "what": "Phones",
+   "amount": -172.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "NJM INSURANCE",
+   "what": "Car insurance",
+   "amount": -248.9,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "TOYOTA ACH RTL",
+   "what": "Car loan",
+   "amount": -498.2,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "KUMON EDISON",
+   "what": "Math classes for two children",
+   "amount": -340,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "SQ *NRITYA DANCE ACADEMY",
+   "what": "Dance classes",
+   "amount": -180,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "SQ *RARITAN HOME CLEANING",
+   "what": "Cleaner",
+   "amount": -140,
+   "every": "2 weeks",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "VANGUARD BUY INVESTMENT",
+   "what": "Investments",
+   "amount": -1400,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "NJBEST 529 PLAN",
+   "what": "College savings",
+   "amount": -600,
+   "every": "month",
+   "next": "2027-01-19"
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PATEL BROTHERS EDISON",
+   "what": "Groceries",
+   "low": 35,
+   "high": 140,
+   "per_week": 1.1
+  },
+  {
+   "text": "SHOPRITE EDISON 512",
+   "what": "Groceries",
+   "low": 40,
+   "high": 170,
+   "per_week": 0.9
+  },
+  {
+   "text": "COSTCO WHSE #0320",
+   "what": "Groceries",
+   "low": 90,
+   "high": 320,
+   "per_week": 0.6
+  },
+  {
+   "text": "WAWA 8511",
+   "what": "Gas",
+   "low": 30,
+   "high": 52,
+   "per_week": 1.2
+  },
+  {
+   "text": "SQ *SWAGATH DOSA HOUSE",
+   "what": "Eating out",
+   "low": 24,
+   "high": 70,
+   "per_week": 1.0
+  },
+  {
+   "text": "DUNKIN #341207",
+   "what": "Coffee",
+   "low": 4,
+   "high": 12,
+   "per_week": 1.6
+  },
+  {
+   "text": "TARGET T-1142",
+   "what": "Shopping",
+   "low": 22,
+   "high": 120,
+   "per_week": 0.7
+  },
+  {
+   "text": "NJT RAIL MY-TIX",
+   "what": "Train",
+   "low": 8,
+   "high": 22,
+   "per_week": 0.6
+  }
+ ]
+}

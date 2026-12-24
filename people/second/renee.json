@@ -1,0 +1,221 @@
+{
+ "id": "renee",
+ "name": "Renee",
+ "who": "X-ray technician in Peoria, at home with a new baby; husband paid every Thursday",
+ "kind": "pay ended",
+ "checking": 0,
+ "savings": 7200,
+ "clue": "Her pay came every second Friday up to December 4, and the payday on December 18 passed without it",
+ "money": [
+  {
+   "text": "ILLINOIS VALLEY IMAGING PAY",
+   "what": "Her paycheck",
+   "amount": 1442.6,
+   "every": "2 weeks",
+   "last": "2026-12-04",
+   "vary": 58,
+   "hard": true
+  },
+  {
+   "text": "PIONEER GRAIN EQUIP PAYROLL",
+   "what": "Husband's paycheck",
+   "amount": 746.4,
+   "every": "week",
+   "next": "2026-12-31",
+   "vary": 88
+  },
+  {
+   "text": "BUSEY BANK MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1382.75,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "AMEREN ILLINOIS",
+   "what": "Gas and electricity",
+   "on": {
+    "2025-12-14": -188.4,
+    "2026-01-14": -236.9,
+    "2026-02-14": -229.7,
+    "2026-03-14": -168.2,
+    "2026-04-14": -118.6,
+    "2026-05-14": -102.4,
+    "2026-06-14": -148.7,
+    "2026-07-14": -182.3,
+    "2026-08-14": -179.6,
+    "2026-09-14": -132.8,
+    "2026-10-14": -108.9,
+    "2026-11-14": -146.1,
+    "2026-12-14": -196.5,
+    "2027-01-14": -241.8
+   }
+  },
+  {
+   "text": "ILLINOIS AMER WATER",
+   "what": "Water",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 8
+  },
+  {
+   "text": "I3 BROADBAND",
+   "what": "Internet",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phones",
+   "amount": -120,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "COUNTRY FINANCIAL INS",
+   "what": "Car and home insurance",
+   "amount": -214.3,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "HONDA PMT 8004451358",
+   "what": "Car loan",
+   "amount": -389.6,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "CEFCU LOAN PMT",
+   "what": "Truck loan",
+   "amount": -276.4,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "DEPT EDUCATION STUDENT LN",
+   "what": "Student loan",
+   "amount": -228.15,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "BRIGHTWHEEL* TINY ACORNS",
+   "what": "Daycare for the older child",
+   "amount": -225,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "DISNEY PLUS",
+   "what": "Disney+",
+   "on": {
+    "2025-12-11": -11.99,
+    "2026-01-11": -11.99,
+    "2026-02-11": -11.99,
+    "2026-03-11": -11.99,
+    "2026-04-11": -11.99,
+    "2026-05-11": -11.99,
+    "2026-06-11": -11.99,
+    "2026-07-11": -11.99,
+    "2026-08-11": -11.99,
+    "2026-09-11": -11.99,
+    "2026-10-11": -11.99,
+    "2026-11-11": -11.99,
+    "2026-12-11": -11.99,
+    "2027-01-11": -11.99
+   }
+  },
+  {
+   "text": "IL SEC OF STATE PLATES",
+   "what": "License plates",
+   "amount": -151,
+   "every": "year",
+   "next": "2027-06-14"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 2736",
+   "what": "Put away for the baby",
+   "on": {
+    "2026-02-06": -900.0,
+    "2026-04-17": -1000.0,
+    "2026-07-17": -1500.0,
+    "2026-10-02": -800.0
+   }
+  },
+  {
+   "text": "TIRE BARN WAREHOUSE",
+   "what": "Four tires",
+   "on": {
+    "2026-01-12": -684.2
+   }
+  },
+  {
+   "text": "OSF HEALTHCARE",
+   "what": "Hospital bill for the birth",
+   "on": {
+    "2026-12-22": -1250.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HY-VEE 1512",
+   "what": "Groceries",
+   "low": 36,
+   "high": 148,
+   "per_week": 1.8
+  },
+  {
+   "text": "KROGER #0936",
+   "what": "Groceries",
+   "low": 16,
+   "high": 70,
+   "per_week": 0.6
+  },
+  {
+   "text": "ALDI 41012",
+   "what": "Groceries",
+   "low": 24,
+   "high": 78,
+   "per_week": 0.8
+  },
+  {
+   "text": "CASEYS #1877",
+   "what": "Gas",
+   "low": 26,
+   "high": 52,
+   "per_week": 1.2
+  },
+  {
+   "text": "TARGET T-1365",
+   "what": "Shopping",
+   "low": 24,
+   "high": 120,
+   "per_week": 0.9
+  },
+  {
+   "text": "CULVERS PEORIA",
+   "what": "Takeout",
+   "low": 16,
+   "high": 40,
+   "per_week": 0.8
+  },
+  {
+   "text": "MENARDS 3092",
+   "what": "Hardware",
+   "low": 15,
+   "high": 110,
+   "per_week": 0.3
+  },
+  {
+   "text": "WALGREENS #3017",
+   "what": "Drugstore",
+   "low": 8,
+   "high": 44,
+   "per_week": 0.6
+  }
+ ]
+}

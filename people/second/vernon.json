@@ -1,0 +1,209 @@
+{
+ "id": "vernon",
+ "name": "Vernon",
+ "who": "Retired chemical plant operator in West Virginia, on a pension and Social Security",
+ "kind": "bill ended",
+ "checking": 0,
+ "savings": 10400,
+ "clue": "The COBRA premium of $1,186.42 was taken early every month up to November 2 and not in December, when Medicare started",
+ "money": [
+  {
+   "text": "KANAWHA CHEM PENSION PLAN",
+   "what": "Pension",
+   "amount": 1964.3,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-17": 1832.0,
+    "2026-01-21": 1884.0,
+    "2026-02-18": 1884.0,
+    "2026-03-18": 1884.0,
+    "2026-04-15": 1884.0,
+    "2026-05-20": 1884.0,
+    "2026-06-17": 1884.0,
+    "2026-07-15": 1884.0,
+    "2026-08-19": 1884.0,
+    "2026-09-16": 1884.0,
+    "2026-10-21": 1884.0,
+    "2026-11-18": 1884.0,
+    "2026-12-16": 1681.1,
+    "2027-01-20": 1734.6
+   }
+  },
+  {
+   "text": "WEX HEALTH COBRA PREM",
+   "what": "Health insurance from his old job",
+   "amount": -1186.42,
+   "every": "month",
+   "last": "2026-11-01",
+   "hard": true
+  },
+  {
+   "text": "CITY NATIONAL BANK MTG",
+   "what": "Mortgage",
+   "amount": -784.6,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "APPALACHIAN POWER AEP",
+   "what": "Electricity",
+   "amount": -142,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 41
+  },
+  {
+   "text": "MOUNTAINEER GAS CO",
+   "what": "Gas heat",
+   "on": {
+    "2025-12-15": -118.3,
+    "2026-01-15": -157.6,
+    "2026-02-15": -151.2,
+    "2026-03-15": -104.9,
+    "2026-04-15": -66.4,
+    "2026-05-15": -38.2,
+    "2026-06-15": -28.7,
+    "2026-07-15": -27.1,
+    "2026-08-15": -27.4,
+    "2026-09-15": -30.6,
+    "2026-10-15": -49.8,
+    "2026-11-15": -88.3,
+    "2026-12-15": -124.1,
+    "2027-01-15": -159.8
+   }
+  },
+  {
+   "text": "WV AMERICAN WATER",
+   "what": "Water",
+   "amount": -71,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 9
+  },
+  {
+   "text": "OPTIMUM 7839",
+   "what": "TV and internet",
+   "on": {
+    "2025-12-18": -128.2,
+    "2026-01-18": -128.2,
+    "2026-02-18": -128.2,
+    "2026-03-18": -138.2,
+    "2026-04-18": -138.2,
+    "2026-05-18": -138.2,
+    "2026-06-18": -138.2,
+    "2026-07-18": -138.2,
+    "2026-08-18": -138.2,
+    "2026-09-18": -138.2,
+    "2026-10-18": -138.2,
+    "2026-11-18": -138.2,
+    "2026-12-18": -138.2,
+    "2027-01-18": -138.2
+   }
+  },
+  {
+   "text": "VERIZON WIRELESS PAYMENTS",
+   "what": "Phones",
+   "amount": -92.5,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "ERIE INSURANCE EXCHANGE",
+   "what": "Car and home insurance",
+   "amount": -156.3,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "HARLEY-DAVIDSON CREDIT",
+   "what": "Motorcycle loan",
+   "amount": -214.9,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "KANAWHA CO SHERIFF TAX",
+   "what": "Property tax",
+   "amount": -486.2,
+   "every": "6 months",
+   "next": "2027-03-01"
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 6071",
+   "what": "To savings, now that the insurance is gone",
+   "on": {
+    "2026-12-18": -1200.0
+   }
+  },
+  {
+   "text": "SIRIUSXM RADIO",
+   "what": "Radio on the motorcycle",
+   "amount": -16.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "LOWES #00572",
+   "what": "Riding mower",
+   "on": {
+    "2026-04-11": -2199.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0794",
+   "what": "Groceries",
+   "low": 24,
+   "high": 92,
+   "per_week": 1.3
+  },
+  {
+   "text": "GO-MART 42",
+   "what": "Gas",
+   "low": 24,
+   "high": 44,
+   "per_week": 1.0
+  },
+  {
+   "text": "TUDORS BISCUIT WORLD 18",
+   "what": "Breakfast",
+   "low": 7,
+   "high": 17,
+   "per_week": 1.2
+  },
+  {
+   "text": "WAL-MART #2036",
+   "what": "Shopping",
+   "low": 18,
+   "high": 90,
+   "per_week": 0.5
+  },
+  {
+   "text": "TRACTOR SUPPLY #0846",
+   "what": "Yard",
+   "low": 14,
+   "high": 72,
+   "per_week": 0.4
+  },
+  {
+   "text": "CVS/PHARMACY #04107",
+   "what": "Drugstore",
+   "low": 8,
+   "high": 40,
+   "per_week": 0.5
+  },
+  {
+   "text": "SQ *CAPITOL MARKET PRODUCE",
+   "what": "Groceries",
+   "low": 8,
+   "high": 28,
+   "per_week": 0.5
+  }
+ ]
+}

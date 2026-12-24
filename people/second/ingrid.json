@@ -1,0 +1,230 @@
+{
+ "id": "ingrid",
+ "name": "Ingrid",
+ "who": "Retired school nurse in Duluth, on a teachers' pension and Social Security",
+ "kind": "every six months",
+ "checking": 0,
+ "savings": 7600,
+ "clue": "Minnesota Power took $925 for the land on January 8 and again on July 8, apart from the monthly power bill",
+ "money": [
+  {
+   "text": "MN TRA BENEFIT PAYMENT",
+   "what": "Pension",
+   "amount": 1428.9,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-24": 1586.0,
+    "2026-01-28": 1630.0,
+    "2026-02-25": 1630.0,
+    "2026-03-25": 1630.0,
+    "2026-04-22": 1630.0,
+    "2026-05-27": 1630.0,
+    "2026-06-24": 1630.0,
+    "2026-07-22": 1630.0,
+    "2026-08-26": 1630.0,
+    "2026-09-23": 1630.0,
+    "2026-10-28": 1630.0,
+    "2026-11-25": 1630.0,
+    "2026-12-23": 1630.0,
+    "2027-01-27": 1679.0
+   }
+  },
+  {
+   "text": "MN POWER LAND LEASE",
+   "what": "Lease on the cabin lot, twice a year",
+   "amount": -925,
+   "every": "6 months",
+   "next": "2027-01-08",
+   "hard": true
+  },
+  {
+   "text": "MINNESOTA POWER PAYMENT",
+   "what": "Electricity at home and the cabin",
+   "amount": -134,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 32
+  },
+  {
+   "text": "CITY OF DULUTH COMFORT SYS",
+   "what": "Gas and water",
+   "on": {
+    "2025-12-20": -168.2,
+    "2026-01-20": -214.6,
+    "2026-02-20": -208.9,
+    "2026-03-20": -164.3,
+    "2026-04-20": -118.2,
+    "2026-05-20": -82.4,
+    "2026-06-20": -61.9,
+    "2026-07-20": -54.3,
+    "2026-08-20": -53.8,
+    "2026-09-20": -60.7,
+    "2026-10-20": -88.5,
+    "2026-11-20": -131.9,
+    "2026-12-20": -177.4,
+    "2027-01-20": -219.2
+   }
+  },
+  {
+   "text": "CHARTER SPECTRUM",
+   "what": "Internet",
+   "amount": -74.99,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -27.85,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "MEDICA PREMIUM PAYMENT",
+   "what": "Medicare supplement",
+   "on": {
+    "2025-12-05": -141.6,
+    "2026-01-05": -148.2,
+    "2026-02-05": -148.2,
+    "2026-03-05": -148.2,
+    "2026-04-05": -148.2,
+    "2026-05-05": -148.2,
+    "2026-06-05": -148.2,
+    "2026-07-05": -148.2,
+    "2026-08-05": -148.2,
+    "2026-09-05": -148.2,
+    "2026-10-05": -148.2,
+    "2026-11-05": -148.2,
+    "2026-12-05": -148.2,
+    "2027-01-05": -156.9
+   }
+  },
+  {
+   "text": "MEMBERS COOP CU LOAN",
+   "what": "Loan for the cabin roof",
+   "amount": -338.2,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "HEARINGLIFE PAYMENT",
+   "what": "Hearing aids in parts",
+   "amount": -129,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "GOOD SHEPHERD LUTHERAN",
+   "what": "Church",
+   "amount": -160,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "DULUTH AREA FAMILY YMCA",
+   "what": "Pool",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "MPR MEMBERSHIP",
+   "what": "Public radio",
+   "amount": -15,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "AUTO-OWNERS INSURANCE",
+   "what": "Car insurance",
+   "amount": -418.75,
+   "every": "6 months",
+   "next": "2027-03-15"
+  },
+  {
+   "text": "ST LOUIS CO AUDITOR TAX",
+   "what": "Property tax",
+   "on": {
+    "2026-05-14": -1386.0,
+    "2026-10-14": -1386.0
+   }
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV 0552",
+   "what": "To savings",
+   "amount": -150,
+   "every": "month",
+   "next": "2027-01-27"
+  },
+  {
+   "text": "HEDSTROM LUMBER CO",
+   "what": "New dock",
+   "on": {
+    "2026-06-03": -1480.0
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SUPER ONE FOODS #512",
+   "what": "Groceries",
+   "low": 22,
+   "high": 92,
+   "per_week": 1.6
+  },
+  {
+   "text": "MOUNT ROYAL MARKET",
+   "what": "Groceries",
+   "low": 10,
+   "high": 46,
+   "per_week": 0.6
+  },
+  {
+   "text": "KWIK TRIP 88100",
+   "what": "Gas",
+   "low": 24,
+   "high": 42,
+   "per_week": 0.7
+  },
+  {
+   "text": "HOLIDAY STATIONS 0317",
+   "what": "Gas",
+   "low": 22,
+   "high": 40,
+   "per_week": 0.4
+  },
+  {
+   "text": "TST* PARK POINT CAFE",
+   "what": "Eating out",
+   "low": 11,
+   "high": 27,
+   "per_week": 1.4
+  },
+  {
+   "text": "MENARDS 3141",
+   "what": "Hardware",
+   "low": 12,
+   "high": 88,
+   "per_week": 0.7
+  },
+  {
+   "text": "WALGREENS #5521",
+   "what": "Drugstore",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.5
+  },
+  {
+   "text": "TARGET T-0231",
+   "what": "Shopping",
+   "low": 15,
+   "high": 70,
+   "per_week": 0.6
+  }
+ ]
+}
