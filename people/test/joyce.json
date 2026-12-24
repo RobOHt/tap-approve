@@ -1,0 +1,166 @@
+{
+ "id": "joyce",
+ "name": "Joyce",
+ "who": "Retired school secretary in Des Moines, Social Security and a state pension",
+ "kind": "every month",
+ "checking": 502.93,
+ "savings": 6200,
+ "money": [
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-03": 1448,
+    "2026-01-03": 1487,
+    "2026-02-03": 1487,
+    "2026-03-03": 1487,
+    "2026-04-03": 1487,
+    "2026-05-03": 1487,
+    "2026-06-03": 1487,
+    "2026-07-03": 1487,
+    "2026-08-03": 1487,
+    "2026-09-03": 1487,
+    "2026-10-03": 1487,
+    "2026-11-03": 1487,
+    "2026-12-03": 1487,
+    "2027-01-03": 1526
+   }
+  },
+  {
+   "text": "IPERS BENEFIT",
+   "what": "State pension",
+   "amount": 610.68,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "OAKRIDGE SENIOR APTS",
+   "what": "Rent",
+   "amount": -905,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "AARP MEDICARE SUPP UHC",
+   "what": "Medicare supplement",
+   "amount": -171.25,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "MEDIACOM",
+   "what": "Internet and TV",
+   "amount": -69.95,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "COLONIAL PENN LIFE",
+   "what": "Life insurance, monthly",
+   "amount": -34.9,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "MIDAMERICAN ENERGY",
+   "what": "Electricity and gas",
+   "amount": -78,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 28
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -27.4,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "GRINNELL MUTUAL AUTO",
+   "what": "Car insurance, monthly",
+   "amount": -58.2,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "DES MOINES REGISTER",
+   "what": "Newspaper",
+   "amount": -19.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "TITHELY FIRST METHODIST",
+   "what": "Church giving",
+   "amount": -25,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "TRANSFER FROM SAV",
+   "what": "From savings, for the hearing aids",
+   "on": {
+    "2026-01-12": 1500
+   }
+  },
+  {
+   "text": "MIRACLE EAR CTR",
+   "what": "Hearing aids",
+   "on": {
+    "2026-01-14": -2180
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HY-VEE 1152",
+   "what": "Groceries",
+   "low": 16,
+   "high": 64,
+   "per_week": 1.7
+  },
+  {
+   "text": "FAREWAY STORES 031",
+   "what": "Groceries",
+   "low": 11,
+   "high": 44,
+   "per_week": 0.8
+  },
+  {
+   "text": "WALGREENS #5239",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 38,
+   "per_week": 0.6
+  },
+  {
+   "text": "CASEYS #2218",
+   "what": "Gas",
+   "low": 18,
+   "high": 34,
+   "per_week": 0.5
+  },
+  {
+   "text": "VILLAGE INN 0417",
+   "what": "Restaurant",
+   "low": 10,
+   "high": 26,
+   "per_week": 0.8
+  },
+  {
+   "text": "GOODWILL CENTRAL IOWA",
+   "what": "Shopping",
+   "low": 4,
+   "high": 24,
+   "per_week": 0.3
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 10,
+   "high": 46,
+   "per_week": 0.5
+  }
+ ]
+}

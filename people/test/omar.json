@@ -1,0 +1,165 @@
+{
+ "id": "omar",
+ "name": "Omar",
+ "who": "Auto parts driver in Dearborn, paid every second Friday, weekends at a market",
+ "kind": "no name",
+ "checking": 2462.95,
+ "savings": 830,
+ "clue": "$825 goes to the same person by Zelle on the 1st of every month, so it is something owed and not a one-time gift.",
+ "money": [
+  {
+   "text": "MOTOR CITY PARTS PAYROLL",
+   "what": "Paycheck",
+   "amount": 1328.0,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 70
+  },
+  {
+   "text": "CEDAR LANE MARKET PAY",
+   "what": "Weekend paycheck",
+   "amount": 188.4,
+   "every": "week",
+   "next": "2027-01-04",
+   "vary": 36
+  },
+  {
+   "text": "ZELLE TO L HAMMOUD",
+   "what": "Child support, to an ex-wife",
+   "amount": -825,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true,
+   "hard": true
+  },
+  {
+   "text": "WARREN AVE APTS",
+   "what": "Rent",
+   "amount": -1095,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "PROGRESSIVE INS",
+   "what": "Car insurance, monthly",
+   "amount": -246.18,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "FORD MOTOR CR",
+   "what": "Car loan",
+   "amount": -318.52,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "DTE ENERGY",
+   "what": "Electricity and gas",
+   "amount": -132,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 52
+  },
+  {
+   "text": "XFINITY",
+   "what": "Internet",
+   "amount": -55,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "VISIBLE",
+   "what": "Phone",
+   "amount": -25,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "PLANET FIT CLUB FEES",
+   "what": "Gym",
+   "amount": -15,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "MICH SEC OF STATE",
+   "what": "Car registration",
+   "amount": -142,
+   "every": "year",
+   "next": "2027-03-23"
+  },
+  {
+   "text": "TURKISH AIRLINES",
+   "what": "Flight to Beirut",
+   "on": {
+    "2026-06-03": -1245.7
+   }
+  },
+  {
+   "text": "BELLE TIRE #41",
+   "what": "Tires",
+   "on": {
+    "2026-11-10": -412.36
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0616",
+   "what": "Groceries",
+   "low": 20,
+   "high": 78,
+   "per_week": 1.2
+  },
+  {
+   "text": "SUPER GREENLAND MKT",
+   "what": "Groceries",
+   "low": 16,
+   "high": 68,
+   "per_week": 0.9
+  },
+  {
+   "text": "SPEEDWAY 08419",
+   "what": "Gas",
+   "low": 26,
+   "high": 52,
+   "per_week": 1.2
+  },
+  {
+   "text": "TIM HORTONS #1306",
+   "what": "Coffee",
+   "low": 3,
+   "high": 10,
+   "per_week": 2.4
+  },
+  {
+   "text": "TST* CEDARS GRILL",
+   "what": "Restaurant",
+   "low": 14,
+   "high": 44,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHUCK E CHEESE 241",
+   "what": "Out with the kids",
+   "low": 22,
+   "high": 58,
+   "per_week": 0.25
+  },
+  {
+   "text": "MEIJER #054",
+   "what": "Shopping",
+   "low": 14,
+   "high": 82,
+   "per_week": 0.5
+  },
+  {
+   "text": "CVS/PHARMACY #08077",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 28,
+   "per_week": 0.4
+  }
+ ]
+}

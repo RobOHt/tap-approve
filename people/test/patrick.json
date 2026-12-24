@@ -1,0 +1,178 @@
+{
+ "id": "patrick",
+ "name": "Patrick",
+ "who": "Union carpenter in Worcester, paid every Thursday",
+ "kind": "bill ended",
+ "checking": 2231.23,
+ "savings": 10400,
+ "clue": "Maplewood took $1,650 at the start of every month until Nov 2, and nothing at all in December.",
+ "money": [
+  {
+   "text": "BAY STATE INTERIORS PAY",
+   "what": "Paycheck",
+   "amount": 1536.73,
+   "every": "week",
+   "next": "2026-12-31",
+   "vary": 95
+  },
+  {
+   "text": "ROCKLAND TRUST MTG",
+   "what": "Mortgage",
+   "amount": -1862.75,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "MAPLEWOOD ASSISTED LIV",
+   "what": "Share of a parent's assisted living",
+   "amount": -1650,
+   "every": "month",
+   "last": "2026-11-02",
+   "hard": true
+  },
+  {
+   "text": "ARBELLA INSURANCE",
+   "what": "Car and home insurance, monthly",
+   "amount": -241.18,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "NATIONAL GRID MA",
+   "what": "Electricity",
+   "amount": -164,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 48
+  },
+  {
+   "text": "EVERSOURCE GAS",
+   "what": "Gas heating",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 76
+  },
+  {
+   "text": "CHARTER COMM",
+   "what": "Internet and TV",
+   "amount": -129.99,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "GM FINANCIAL",
+   "what": "Truck loan",
+   "amount": -524.66,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phones",
+   "amount": -130,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "NE CARPENTERS DUES",
+   "what": "Union dues, every three months",
+   "amount": -132,
+   "every": "quarter",
+   "next": "2027-02-10"
+  },
+  {
+   "text": "TRANSFER TO SAV XX0418",
+   "what": "Automatic saving",
+   "amount": -100,
+   "every": "week",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "AER LINGUS",
+   "what": "Flights to Shannon",
+   "on": {
+    "2026-09-08": -1542.8
+   }
+  },
+  {
+   "text": "UHAUL 88214 WORCESTER",
+   "what": "Van to move a parent's things",
+   "on": {
+    "2026-11-09": -286.4
+   }
+  },
+  {
+   "text": "ONLINE XFER TO SAV",
+   "what": "Extra to savings",
+   "on": {
+    "2026-12-11": -1500
+   }
+  },
+  {
+   "text": "SULLIVAN PLUMB & HEAT",
+   "what": "Boiler repair",
+   "on": {
+    "2026-02-10": -1275
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PRICE CHOPPER #148",
+   "what": "Groceries",
+   "low": 26,
+   "high": 104,
+   "per_week": 1.4
+  },
+  {
+   "text": "MARKET BASKET 48",
+   "what": "Groceries",
+   "low": 22,
+   "high": 86,
+   "per_week": 0.6
+  },
+  {
+   "text": "CUMBERLAND FARMS 2207",
+   "what": "Gas",
+   "low": 32,
+   "high": 68,
+   "per_week": 1.4
+  },
+  {
+   "text": "DUNKIN #300417",
+   "what": "Coffee",
+   "low": 3.5,
+   "high": 13,
+   "per_week": 4.0
+  },
+  {
+   "text": "HOME DEPOT #2664",
+   "what": "Tools",
+   "low": 16,
+   "high": 128,
+   "per_week": 0.5
+  },
+  {
+   "text": "TST* OCONNORS PUB",
+   "what": "Restaurant",
+   "low": 22,
+   "high": 68,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #00511",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.4
+  }
+ ]
+}

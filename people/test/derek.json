@@ -1,0 +1,174 @@
+{
+ "id": "derek",
+ "name": "Derek",
+ "who": "Property manager in Denver with a realtor license, paid twice a month",
+ "kind": "once a year",
+ "checking": 1868.68,
+ "savings": 3900,
+ "card": {
+  "name": "Discover it",
+  "owed": 2861.77
+ },
+ "clue": "The realtors association took $718 on Jan 6, and dues like that come once a year in January.",
+ "money": [
+  {
+   "text": "HIGH PLAINS PROP GRP PAY",
+   "what": "Paycheck",
+   "amount": 1956.76,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "CHERRY KNOLLS APTS",
+   "what": "Rent",
+   "amount": -1745,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Car insurance, monthly",
+   "amount": -148.22,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "DENVER METRO ASSN RLTRS",
+   "what": "Yearly realtor dues",
+   "on": {
+    "2026-01-06": -718,
+    "2027-01-08": -742
+   },
+   "hard": true
+  },
+  {
+   "text": "SUBARU MOTORS FIN",
+   "what": "Car loan",
+   "amount": -406.31,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "MOVEMENT CLIMBING",
+   "what": "Climbing gym",
+   "amount": -98,
+   "every": "month",
+   "next": "2027-01-09"
+  },
+  {
+   "text": "XCEL ENERGY-PSCO",
+   "what": "Electricity and gas",
+   "amount": -104,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 38
+  },
+  {
+   "text": "DISCOVER E-PAYMENT",
+   "what": "Fixed payment on the credit card",
+   "amount": -150,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "COMCAST CABLE",
+   "what": "Internet",
+   "amount": -80,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "T-MOBILE PCS SVC",
+   "what": "Phone",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "YOUTUBEPREMIUM",
+   "what": "YouTube Premium",
+   "amount": -13.99,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "MATCH.COM",
+   "what": "Dating site, cancelled",
+   "amount": -31.99,
+   "every": "month",
+   "last": "2026-05-03"
+  },
+  {
+   "text": "ALTERRA IKON PASS",
+   "what": "Ski pass",
+   "on": {
+    "2026-04-22": -1249
+   }
+  },
+  {
+   "text": "FRONTIER AIRLINES",
+   "what": "Trip to see family",
+   "on": {
+    "2026-11-24": -347.6
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KING SOOPERS #0086",
+   "what": "Groceries",
+   "low": 18,
+   "high": 82,
+   "per_week": 1.4
+  },
+  {
+   "text": "SINCLAIR 05127",
+   "what": "Gas",
+   "low": 26,
+   "high": 52,
+   "per_week": 1.0
+  },
+  {
+   "text": "TST* TACOS RAPIDOS",
+   "what": "Restaurant",
+   "low": 12,
+   "high": 32,
+   "per_week": 1.5
+  },
+  {
+   "text": "SQ *BLUE SPRUCE COFFEE",
+   "what": "Coffee",
+   "low": 5,
+   "high": 12,
+   "per_week": 2.0
+  },
+  {
+   "text": "MOLLYS SPIRITS",
+   "what": "Wine and beer",
+   "low": 14,
+   "high": 48,
+   "per_week": 0.5
+  },
+  {
+   "text": "REI #018 DENVER",
+   "what": "Outdoor gear",
+   "low": 18,
+   "high": 110,
+   "per_week": 0.2
+  },
+  {
+   "text": "PETCO 1642",
+   "what": "Dog food",
+   "low": 24,
+   "high": 66,
+   "per_week": 0.35
+  },
+  {
+   "text": "TARGET T-2064",
+   "what": "Shopping",
+   "low": 14,
+   "high": 74,
+   "per_week": 0.5
+  }
+ ]
+}

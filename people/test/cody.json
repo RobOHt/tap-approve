@@ -1,0 +1,181 @@
+{
+ "id": "cody",
+ "name": "Cody",
+ "who": "Cabinet maker near Traverse City, paid every second Friday when there is work",
+ "kind": "pay ended",
+ "checking": 1621.76,
+ "savings": 5900,
+ "clue": "The cabinet shop paid every second Friday until Nov 20 and then stopped, and state unemployment pay started on Dec 8.",
+ "money": [
+  {
+   "text": "GRAND BAY CABINETS PAY",
+   "what": "Paycheck from the shop, which let people go in November",
+   "amount": 1372.43,
+   "every": "2 weeks",
+   "last": "2026-11-20",
+   "vary": 60,
+   "hard": true
+  },
+  {
+   "text": "STATE OF MICH UIA",
+   "what": "Unemployment pay",
+   "on": {
+    "2026-12-08": 812,
+    "2026-12-22": 812,
+    "2027-01-05": 812,
+    "2027-01-19": 812
+   }
+  },
+  {
+   "text": "PINE ST ELEMENTARY PR",
+   "what": "Wife's paycheck",
+   "amount": 498.6,
+   "every": "2 weeks",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "LAKE MICH CU MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1214.88,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "AUTO-OWNERS INS",
+   "what": "Car and home insurance, monthly",
+   "amount": -176.25,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "CONSUMERS ENERGY",
+   "what": "Electricity",
+   "amount": -124,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 36
+  },
+  {
+   "text": "DTE GAS",
+   "what": "Gas heating",
+   "amount": -96,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 58
+  },
+  {
+   "text": "GM FINANCIAL",
+   "what": "Truck loan",
+   "amount": -436.92,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -138.55,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "CHARTER COMM",
+   "what": "Internet",
+   "amount": -79.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "LITTLE OAKS DAYCARE",
+   "what": "Day care, weekly",
+   "amount": -130,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "HULU",
+   "what": "Hulu",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "PRIORITY HEALTH",
+   "what": "Health insurance",
+   "amount": -286.7,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "MICH SEC OF STATE",
+   "what": "Truck registration",
+   "amount": -156,
+   "every": "year",
+   "next": "2027-07-19"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-25": 3418
+   }
+  },
+  {
+   "text": "DR POWER EQUIPMENT",
+   "what": "Wood splitter",
+   "on": {
+    "2026-09-25": -1299
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "MEIJER #045",
+   "what": "Groceries",
+   "low": 28,
+   "high": 118,
+   "per_week": 1.3
+  },
+  {
+   "text": "TOMS FOOD MARKET #6",
+   "what": "Groceries",
+   "low": 12,
+   "high": 58,
+   "per_week": 0.8
+  },
+  {
+   "text": "SPEEDWAY 03372",
+   "what": "Gas",
+   "low": 28,
+   "high": 62,
+   "per_week": 1.2
+  },
+  {
+   "text": "FAMILY FARE #1892",
+   "what": "Groceries",
+   "low": 10,
+   "high": 46,
+   "per_week": 0.4
+  },
+  {
+   "text": "MCDONALDS F10442",
+   "what": "Fast food",
+   "low": 9,
+   "high": 28,
+   "per_week": 0.9
+  },
+  {
+   "text": "MENARDS TRAVERSE CITY",
+   "what": "Hardware",
+   "low": 12,
+   "high": 96,
+   "per_week": 0.4
+  },
+  {
+   "text": "WALGREENS #10217",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.4
+  }
+ ]
+}

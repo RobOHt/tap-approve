@@ -1,0 +1,189 @@
+{
+ "id": "sonia",
+ "name": "Sonia",
+ "who": "Hair stylist in Nashville who rents a chair, card payouts every Monday",
+ "kind": "uneven dates",
+ "checking": 2770.8,
+ "savings": 6900,
+ "clue": "The IRS was paid on Jan 15, Apr 15, Jun 15 and Sep 15, and the last part of the year is due on Jan 15.",
+ "money": [
+  {
+   "text": "SQUARE INC TRANSFER",
+   "what": "Client payments",
+   "amount": 1369.49,
+   "every": "week",
+   "next": "2027-01-04",
+   "vary": 290
+  },
+  {
+   "text": "SOLA SALON STUDIOS",
+   "what": "Chair rent, weekly",
+   "amount": -325,
+   "every": "week",
+   "next": "2026-12-29"
+  },
+  {
+   "text": "GALLATIN PIKE FLATS",
+   "what": "Rent",
+   "amount": -1585,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "BCBS OF TENNESSEE",
+   "what": "Health insurance",
+   "amount": -412.76,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "KIA FINANCE AMERICA",
+   "what": "Car loan",
+   "amount": -344.19,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "NASHVILLE ELECTRIC SVC",
+   "what": "Electricity",
+   "amount": -112,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 40
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "IRS USATAXPYMT",
+   "what": "Income tax, paid in four parts",
+   "on": {
+    "2026-01-15": -1960,
+    "2026-04-15": -2215,
+    "2026-06-15": -2215,
+    "2026-09-15": -2215,
+    "2027-01-15": -2215
+   },
+   "hard": true
+  },
+  {
+   "text": "ERIE INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -118.45,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "PIEDMONT GAS",
+   "what": "Gas heating",
+   "amount": -41,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 28
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phone",
+   "amount": -75.6,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "GLOSSGENIUS",
+   "what": "Booking software",
+   "amount": -24,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "AMAZON PRIME*",
+   "what": "Amazon Prime for the year",
+   "amount": -139,
+   "every": "year",
+   "next": "2027-04-06"
+  },
+  {
+   "text": "ALLEGIANT AIR",
+   "what": "Beach weekend",
+   "on": {
+    "2026-08-10": -386.2
+   }
+  },
+  {
+   "text": "BALAYAGE ACADEMY LLC",
+   "what": "Two-day color class",
+   "on": {
+    "2026-11-16": -595
+   }
+  },
+  {
+   "text": "BEST BUY 00007716",
+   "what": "New phone",
+   "on": {
+    "2026-12-08": -829.99
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0541",
+   "what": "Groceries",
+   "low": 24,
+   "high": 88,
+   "per_week": 1.3
+  },
+  {
+   "text": "COSMOPROF #1187",
+   "what": "Color and supplies",
+   "low": 38,
+   "high": 146,
+   "per_week": 1.0
+  },
+  {
+   "text": "SALLY BEAUTY #2204",
+   "what": "Supplies",
+   "low": 9,
+   "high": 42,
+   "per_week": 0.6
+  },
+  {
+   "text": "TWICE DAILY 6810",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "SQ *FROTHY MONKEY",
+   "what": "Coffee",
+   "low": 5,
+   "high": 14,
+   "per_week": 2.2
+  },
+  {
+   "text": "TST* PRINCES HOT CHKN",
+   "what": "Restaurant",
+   "low": 13,
+   "high": 34,
+   "per_week": 0.9
+  },
+  {
+   "text": "TARGET T-0774",
+   "what": "Shopping",
+   "low": 16,
+   "high": 84,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 10,
+   "high": 58,
+   "per_week": 0.8
+  }
+ ]
+}

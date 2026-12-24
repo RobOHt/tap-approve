@@ -1,0 +1,179 @@
+{
+ "id": "paul",
+ "name": "Paul",
+ "who": "Boatyard carpenter in Rockland, Maine, paid every Friday",
+ "kind": "uneven dates",
+ "checking": 1684.9,
+ "savings": 3100,
+ "clue": "Dead River delivers oil every five weeks or so in the cold months, and the last delivery was Dec 3.",
+ "money": [
+  {
+   "text": "PENOBSCOT BOATWORKS PAY",
+   "what": "Paycheck",
+   "amount": 691.3,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 48
+  },
+  {
+   "text": "MIDCOAST LIBRARY PAYROLL",
+   "what": "Wife's part-time paycheck",
+   "amount": 412.3,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 20
+  },
+  {
+   "text": "CAMDEN NATL MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1126.8,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "DEAD RIVER CO",
+   "what": "Heating oil, when the truck comes",
+   "on": {
+    "2025-12-09": -548.16,
+    "2026-01-12": -662.4,
+    "2026-02-13": -689.75,
+    "2026-03-20": -571.2,
+    "2026-05-12": -318.94,
+    "2026-10-27": -402.35,
+    "2026-12-03": -596.8,
+    "2027-01-07": -671.05
+   },
+   "hard": true
+  },
+  {
+   "text": "CONCORD GROUP INS",
+   "what": "Car and home insurance, monthly",
+   "amount": -148.2,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -132.4,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "COMMUNITY HEALTH OPT",
+   "what": "Health insurance",
+   "amount": -386.14,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "BANGOR SAVINGS AUTO",
+   "what": "Truck loan",
+   "amount": -287.5,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "CENTRAL MAINE POWER",
+   "what": "Electricity",
+   "amount": -138,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 42
+  },
+  {
+   "text": "KUBOTA CREDIT",
+   "what": "Tractor loan",
+   "amount": -214.36,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -89.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "CITY OF ROCKLAND TAX",
+   "what": "Property tax, spring and fall",
+   "on": {
+    "2026-03-13": -1418.6,
+    "2026-09-11": -1466.25
+   }
+  },
+  {
+   "text": "EASTERN TIRE & AUTO",
+   "what": "New clutch for the truck",
+   "on": {
+    "2026-07-15": -1240
+   }
+  },
+  {
+   "text": "TRANSFER FROM SAVINGS",
+   "what": "From savings, for the clutch",
+   "on": {
+    "2026-07-16": 800
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HANNAFORD #8164",
+   "what": "Groceries",
+   "low": 34,
+   "high": 122,
+   "per_week": 1.4
+  },
+  {
+   "text": "IRVING OIL 0231",
+   "what": "Gas",
+   "low": 28,
+   "high": 58,
+   "per_week": 1.1
+  },
+  {
+   "text": "DUNKIN #351208",
+   "what": "Coffee",
+   "low": 3.5,
+   "high": 12,
+   "per_week": 2.0
+  },
+  {
+   "text": "MARDENS SURPLUS",
+   "what": "Shopping",
+   "low": 9,
+   "high": 58,
+   "per_week": 0.4
+  },
+  {
+   "text": "AUBUCHON HARDWARE 071",
+   "what": "Hardware",
+   "low": 8,
+   "high": 54,
+   "per_week": 0.5
+  },
+  {
+   "text": "TST* HARBOR ROAD DINER",
+   "what": "Restaurant",
+   "low": 14,
+   "high": 36,
+   "per_week": 0.8
+  },
+  {
+   "text": "HAMILTON MARINE",
+   "what": "Boat supplies",
+   "low": 12,
+   "high": 94,
+   "per_week": 0.25
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "id": "andre",
+ "name": "Andre",
+ "who": "High school teacher and coach in Baton Rouge, paid once a month on the 20th",
+ "kind": "every six months",
+ "checking": 3640.71,
+ "savings": 4300,
+ "clue": "MassMutual took $806.50 on Jan 12 and again on Jul 13, half a year apart.",
+ "money": [
+  {
+   "text": "MAGNOLIA PARISH SCHOOLS",
+   "what": "Paycheck",
+   "amount": 2890.52,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "RIVER BLUFF CLINIC PAYROLL",
+   "what": "Wife's paycheck",
+   "amount": 1286.4,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 40
+  },
+  {
+   "text": "PENNYMAC",
+   "what": "Mortgage",
+   "amount": -1438.92,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "LITTLE SPROUTS ACADEMY",
+   "what": "Day care, weekly",
+   "amount": -235,
+   "every": "week",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "T-MOBILE PCS SVC",
+   "what": "Phones",
+   "amount": -165,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "LIBERTY MUTUAL",
+   "what": "Car insurance, monthly",
+   "amount": -214.6,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "GIVELIFY MT ZION",
+   "what": "Church giving",
+   "amount": -75,
+   "every": "2 weeks",
+   "next": "2027-01-10",
+   "any_day": true
+  },
+  {
+   "text": "MASSMUTUAL PREMIUM",
+   "what": "Life insurance, six months",
+   "amount": -806.5,
+   "every": "6 months",
+   "next": "2027-01-12",
+   "hard": true
+  },
+  {
+   "text": "NISSAN MOTOR ACC",
+   "what": "Car loan",
+   "amount": -378.55,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "CAMPUS FED CU AUTO",
+   "what": "Wife's car loan",
+   "amount": -341.17,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "AIDVANTAGE STUDENT LN",
+   "what": "Student loan",
+   "amount": -186.9,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "ENTERGY",
+   "what": "Electricity",
+   "amount": -198,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 76
+  },
+  {
+   "text": "COX COMM BATON RG",
+   "what": "Internet",
+   "amount": -80,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "BATON ROUGE WATER",
+   "what": "Water",
+   "amount": -44,
+   "every": "month",
+   "next": "2027-01-22",
+   "vary": 9
+  },
+  {
+   "text": "HBO MAX",
+   "what": "HBO Max",
+   "amount": -18.49,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "AMAZON PRIME*",
+   "what": "Amazon Prime for the year",
+   "amount": -139,
+   "every": "year",
+   "next": "2027-08-12"
+  },
+  {
+   "text": "BEST BUY 00004531",
+   "what": "TV for the playoffs",
+   "on": {
+    "2026-01-23": -1097.24
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-24": 3120
+   }
+  },
+  {
+   "text": "DISNEY RESORT WDTC",
+   "what": "Trip to Disney World",
+   "on": {
+    "2026-06-15": -1960
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "ROUSES MARKET #64",
+   "what": "Groceries",
+   "low": 38,
+   "high": 128,
+   "per_week": 1.5
+  },
+  {
+   "text": "WM SUPERCENTER #0839",
+   "what": "Shopping",
+   "low": 24,
+   "high": 108,
+   "per_week": 0.8
+  },
+  {
+   "text": "RACETRAC 2306",
+   "what": "Gas",
+   "low": 28,
+   "high": 58,
+   "per_week": 1.4
+  },
+  {
+   "text": "RAISING CANES #0012",
+   "what": "Fast food",
+   "low": 14,
+   "high": 42,
+   "per_week": 1.1
+  },
+  {
+   "text": "ALBERTSONS #2729",
+   "what": "Groceries",
+   "low": 9,
+   "high": 46,
+   "per_week": 0.7
+  },
+  {
+   "text": "ACADEMY SPORTS #38",
+   "what": "Sports gear",
+   "low": 18,
+   "high": 86,
+   "per_week": 0.25
+  },
+  {
+   "text": "WALGREENS #9031",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.5
+  }
+ ]
+}

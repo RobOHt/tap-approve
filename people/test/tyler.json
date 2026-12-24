@@ -1,0 +1,166 @@
+{
+ "id": "tyler",
+ "name": "Tyler",
+ "who": "Heating and air technician in Boise, paid every second Friday",
+ "kind": "every six months",
+ "checking": 2134.89,
+ "savings": 1150,
+ "clue": "GEICO was paid at the start of January and again at the start of July, about $1,000 each time.",
+ "money": [
+  {
+   "text": "GEM AIR HEATING PAYROLL",
+   "what": "Paycheck",
+   "amount": 1409.74,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 165
+  },
+  {
+   "text": "ZELLE FROM K MASON",
+   "what": "Girlfriend's half of the rent",
+   "amount": 725,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true
+  },
+  {
+   "text": "SAWTOOTH PROPERTY MGMT",
+   "what": "Rent",
+   "amount": -1450,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Truck and motorcycle insurance, six months",
+   "amount": -1018.36,
+   "every": "6 months",
+   "next": "2027-01-05",
+   "hard": true,
+   "vary": 28
+  },
+  {
+   "text": "SNAP-ON CREDIT",
+   "what": "Tools, paid off weekly",
+   "amount": -38,
+   "every": "week",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "SPARKLIGHT",
+   "what": "Internet",
+   "amount": -79,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "CAPITAL ONE AUTO",
+   "what": "Truck loan",
+   "amount": -467.38,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "IDAHO POWER",
+   "what": "Electricity",
+   "amount": -94,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 32
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phone",
+   "amount": -91.05,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "INTERMOUNTAIN GAS",
+   "what": "Gas heating",
+   "amount": -57,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 36
+  },
+  {
+   "text": "XBOX GAME PASS",
+   "what": "Games",
+   "amount": -19.99,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "IDAHO FISH & GAME",
+   "what": "Hunting and fishing license",
+   "amount": -38.75,
+   "every": "year",
+   "next": "2027-05-04"
+  },
+  {
+   "text": "AIRBNB * HMQ8XKT2",
+   "what": "Cabin in McCall",
+   "on": {
+    "2026-07-27": -612.4
+   }
+  },
+  {
+   "text": "LES SCHWAB TIRES",
+   "what": "Tires for the truck",
+   "on": {
+    "2026-10-21": -896.12
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "WINCO FOODS #14",
+   "what": "Groceries",
+   "low": 28,
+   "high": 96,
+   "per_week": 1.2
+  },
+  {
+   "text": "ALBERTSONS #0166",
+   "what": "Groceries",
+   "low": 9,
+   "high": 41,
+   "per_week": 1.0
+  },
+  {
+   "text": "MAVERIK #472",
+   "what": "Gas",
+   "low": 34,
+   "high": 78,
+   "per_week": 1.5
+  },
+  {
+   "text": "DUTCH BROS ID0207",
+   "what": "Coffee",
+   "low": 5,
+   "high": 13,
+   "per_week": 2.2
+  },
+  {
+   "text": "TACO BELL 028841",
+   "what": "Fast food",
+   "low": 8,
+   "high": 21,
+   "per_week": 1.2
+  },
+  {
+   "text": "HOME DEPOT #1802",
+   "what": "Hardware",
+   "low": 9,
+   "high": 84,
+   "per_week": 0.5
+  },
+  {
+   "text": "TST* PAYETTE BREWING",
+   "what": "Bar",
+   "low": 14,
+   "high": 42,
+   "per_week": 0.8
+  }
+ ]
+}

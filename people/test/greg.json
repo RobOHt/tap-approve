@@ -1,0 +1,212 @@
+{
+ "id": "greg",
+ "name": "Greg",
+ "who": "County road foreman in Duluth, Minnesota, paid every second Thursday",
+ "kind": "uneven dates",
+ "checking": 1612.73,
+ "savings": 5400,
+ "clue": "The hockey club took money on Jan 9, Apr 20, Sep 11 and Oct 30, so the winter installment should come in early January again.",
+ "money": [
+  {
+   "text": "LAKEHEAD COUNTY PAYROLL",
+   "what": "Paycheck",
+   "amount": 1626.88,
+   "every": "2 weeks",
+   "next": "2026-12-31",
+   "vary": 120
+  },
+  {
+   "text": "NORTH SHORE DENTAL PAY",
+   "what": "Wife's part-time paycheck",
+   "amount": 584.1,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "WINGS FINANCIAL MTG",
+   "what": "Mortgage",
+   "amount": -1342.18,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SHEFFIELD FINANCIAL",
+   "what": "Snowmobile loan",
+   "amount": -148.3,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "CHASE AUTO",
+   "what": "Truck loan, since April",
+   "on": {
+    "2026-04-06": -418.72,
+    "2026-05-06": -418.72,
+    "2026-06-06": -418.72,
+    "2026-07-06": -418.72,
+    "2026-08-06": -418.72,
+    "2026-09-06": -418.72,
+    "2026-10-06": -418.72,
+    "2026-11-06": -418.72,
+    "2026-12-06": -418.72,
+    "2027-01-06": -418.72
+   }
+  },
+  {
+   "text": "KRENZEN AUTO DULUTH",
+   "what": "Down payment on the truck",
+   "on": {
+    "2026-03-06": -2400
+   }
+  },
+  {
+   "text": "AMERICAN FAMILY INS",
+   "what": "Car and home insurance, monthly",
+   "amount": -196.85,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "LAKERS YOUTH HOCKEY",
+   "what": "Hockey fees for two boys, by installment",
+   "on": {
+    "2026-01-09": -640,
+    "2026-04-20": -310,
+    "2026-09-11": -925,
+    "2026-10-30": -665,
+    "2027-01-08": -665
+   },
+   "hard": true
+  },
+  {
+   "text": "MINNESOTA POWER",
+   "what": "Electricity",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 30
+  },
+  {
+   "text": "COMFORT SYSTEMS DULUTH",
+   "what": "Gas and water",
+   "amount": -142,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 70
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -164.9,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -84.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "ESPN PLUS",
+   "what": "Hockey games on TV",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "MN DVS TABS",
+   "what": "Truck tabs",
+   "amount": -218,
+   "every": "year",
+   "next": "2027-05-25"
+  },
+  {
+   "text": "WINGS FCU SAVINGS XFER",
+   "what": "Automatic saving",
+   "amount": -125,
+   "every": "2 weeks",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "DAUGHERTY ACE HDWE",
+   "what": "Snowblower",
+   "on": {
+    "2026-01-06": -1149
+   }
+  },
+  {
+   "text": "HOLIDAY INN ST CLOUD",
+   "what": "Tournament weekend",
+   "on": {
+    "2026-02-23": -418.36
+   }
+  },
+  {
+   "text": "SAWBILL CANOE OUTFIT",
+   "what": "Boundary Waters trip",
+   "on": {
+    "2026-07-20": -884
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SUPER ONE FOODS #14",
+   "what": "Groceries",
+   "low": 38,
+   "high": 148,
+   "per_week": 1.4
+  },
+  {
+   "text": "KWIK TRIP 0247",
+   "what": "Gas",
+   "low": 30,
+   "high": 66,
+   "per_week": 1.4
+  },
+  {
+   "text": "HOLIDAY STATIONS 3418",
+   "what": "Snacks",
+   "low": 4,
+   "high": 18,
+   "per_week": 1.2
+  },
+  {
+   "text": "MENARDS HERMANTOWN",
+   "what": "Hardware",
+   "low": 14,
+   "high": 98,
+   "per_week": 0.5
+  },
+  {
+   "text": "CARIBOU COFFEE #1182",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 11,
+   "per_week": 1.5
+  },
+  {
+   "text": "FLEET FARM 1140",
+   "what": "Shopping",
+   "low": 18,
+   "high": 104,
+   "per_week": 0.35
+  },
+  {
+   "text": "TST* VITTA PIZZA",
+   "what": "Restaurant",
+   "low": 18,
+   "high": 52,
+   "per_week": 0.8
+  },
+  {
+   "text": "WALGREENS #5511",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 32,
+   "per_week": 0.3
+  }
+ ]
+}

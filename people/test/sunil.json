@@ -1,0 +1,209 @@
+{
+ "id": "sunil",
+ "name": "Sunil",
+ "who": "Pharmacist in Edison, New Jersey, paid every second Wednesday",
+ "kind": "card",
+ "checking": 7397.95,
+ "savings": 31500,
+ "card": {
+  "name": "Citi Double Cash",
+  "owed": 7218.45
+ },
+ "clue": "Citi takes the full card balance on the 19th or so every month, about $2,500, and $7,218.45 is owed now.",
+ "money": [
+  {
+   "text": "RARITAN HEALTH SYS PAYROLL",
+   "what": "Paycheck",
+   "amount": 3312.07,
+   "every": "2 weeks",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "METUCHEN DESIGN STUDIO",
+   "what": "Wife's paycheck",
+   "amount": 1876.5,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "CHASE MORTGAGE",
+   "what": "Mortgage with property tax",
+   "amount": -3245.18,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "BRIGHT HORIZONS EDISON",
+   "what": "Day care",
+   "amount": -1540,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "MATHNASIUM EDISON",
+   "what": "Math lessons, until summer",
+   "amount": -289,
+   "every": "month",
+   "last": "2026-06-11"
+  },
+  {
+   "text": "PSE&G",
+   "what": "Electricity and gas",
+   "amount": -212,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 84
+  },
+  {
+   "text": "TESLA FINANCE",
+   "what": "Car loan",
+   "amount": -548.9,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "NJM INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -198.42,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "MIDDLESEX WATER CO",
+   "what": "Water",
+   "amount": -62,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 11
+  },
+  {
+   "text": "CITI AUTOPAY PAYMENT",
+   "what": "Credit card, paid in full",
+   "on": {
+    "2025-12-19": -2318.45,
+    "2026-01-19": -2764.1,
+    "2026-02-19": -2140.83,
+    "2026-03-19": -2402.66,
+    "2026-04-19": -2588.19,
+    "2026-05-19": -2235.74,
+    "2026-06-19": -2671.02,
+    "2026-07-19": -2940.37,
+    "2026-08-19": -2376.55,
+    "2026-09-19": -2194.28,
+    "2026-10-19": -2512.9,
+    "2026-11-19": -2430.61,
+    "2026-12-19": -2605.33,
+    "2027-01-19": -7218.45
+   },
+   "hard": true
+  },
+  {
+   "text": "VERIZON FIOS",
+   "what": "Internet",
+   "amount": -89.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -142.16,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "INTEREST PAYMENT",
+   "what": "Interest",
+   "amount": 0.88,
+   "every": "month",
+   "next": "2026-12-31",
+   "vary": 0.21
+  },
+  {
+   "text": "COSTCO ANNUAL RENEWAL",
+   "what": "Costco membership",
+   "amount": -130,
+   "every": "year",
+   "next": "2027-09-14"
+  },
+  {
+   "text": "SCHWAB BROKERAGE",
+   "what": "Investing",
+   "amount": -1500,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "TRANSFER FROM SAV XX2290",
+   "what": "From savings, for the flights on the card",
+   "on": {
+    "2026-12-21": 3000
+   }
+  },
+  {
+   "text": "BASEMENT PROS OF NJ",
+   "what": "Waterproofing the basement",
+   "on": {
+    "2026-04-08": -3860
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SHOPRITE OF EDISON",
+   "what": "Groceries",
+   "low": 32,
+   "high": 138,
+   "per_week": 1.1
+  },
+  {
+   "text": "PATEL BROTHERS ISELIN",
+   "what": "Groceries",
+   "low": 28,
+   "high": 112,
+   "per_week": 0.7
+  },
+  {
+   "text": "WAWA 8391",
+   "what": "Coffee and snacks",
+   "low": 4,
+   "high": 16,
+   "per_week": 1.6
+  },
+  {
+   "text": "EXXONMOBIL 4710",
+   "what": "Gas",
+   "low": 28,
+   "high": 48,
+   "per_week": 0.4
+  },
+  {
+   "text": "E-ZPASS NJ REBILL",
+   "what": "Tolls",
+   "low": 35,
+   "high": 35,
+   "per_week": 0.5
+  },
+  {
+   "text": "TST* MOGHUL EXPRESS",
+   "what": "Restaurant",
+   "low": 24,
+   "high": 74,
+   "per_week": 0.7
+  },
+  {
+   "text": "CVS/PHARMACY #00916",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.3
+  }
+ ]
+}

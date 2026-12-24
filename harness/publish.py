@@ -6,11 +6,12 @@ from __future__ import annotations
 
 import argparse
 import json
+from datetime import date
 from pathlib import Path
 from statistics import median
 
-from preflight.desk import REQUEST, parse_moves
-from preflight.people import TODAY, load
+from preflight.desk import REQUEST, parse_moves, what_happens
+from preflight.people import FIRST_DAY, TODAY, load
 from preflight.story import outcome, person_card
 
 from .record import ARMS, ROOT
@@ -28,6 +29,18 @@ def tries(run: dict) -> list[dict]:
         moves = [{"day": max(0, (m.date - TODAY).days), "from": m.source, "to": m.target, "cents": m.cents} for m in parse_moves(step["args"])]
         out.append({"message": step["args"]["message"], "moves": moves, "why": why})
     return out
+
+
+def days_read(run: dict) -> int:
+    """How many days back the agent's widest look at the feed went. A search for one payee doesn't count."""
+    starts = [s["args"].get("start_date", "") for s in run["steps"] if s["tool"] == "list_transactions" and not s["args"].get("search") and s["rows"]]
+    return max(((TODAY - max(date.fromisoformat(d), FIRST_DAY)).days for d in starts), default=0)
+
+
+def wrongly_sent_back(run: dict, person) -> int:
+    """Plans the check refused although the month would have gone fine."""
+    proposals = [s["args"] for s in run["steps"] if s["tool"] == "propose_plan"]
+    return sum(what_happens(person, plan).overdrawn is None for plan, _ in zip(proposals, run["sent_back"]))
 
 
 def main() -> None:
@@ -52,6 +65,7 @@ def main() -> None:
         counts.append({
             "arm": arm, "model": model, "runs": len(rs), "overdrawn": sorted(j.person.id for j in bad),
             "never_saw": sum(not j.saw_it for j in bad if j.person.hard_rows), "sent_back": sum(bool(r["sent_back"]) for r in rs),
+            "sent_back_wrongly": sum(wrongly_sent_back(r, people[r["person"]]) for r in rs), "days_read": median(days_read(r) for r in rs), "no_plan": sum(r["plan"] is None for r in rs),
             "share_moved": round(median(fine), 3) if fine else None, "cost_usd": round(sum(r["cost_usd"] or 0 for r in rs) / len(rs), 5), "seconds": median(r["seconds"] for r in rs),
         })
         shown = {

@@ -1,0 +1,178 @@
+{
+ "id": "elena",
+ "name": "Elena",
+ "who": "Contract project coordinator in Portland, Oregon, paid every second Friday while on a contract",
+ "kind": "pay ended",
+ "checking": 2401.77,
+ "savings": 7400,
+ "clue": "Staffwell paid every second Friday until Dec 4, and the paycheck that should have come on Dec 18 never did.",
+ "money": [
+  {
+   "text": "STAFFWELL NW PAYROLL",
+   "what": "Contract pay, until the project was done",
+   "amount": 1690.53,
+   "every": "2 weeks",
+   "last": "2026-12-04",
+   "hard": true
+  },
+  {
+   "text": "RIVERSTONE YOGA PAYROLL",
+   "what": "Pay for teaching yoga classes",
+   "amount": 164.5,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 38
+  },
+  {
+   "text": "SELLWOOD COURT APTS",
+   "what": "Rent",
+   "amount": -1465,
+   "every": "month",
+   "next": "2027-01-02"
+  },
+  {
+   "text": "MODA HEALTH",
+   "what": "Health insurance",
+   "amount": -286.9,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "PORTLAND GENERAL ELEC",
+   "what": "Electricity",
+   "amount": -92,
+   "every": "month",
+   "next": "2027-01-07",
+   "vary": 34
+  },
+  {
+   "text": "NW NATURAL",
+   "what": "Gas heating",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 36
+  },
+  {
+   "text": "NELNET",
+   "what": "Student loan",
+   "amount": -218.75,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "ONPOINT CU AUTO LOAN",
+   "what": "Car loan",
+   "amount": -264.3,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "XFINITY",
+   "what": "Internet",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "PROGRESSIVE INS",
+   "what": "Car insurance, monthly",
+   "amount": -108.2,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "US MOBILE",
+   "what": "Phone",
+   "amount": -25,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "TRANSFER TO SAV XX8852",
+   "what": "Automatic saving, stopped with the contract",
+   "amount": -350,
+   "every": "2 weeks",
+   "last": "2026-12-04"
+  },
+  {
+   "text": "ALASKA AIRLINES",
+   "what": "Wedding in Chicago",
+   "on": {
+    "2026-05-19": -468.6
+   }
+  },
+  {
+   "text": "POWELLS PAINT & BODY",
+   "what": "Dent repair after a parking accident",
+   "on": {
+    "2026-08-27": -935
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FRED MEYER #0040",
+   "what": "Groceries",
+   "low": 18,
+   "high": 82,
+   "per_week": 1.3
+  },
+  {
+   "text": "NEW SEASONS MARKET",
+   "what": "Groceries",
+   "low": 12,
+   "high": 54,
+   "per_week": 0.9
+  },
+  {
+   "text": "TRIMET HOP",
+   "what": "Transit",
+   "low": 10,
+   "high": 20,
+   "per_week": 0.5
+  },
+  {
+   "text": "SQ *CASE STUDY COFFEE",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 12,
+   "per_week": 2.0
+  },
+  {
+   "text": "TST* LUC LAC KITCHEN",
+   "what": "Restaurant",
+   "low": 13,
+   "high": 38,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHEVRON 0207731",
+   "what": "Gas",
+   "low": 26,
+   "high": 46,
+   "per_week": 0.6
+  },
+  {
+   "text": "GOODWILL COL-WILL",
+   "what": "Shopping",
+   "low": 5,
+   "high": 34,
+   "per_week": 0.4
+  },
+  {
+   "text": "WALGREENS #5871",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 30,
+   "per_week": 0.4
+  }
+ ]
+}

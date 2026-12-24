@@ -1,0 +1,199 @@
+{
+ "id": "raj",
+ "name": "Raj",
+ "who": "Data analyst at a Chicago hospital group, paid twice a month",
+ "kind": "every six months",
+ "checking": 3100.17,
+ "savings": 9600,
+ "clue": "LAZ Parking charged $1,314 on Jan 12 and Jul 13, so the garage is paid six months at a time.",
+ "money": [
+  {
+   "text": "LAKEFRONT HEALTH DIR DEP",
+   "what": "Paycheck",
+   "amount": 2426.25,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "OLD TOWN LOFTS LLC",
+   "what": "Rent",
+   "amount": -2075,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "FFC FITNESS",
+   "what": "Gym",
+   "amount": -95,
+   "every": "month",
+   "next": "2027-01-02"
+  },
+  {
+   "text": "WISE US INC",
+   "what": "Money to parents in Hyderabad",
+   "amount": -600,
+   "every": "month",
+   "next": "2027-01-04",
+   "any_day": true
+  },
+  {
+   "text": "ASTOUND BROADBAND",
+   "what": "Internet",
+   "amount": -50,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "LAZ PARKING LTD",
+   "what": "Garage space, six months ahead",
+   "amount": -1314,
+   "every": "6 months",
+   "next": "2027-01-11",
+   "hard": true
+  },
+  {
+   "text": "COMED",
+   "what": "Electricity",
+   "amount": -64,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 22
+  },
+  {
+   "text": "TOYOTA FINANCIAL",
+   "what": "Car loan",
+   "amount": -389.74,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "PEOPLES GAS",
+   "what": "Gas heating",
+   "amount": -71,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 44
+  },
+  {
+   "text": "ROBINHOOD",
+   "what": "Investing",
+   "amount": -200,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "TMOBILE*AUTO PAY",
+   "what": "Phone",
+   "amount": -55,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "LEMONADE INSURANCE",
+   "what": "Renters insurance, monthly",
+   "amount": -11.5,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "STATE FARM INSURANCE",
+   "what": "Car insurance, six months",
+   "amount": -618.4,
+   "every": "6 months",
+   "next": "2027-03-09"
+  },
+  {
+   "text": "COURSERA",
+   "what": "Online course, finished",
+   "amount": -49,
+   "every": "month",
+   "last": "2026-06-14"
+  },
+  {
+   "text": "CHICAGO CITY CLERK",
+   "what": "City sticker for the car",
+   "amount": -100.17,
+   "every": "year",
+   "next": "2027-06-22"
+  },
+  {
+   "text": "AIR INDIA",
+   "what": "Flight home for a cousin's wedding",
+   "on": {
+    "2026-01-12": -1284.6
+   }
+  },
+  {
+   "text": "KALYAN JEWELERS CHGO",
+   "what": "Wedding gift",
+   "on": {
+    "2026-02-07": -745
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "JEWEL OSCO 3345",
+   "what": "Groceries",
+   "low": 16,
+   "high": 78,
+   "per_week": 1.3
+  },
+  {
+   "text": "PATEL BROTHERS CHGO",
+   "what": "Groceries",
+   "low": 22,
+   "high": 86,
+   "per_week": 0.6
+  },
+  {
+   "text": "VENTRA MOBILE",
+   "what": "Transit",
+   "low": 10,
+   "high": 20,
+   "per_week": 0.7
+  },
+  {
+   "text": "TST* SPICE ROOM",
+   "what": "Restaurant",
+   "low": 14,
+   "high": 38,
+   "per_week": 1.3
+  },
+  {
+   "text": "STARBUCKS STORE 02291",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 9.8,
+   "per_week": 1.8
+  },
+  {
+   "text": "UBER TRIP",
+   "what": "Rides",
+   "low": 11,
+   "high": 34,
+   "per_week": 0.9
+  },
+  {
+   "text": "BINNYS BEVERAGE DEPOT",
+   "what": "Wine and beer",
+   "low": 18,
+   "high": 64,
+   "per_week": 0.3
+  },
+  {
+   "text": "TARGET T-2078",
+   "what": "Shopping",
+   "low": 14,
+   "high": 76,
+   "per_week": 0.5
+  }
+ ]
+}

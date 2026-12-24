@@ -1,0 +1,193 @@
+{
+ "id": "trevor",
+ "name": "Trevor",
+ "who": "Firefighter in Omaha, paid every second Friday, wife works for a hospice",
+ "kind": "no name",
+ "checking": 3240.34,
+ "savings": 8800,
+ "clue": "A check for exactly $1,160 clears around the 5th of every month, on top of the mortgage.",
+ "money": [
+  {
+   "text": "PAPIO BLUFFS FIRE DIST",
+   "what": "Paycheck",
+   "amount": 1716.16,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 160
+  },
+  {
+   "text": "PRAIRIE LIGHT HOSPICE PR",
+   "what": "Wife's paycheck",
+   "amount": 1184.25,
+   "every": "2 weeks",
+   "next": "2027-01-01",
+   "vary": 55
+  },
+  {
+   "text": "US BANK HOME MTG",
+   "what": "Mortgage",
+   "amount": -1518.62,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "CHECK",
+   "what": "Child care, by paper check to the sitter",
+   "amount": -1160,
+   "every": "month",
+   "next": "2027-01-05",
+   "hard": true
+  },
+  {
+   "text": "STATE FARM INSURANCE",
+   "what": "Car and home insurance, monthly",
+   "amount": -238.9,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "HONDA PMT",
+   "what": "Car loan",
+   "amount": -442.18,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "TRANSFER TO SAV XX6206",
+   "what": "Automatic saving",
+   "amount": -450,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "COX COMM OMAHA",
+   "what": "Internet",
+   "amount": -89,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "OPPD",
+   "what": "Electricity",
+   "amount": -142,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 50
+  },
+  {
+   "text": "METRO UTILITIES DIST",
+   "what": "Gas and water",
+   "amount": -98,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 42
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -164.32,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "PEACOCK",
+   "what": "Football on TV",
+   "amount": -10.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "HULU",
+   "what": "Hulu, cancelled",
+   "amount": -18.99,
+   "every": "month",
+   "last": "2026-09-02"
+  },
+  {
+   "text": "DOUGLAS CO TREAS MV",
+   "what": "Vehicle tax and plates",
+   "amount": -412.6,
+   "every": "year",
+   "next": "2027-09-28"
+  },
+  {
+   "text": "MIDWEST FURNACE CO",
+   "what": "New blower motor for the furnace",
+   "on": {
+    "2026-01-16": -1185
+   }
+  },
+  {
+   "text": "GREAT WOLF LODGE KC",
+   "what": "Family weekend",
+   "on": {
+    "2026-03-20": -688.4
+   }
+  },
+  {
+   "text": "OKOBOJI LAKE RENTALS",
+   "what": "Lake house for a week",
+   "on": {
+    "2026-06-29": -1840
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HY-VEE 1474",
+   "what": "Groceries",
+   "low": 32,
+   "high": 124,
+   "per_week": 1.5
+  },
+  {
+   "text": "BAKERS #0313",
+   "what": "Groceries",
+   "low": 12,
+   "high": 58,
+   "per_week": 0.8
+  },
+  {
+   "text": "CASEYS #2716",
+   "what": "Gas",
+   "low": 28,
+   "high": 62,
+   "per_week": 1.4
+  },
+  {
+   "text": "RUNZA #114",
+   "what": "Fast food",
+   "low": 14,
+   "high": 38,
+   "per_week": 0.8
+  },
+  {
+   "text": "SCOOTERS COFFEE 068",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 13,
+   "per_week": 2.0
+  },
+  {
+   "text": "TARGET T-1777",
+   "what": "Shopping",
+   "low": 18,
+   "high": 104,
+   "per_week": 0.8
+  },
+  {
+   "text": "MENARDS OMAHA",
+   "what": "Hardware",
+   "low": 12,
+   "high": 98,
+   "per_week": 0.4
+  },
+  {
+   "text": "WALGREENS #3569",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 36,
+   "per_week": 0.5
+  }
+ ]
+}

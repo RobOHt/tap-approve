@@ -1,0 +1,218 @@
+{
+ "id": "linh",
+ "name": "Linh",
+ "who": "Nail technician in Duluth, Georgia, paid every Monday, tips in cash",
+ "kind": "every three months",
+ "checking": 2499.74,
+ "savings": 8700,
+ "clue": "The homeowners association takes $525 on the 5th or 6th of January, April, July and October.",
+ "money": [
+  {
+   "text": "LOTUS NAILS PAYCHECK",
+   "what": "Paycheck",
+   "amount": 716.4,
+   "every": "week",
+   "next": "2027-01-04",
+   "vary": 130
+  },
+  {
+   "text": "PEACHTREE COLD STORAGE",
+   "what": "Husband's paycheck",
+   "amount": 1116.52,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 60
+  },
+  {
+   "text": "CASH DEPOSIT ATM",
+   "what": "Tips",
+   "on": {
+    "2025-12-08": 340,
+    "2025-12-29": 520,
+    "2026-01-20": 280,
+    "2026-02-17": 460,
+    "2026-03-09": 300,
+    "2026-03-30": 380,
+    "2026-04-20": 420,
+    "2026-05-11": 560,
+    "2026-06-08": 400,
+    "2026-06-29": 340,
+    "2026-07-27": 360,
+    "2026-08-24": 420,
+    "2026-09-21": 300,
+    "2026-10-13": 380,
+    "2026-11-09": 420,
+    "2026-12-07": 360,
+    "2027-01-11": 480
+   }
+  },
+  {
+   "text": "LAKEVIEW LN SRV MTG",
+   "what": "Mortgage",
+   "amount": -1585.33,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "BERKELEY MILL HOA",
+   "what": "Townhouse dues, every three months",
+   "amount": -525,
+   "every": "quarter",
+   "next": "2027-01-05",
+   "hard": true
+  },
+  {
+   "text": "KUMON DULUTH",
+   "what": "Math lessons for a child",
+   "amount": -160,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "TOYOTA FINANCIAL",
+   "what": "Car loan",
+   "amount": -436.27,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "XFINITY",
+   "what": "Internet",
+   "amount": -80,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "STATE FARM INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -211.38,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "GEORGIA POWER",
+   "what": "Electricity",
+   "amount": -142,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 58
+  },
+  {
+   "text": "GAS SOUTH",
+   "what": "Gas heating",
+   "amount": -64,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 38
+  },
+  {
+   "text": "T-MOBILE PCS SVC",
+   "what": "Phones",
+   "amount": -140,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "GWINNETT CO WATER",
+   "what": "Water",
+   "amount": -78,
+   "every": "month",
+   "next": "2027-01-22",
+   "vary": 14
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "COSTCO ANNUAL RENEWAL",
+   "what": "Costco membership",
+   "amount": -65,
+   "every": "year",
+   "next": "2027-06-09"
+  },
+  {
+   "text": "XOOM",
+   "what": "Money to parents in Vietnam",
+   "amount": -250,
+   "every": "month",
+   "next": "2027-01-12",
+   "any_day": true
+  },
+  {
+   "text": "ONLINE TRANSFER TO SAV",
+   "what": "Automatic saving",
+   "amount": -500,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "VIETNAM AIRLINES",
+   "what": "Two tickets home for Tet",
+   "on": {
+    "2026-01-13": -2914.6
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "H MART DULUTH",
+   "what": "Groceries",
+   "low": 32,
+   "high": 118,
+   "per_week": 1.3
+  },
+  {
+   "text": "PUBLIX #0893",
+   "what": "Groceries",
+   "low": 14,
+   "high": 66,
+   "per_week": 0.9
+  },
+  {
+   "text": "COSTCO WHSE #0188",
+   "what": "Groceries",
+   "low": 78,
+   "high": 212,
+   "per_week": 0.45
+  },
+  {
+   "text": "QT 743",
+   "what": "Gas",
+   "low": 28,
+   "high": 56,
+   "per_week": 1.4
+  },
+  {
+   "text": "TST* PHO BINH MINH",
+   "what": "Restaurant",
+   "low": 18,
+   "high": 52,
+   "per_week": 1.0
+  },
+  {
+   "text": "TARGET T-1405",
+   "what": "Shopping",
+   "low": 16,
+   "high": 84,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 62,
+   "per_week": 0.7
+  },
+  {
+   "text": "CVS/PHARMACY #04410",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 32,
+   "per_week": 0.4
+  }
+ ]
+}

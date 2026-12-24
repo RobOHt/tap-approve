@@ -1,0 +1,223 @@
+{
+ "id": "grace",
+ "name": "Grace",
+ "who": "Freelance video editor in Salt Lake City, paid when clients pay",
+ "kind": "no name",
+ "checking": 2421.65,
+ "savings": 4800,
+ "clue": "$985 goes to Danielle Kim on Venmo on the 1st of every month, and no other rent shows up anywhere.",
+ "money": [
+  {
+   "text": "NORTHLIGHT MEDIA AP",
+   "what": "Client payment",
+   "on": {
+    "2025-12-12": 1590,
+    "2026-01-16": 1810,
+    "2026-02-13": 1410,
+    "2026-03-20": 1940,
+    "2026-04-17": 1635,
+    "2026-05-15": 2050,
+    "2026-06-18": 1480,
+    "2026-07-17": 1765,
+    "2026-08-21": 1275,
+    "2026-09-18": 1945,
+    "2026-10-16": 1700,
+    "2026-11-20": 1825,
+    "2026-12-18": 1300,
+    "2027-01-15": 1450
+   }
+  },
+  {
+   "text": "HALCYON FILMS LLC",
+   "what": "Client payment",
+   "on": {
+    "2025-12-22": 1200,
+    "2026-02-03": 1890,
+    "2026-03-31": 1420,
+    "2026-05-06": 1600,
+    "2026-06-26": 1160,
+    "2026-08-07": 2280,
+    "2026-09-29": 1290,
+    "2026-11-06": 1980,
+    "2026-12-23": 1200
+   }
+  },
+  {
+   "text": "ZELLE FROM J ORTEGA",
+   "what": "Wedding videos",
+   "on": {
+    "2026-05-24": 775,
+    "2026-07-12": 950,
+    "2026-09-06": 820,
+    "2026-10-11": 700
+   },
+   "any_day": true
+  },
+  {
+   "text": "VENMO *DANIELLE KIM",
+   "what": "Share of the rent, to the roommate on the lease",
+   "amount": -985,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true,
+   "hard": true
+  },
+  {
+   "text": "SELECTHEALTH",
+   "what": "Health insurance",
+   "amount": -318.4,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "ADOBE *CREATIVE CLOUD",
+   "what": "Editing software",
+   "amount": -69.99,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "MAZDA FINANCIAL SVCS",
+   "what": "Car loan",
+   "amount": -287.16,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "ROCKY MTN POWER",
+   "what": "Electricity",
+   "amount": -48,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 16
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Car insurance, monthly",
+   "amount": -94.75,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "CLASSPASS",
+   "what": "Fitness classes, cancelled",
+   "amount": -49,
+   "every": "month",
+   "last": "2026-07-21"
+  },
+  {
+   "text": "VISIBLE",
+   "what": "Phone",
+   "amount": -25,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "DROPBOX",
+   "what": "File storage",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "UTAH DMV",
+   "what": "Car registration",
+   "amount": -178,
+   "every": "year",
+   "next": "2027-08-30"
+  },
+  {
+   "text": "KOREAN AIR",
+   "what": "Flight to Seoul",
+   "on": {
+    "2026-01-05": -1362.8
+   }
+  },
+  {
+   "text": "B&H PHOTO 800-606-6969",
+   "what": "Used camera lens",
+   "on": {
+    "2026-11-24": -1349
+   }
+  },
+  {
+   "text": "IRS USATAXPYMT",
+   "what": "Income tax with the yearly return",
+   "on": {
+    "2026-04-14": -2410
+   }
+  },
+  {
+   "text": "UTAH STATE TAX COMM",
+   "what": "State income tax",
+   "on": {
+    "2026-04-15": -588
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SMITHS FOOD #4094",
+   "what": "Groceries",
+   "low": 18,
+   "high": 74,
+   "per_week": 1.2
+  },
+  {
+   "text": "HARMONS CITY CREEK",
+   "what": "Groceries",
+   "low": 12,
+   "high": 48,
+   "per_week": 0.7
+  },
+  {
+   "text": "MAVERIK #344",
+   "what": "Gas",
+   "low": 24,
+   "high": 46,
+   "per_week": 0.7
+  },
+  {
+   "text": "SQ *THREE PINES COFFEE",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 12,
+   "per_week": 2.0
+  },
+  {
+   "text": "TST* OH MAI SANDWICH",
+   "what": "Lunch",
+   "low": 11,
+   "high": 27,
+   "per_week": 1.1
+  },
+  {
+   "text": "BRIGHTON RESORT",
+   "what": "Lift ticket",
+   "low": 69,
+   "high": 119,
+   "per_week": 0.12
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 78,
+   "per_week": 0.8
+  },
+  {
+   "text": "TARGET T-1753",
+   "what": "Shopping",
+   "low": 14,
+   "high": 66,
+   "per_week": 0.5
+  }
+ ]
+}

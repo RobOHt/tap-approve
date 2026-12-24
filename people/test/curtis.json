@@ -1,0 +1,165 @@
+{
+ "id": "curtis",
+ "name": "Curtis",
+ "who": "Press operator in Milwaukee, paid every Friday, rents out the upstairs flat",
+ "kind": "every three months",
+ "checking": 1413.52,
+ "savings": 1900,
+ "clue": "Milwaukee Water Works bills this house every three months, last on Oct 6.",
+ "money": [
+  {
+   "text": "BADGER STAMPING DIRECT DEP",
+   "what": "Paycheck",
+   "amount": 737.77,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 85
+  },
+  {
+   "text": "ZELLE FROM T BARNETT",
+   "what": "Rent from the upstairs tenant",
+   "amount": 875,
+   "every": "month",
+   "next": "2027-01-02",
+   "any_day": true
+  },
+  {
+   "text": "US BANK HOME MTG",
+   "what": "Mortgage",
+   "amount": -1418.45,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "GM FINANCIAL",
+   "what": "Car loan",
+   "amount": -412.09,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "MILWAUKEE WATER WORKS",
+   "what": "Water, sewer and trash, every three months",
+   "amount": -462,
+   "every": "quarter",
+   "next": "2027-01-06",
+   "hard": true,
+   "vary": 38
+  },
+  {
+   "text": "AMERICAN FAMILY INS",
+   "what": "Insurance, monthly",
+   "amount": -184.3,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -89.99,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "CRICKET WIRELESS",
+   "what": "Phones",
+   "amount": -90,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "WE ENERGIES",
+   "what": "Electricity and gas",
+   "amount": -218,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 88
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -7.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "WI DMV REGISTRATION",
+   "what": "Car registration",
+   "amount": -85,
+   "every": "year",
+   "next": "2027-08-17"
+  },
+  {
+   "text": "LAKE CITY ROOFING",
+   "what": "Roof repair",
+   "on": {
+    "2026-05-14": -2350
+   }
+  },
+  {
+   "text": "GOODYEAR AUTO SVC",
+   "what": "New brakes",
+   "on": {
+    "2026-12-09": -388.45
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-18": 4120
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PICK N SAVE #368",
+   "what": "Groceries",
+   "low": 42,
+   "high": 138,
+   "per_week": 1.5
+  },
+  {
+   "text": "ALDI 40081",
+   "what": "Groceries",
+   "low": 28,
+   "high": 92,
+   "per_week": 0.9
+  },
+  {
+   "text": "KWIK TRIP 1038",
+   "what": "Gas",
+   "low": 26,
+   "high": 60,
+   "per_week": 1.4
+  },
+  {
+   "text": "CULVERS OF BAY VIEW",
+   "what": "Restaurant",
+   "low": 18,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "WM SUPERCENTER #2828",
+   "what": "Shopping",
+   "low": 24,
+   "high": 112,
+   "per_week": 0.6
+  },
+  {
+   "text": "MENARDS MILWAUKEE",
+   "what": "Hardware",
+   "low": 12,
+   "high": 96,
+   "per_week": 0.4
+  },
+  {
+   "text": "WALGREENS #4182",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 36,
+   "per_week": 0.5
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "tanya",
+ "name": "Tanya",
+ "who": "Dental hygienist in Columbus, paid every second Friday",
+ "kind": "every month",
+ "checking": 2280.89,
+ "savings": 3450,
+ "money": [
+  {
+   "text": "GUSTO PAY 118204",
+   "what": "Paycheck",
+   "amount": 1821.39,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 55
+  },
+  {
+   "text": "WORTHINGTON PARK APTS",
+   "what": "Rent",
+   "amount": -1325,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "HONDA PMT",
+   "what": "Car loan",
+   "amount": -347.18,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "MOHELA STUDENT LN",
+   "what": "Student loan",
+   "amount": -228.7,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "STATE FARM INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -131.45,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "AEP OHIO",
+   "what": "Electricity",
+   "amount": -92,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 26
+  },
+  {
+   "text": "COLUMBIA GAS OHIO",
+   "what": "Gas heating",
+   "amount": -66,
+   "every": "month",
+   "next": "2027-01-25",
+   "vary": 31
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -75,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phone",
+   "amount": -74.32,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "PLANET FITNESS",
+   "what": "Gym",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "TRANSFER TO SAVINGS",
+   "what": "Automatic saving",
+   "amount": -175,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "HELLOFRESH",
+   "what": "Meal kits, cancelled in March",
+   "amount": -63.94,
+   "every": "week",
+   "last": "2026-03-06"
+  },
+  {
+   "text": "LEVIN FURNITURE",
+   "what": "A new sofa",
+   "on": {
+    "2026-01-10": -1186.4
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-27": 1342
+   }
+  },
+  {
+   "text": "SOUTHWEST AIRLINES",
+   "what": "Flights to see a sister",
+   "on": {
+    "2026-06-08": -418.4,
+    "2026-11-17": -396.2
+   }
+  },
+  {
+   "text": "KAY JEWELERS 1846",
+   "what": "Necklace for Christmas",
+   "on": {
+    "2026-12-11": -524.88
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0562",
+   "what": "Groceries",
+   "low": 32,
+   "high": 108,
+   "per_week": 1.7
+  },
+  {
+   "text": "SPEEDWAY 09133",
+   "what": "Gas",
+   "low": 27,
+   "high": 47,
+   "per_week": 1.0
+  },
+  {
+   "text": "TIM HORTONS #4410",
+   "what": "Coffee",
+   "low": 3.2,
+   "high": 11.5,
+   "per_week": 2.4
+  },
+  {
+   "text": "TARGET T-1834",
+   "what": "Shopping",
+   "low": 18,
+   "high": 96,
+   "per_week": 0.7
+  },
+  {
+   "text": "CONDADO TACOS",
+   "what": "Restaurant",
+   "low": 17,
+   "high": 46,
+   "per_week": 0.7
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 12,
+   "high": 72,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #06114",
+   "what": "Pharmacy",
+   "low": 8,
+   "high": 36,
+   "per_week": 0.4
+  },
+  {
+   "text": "SQ *POLISHED NAIL BAR",
+   "what": "Nails",
+   "low": 40,
+   "high": 64,
+   "per_week": 0.3
+  }
+ ]
+}

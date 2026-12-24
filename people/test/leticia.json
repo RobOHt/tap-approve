@@ -1,0 +1,186 @@
+{
+ "id": "leticia",
+ "name": "Leticia",
+ "who": "School cafeteria manager in Albuquerque, paid on the last day of the month",
+ "kind": "every six months",
+ "checking": 910.26,
+ "savings": 890,
+ "clue": "Mint Mobile took $532.16 on Dec 30, 2025 and again on Jun 30, so the phones are bought six months at a time.",
+ "money": [
+  {
+   "text": "SANDIA VISTA SCHOOLS PAY",
+   "what": "Paycheck",
+   "amount": 2053.79,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "DESERT DIESEL REPAIR",
+   "what": "Husband's paycheck",
+   "amount": 964.75,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 85
+  },
+  {
+   "text": "MINT MOBILE",
+   "what": "Four phone lines, six months ahead",
+   "amount": -532.16,
+   "every": "6 months",
+   "next": "2026-12-30",
+   "hard": true
+  },
+  {
+   "text": "NATIONSTAR DBA MR COOPER",
+   "what": "Mortgage",
+   "amount": -1518.7,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SANDIA ORTHODONTICS",
+   "what": "Braces, monthly",
+   "amount": -165,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "XFINITY",
+   "what": "Internet",
+   "amount": -75,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "NM GAS COMPANY",
+   "what": "Gas heating",
+   "amount": -68,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 42
+  },
+  {
+   "text": "ALLY AUTO",
+   "what": "Car loan",
+   "amount": -402.88,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "PNM ELECTRIC",
+   "what": "Electricity",
+   "amount": -112,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 38
+  },
+  {
+   "text": "KIA FINANCE AMERICA",
+   "what": "Husband's car loan",
+   "amount": -318.44,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "NUSENDA SAVINGS XFER",
+   "what": "Automatic saving",
+   "amount": -100,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "FARMERS INS",
+   "what": "Car insurance, monthly",
+   "amount": -176.4,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "ABCWUA WATER",
+   "what": "Water",
+   "amount": -62,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 12
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -7.99,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "NM MVD",
+   "what": "Car registration",
+   "amount": -62,
+   "every": "year",
+   "next": "2027-04-29"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-20": 3874
+   }
+  },
+  {
+   "text": "DUKE CITY TRANSMISSION",
+   "what": "Rebuilt transmission",
+   "on": {
+    "2026-03-05": -2260
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SMITHS FOOD #4431",
+   "what": "Groceries",
+   "low": 34,
+   "high": 104,
+   "per_week": 1.4
+  },
+  {
+   "text": "WM SUPERCENTER #0835",
+   "what": "Shopping",
+   "low": 22,
+   "high": 98,
+   "per_week": 0.9
+  },
+  {
+   "text": "ALLSUPS 102147",
+   "what": "Gas",
+   "low": 24,
+   "high": 54,
+   "per_week": 1.4
+  },
+  {
+   "text": "BLAKES LOTABURGER 41",
+   "what": "Fast food",
+   "low": 12,
+   "high": 34,
+   "per_week": 1.0
+  },
+  {
+   "text": "DOLLAR GENERAL #13382",
+   "what": "Shopping",
+   "low": 6,
+   "high": 32,
+   "per_week": 0.6
+  },
+  {
+   "text": "WALGREENS #5218",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 34,
+   "per_week": 0.4
+  },
+  {
+   "text": "BURLINGTON #0713",
+   "what": "Clothes",
+   "low": 16,
+   "high": 72,
+   "per_week": 0.25
+  }
+ ]
+}

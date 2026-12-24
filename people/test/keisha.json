@@ -1,0 +1,172 @@
+{
+ "id": "keisha",
+ "name": "Keisha",
+ "who": "Call center team lead in Birmingham, paid every second Friday",
+ "kind": "bill ended",
+ "checking": 1800.99,
+ "savings": 1700,
+ "clue": "Ally took $438.17 every month through Nov 16 and nothing in December, so the car is paid off.",
+ "money": [
+  {
+   "text": "SOUTHERN PINE SUPPORT PAY",
+   "what": "Paycheck",
+   "amount": 1317.25,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 45
+  },
+  {
+   "text": "CAHABA HEIGHTS APTS",
+   "what": "Rent",
+   "amount": -1085,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "ALLY AUTO",
+   "what": "Car loan, paid off in November",
+   "amount": -438.17,
+   "every": "month",
+   "last": "2026-11-16",
+   "hard": true
+  },
+  {
+   "text": "ALFA INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -132.45,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "SPIRE ALABAMA",
+   "what": "Gas heating",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-07",
+   "vary": 30
+  },
+  {
+   "text": "BOOST MOBILE",
+   "what": "Phone",
+   "amount": -50,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "ALABAMA POWER",
+   "what": "Electricity",
+   "amount": -146,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 54
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "AIDVANTAGE STUDENT LN",
+   "what": "Student loan",
+   "amount": -164.3,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "BIRMINGHAM WATER WKS",
+   "what": "Water",
+   "amount": -38,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 7
+  },
+  {
+   "text": "PEACOCK",
+   "what": "Peacock",
+   "amount": -10.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "JEFFERSON CO AL TAG",
+   "what": "Car tag",
+   "amount": -118.4,
+   "every": "year",
+   "next": "2027-10-06"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-24": 2215
+   }
+  },
+  {
+   "text": "CARNIVAL CRUISE LINE",
+   "what": "Cruise with friends",
+   "on": {
+    "2026-05-11": -968.4
+   }
+  },
+  {
+   "text": "BEST BUY 00012288",
+   "what": "Christmas presents",
+   "on": {
+    "2026-12-18": -346.71
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PUBLIX #1284",
+   "what": "Groceries",
+   "low": 20,
+   "high": 78,
+   "per_week": 1.1
+  },
+  {
+   "text": "PIGGLY WIGGLY #211",
+   "what": "Groceries",
+   "low": 12,
+   "high": 52,
+   "per_week": 0.7
+  },
+  {
+   "text": "SHELL OIL 91203",
+   "what": "Gas",
+   "low": 24,
+   "high": 46,
+   "per_week": 1.0
+  },
+  {
+   "text": "MILOS HAMBURGERS 09",
+   "what": "Fast food",
+   "low": 8,
+   "high": 22,
+   "per_week": 1.3
+  },
+  {
+   "text": "WM SUPERCENTER #0764",
+   "what": "Shopping",
+   "low": 18,
+   "high": 92,
+   "per_week": 0.8
+  },
+  {
+   "text": "SQ *CROWN & GLORY",
+   "what": "Hair",
+   "low": 65,
+   "high": 140,
+   "per_week": 0.25
+  },
+  {
+   "text": "CVS/PHARMACY #04913",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 32,
+   "per_week": 0.4
+  }
+ ]
+}

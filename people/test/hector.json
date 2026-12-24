@@ -1,0 +1,192 @@
+{
+ "id": "hector",
+ "name": "Hector",
+ "who": "Drywall finisher in Phoenix, paid every Friday",
+ "kind": "every month",
+ "checking": 1366.62,
+ "savings": 380,
+ "money": [
+  {
+   "text": "VALLEY SUN DRYWALL PAYROLL",
+   "what": "Paycheck",
+   "amount": 909.76,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 120
+  },
+  {
+   "text": "DESERT SAGE RENTALS",
+   "what": "Rent",
+   "amount": -1495,
+   "every": "month",
+   "next": "2027-01-03"
+  },
+  {
+   "text": "PROGRESSIVE INS",
+   "what": "Car insurance, monthly",
+   "amount": -146.8,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "CRICKET WIRELESS",
+   "what": "Phones, four lines",
+   "amount": -110,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "REMITLY",
+   "what": "Money to family in Sonora",
+   "amount": -200,
+   "every": "month",
+   "next": "2027-01-09",
+   "any_day": true
+  },
+  {
+   "text": "SRP ELECTRIC",
+   "what": "Electricity",
+   "amount": -152,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 64
+  },
+  {
+   "text": "BRIDGECREST AUTO",
+   "what": "Car loan",
+   "amount": -372.16,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "DISNEY PLUS",
+   "what": "Disney Plus",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "COX COMM PHX",
+   "what": "Internet",
+   "amount": -60,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "SOUTHWEST GAS",
+   "what": "Gas",
+   "amount": -34,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 12
+  },
+  {
+   "text": "AFFIRM PAYMENTS",
+   "what": "Washing machine, paid off",
+   "amount": -54.2,
+   "every": "2 weeks",
+   "last": "2026-04-10"
+  },
+  {
+   "text": "CITY OF PHOENIX WATER",
+   "what": "Water",
+   "amount": -71,
+   "every": "month",
+   "next": "2027-01-25",
+   "vary": 16
+  },
+  {
+   "text": "MONTHLY SERVICE FEE",
+   "what": "Bank fee",
+   "amount": -12,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-25": 5486
+   }
+  },
+  {
+   "text": "TRANSFER TO SAV XX2207",
+   "what": "Part of the refund to savings",
+   "on": {
+    "2026-02-27": -1400
+   }
+  },
+  {
+   "text": "SALON REAL PHX",
+   "what": "Hall for a daughter's quinceanera",
+   "on": {
+    "2026-04-18": -2750
+   }
+  },
+  {
+   "text": "DISCOUNT TIRE AZP 22",
+   "what": "Tires",
+   "on": {
+    "2026-07-22": -486.2
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FOOD CITY 88",
+   "what": "Groceries",
+   "low": 34,
+   "high": 118,
+   "per_week": 1.4
+  },
+  {
+   "text": "WM SUPERCENTER #5768",
+   "what": "Shopping",
+   "low": 22,
+   "high": 104,
+   "per_week": 0.9
+  },
+  {
+   "text": "QT 1418",
+   "what": "Gas",
+   "low": 28,
+   "high": 62,
+   "per_week": 1.4
+  },
+  {
+   "text": "CIRCLE K 09412",
+   "what": "Snacks",
+   "low": 4,
+   "high": 14,
+   "per_week": 2.0
+  },
+  {
+   "text": "LITTLE CAESARS 1762",
+   "what": "Pizza",
+   "low": 9,
+   "high": 27,
+   "per_week": 0.8
+  },
+  {
+   "text": "HOME DEPOT #0461",
+   "what": "Hardware",
+   "low": 11,
+   "high": 74,
+   "per_week": 0.5
+  },
+  {
+   "text": "ROSS STORES #0614",
+   "what": "Clothes",
+   "low": 16,
+   "high": 72,
+   "per_week": 0.25
+  },
+  {
+   "text": "FRYS FOOD #063",
+   "what": "Groceries",
+   "low": 9,
+   "high": 48,
+   "per_week": 0.5
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "theresa",
+ "name": "Theresa",
+ "who": "Nursing home cook south of Buffalo, paid every second Wednesday",
+ "kind": "uneven dates",
+ "checking": 2307.61,
+ "savings": 2600,
+ "clue": "Last winter the plowing was paid on Dec 5, Jan 7 and Mar 3, and this winter's first part went out on Nov 13.",
+ "money": [
+  {
+   "text": "ELMBROOK MANOR DIR DEP",
+   "what": "Paycheck",
+   "amount": 1076.66,
+   "every": "2 weeks",
+   "next": "2027-01-06",
+   "vary": 60
+  },
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Husband's disability benefit",
+   "on": {
+    "2025-12-24": 1068,
+    "2026-01-28": 1098,
+    "2026-02-25": 1098,
+    "2026-03-25": 1098,
+    "2026-04-22": 1098,
+    "2026-05-27": 1098,
+    "2026-06-24": 1098,
+    "2026-07-22": 1098,
+    "2026-08-26": 1098,
+    "2026-09-23": 1098,
+    "2026-10-28": 1098,
+    "2026-11-25": 1098,
+    "2026-12-23": 1098,
+    "2027-01-27": 1127
+   }
+  },
+  {
+   "text": "M&T MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1012.36,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SQ *NORTHTOWNS PLOWING",
+   "what": "Snow plowing, paid in three parts each winter",
+   "on": {
+    "2025-12-05": -395,
+    "2026-01-07": -395,
+    "2026-03-03": -395,
+    "2026-11-13": -415,
+    "2027-01-05": -415
+   },
+   "hard": true
+  },
+  {
+   "text": "ERIE INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -142.18,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -118.24,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "NATIONAL FUEL GAS",
+   "what": "Gas heating",
+   "amount": -126,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 72
+  },
+  {
+   "text": "M&T BANK AUTO LOAN",
+   "what": "Car loan",
+   "amount": -286.9,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "NYSEG",
+   "what": "Electricity",
+   "amount": -92,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 24
+  },
+  {
+   "text": "INDEPENDENT HEALTH",
+   "what": "Husband's health plan",
+   "amount": -78,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "CITIZENS PERSONAL LN",
+   "what": "Loan for the roof",
+   "amount": -214.6,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "TRANSFER TO SAV XX3308",
+   "what": "Automatic saving",
+   "amount": -75,
+   "every": "2 weeks",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet and TV",
+   "amount": -124.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "HIGHMARK DENTAL",
+   "what": "Dental plan",
+   "amount": -46.3,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "ANCESTRY.COM",
+   "what": "Family history",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "SENECA NIAGARA HOTEL",
+   "what": "Anniversary weekend",
+   "on": {
+    "2026-08-17": -312.75
+   }
+  },
+  {
+   "text": "RAYMOUR & FLANIGAN",
+   "what": "A recliner",
+   "on": {
+    "2026-10-14": -864
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "TOPS MARKETS #207",
+   "what": "Groceries",
+   "low": 24,
+   "high": 92,
+   "per_week": 1.4
+  },
+  {
+   "text": "WEGMANS #82",
+   "what": "Groceries",
+   "low": 28,
+   "high": 102,
+   "per_week": 0.5
+  },
+  {
+   "text": "TIM HORTONS #9127",
+   "what": "Coffee",
+   "low": 3,
+   "high": 11,
+   "per_week": 2.2
+  },
+  {
+   "text": "DELTA SONIC #18",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "DOLLAR GENERAL #9914",
+   "what": "Shopping",
+   "low": 6,
+   "high": 28,
+   "per_week": 0.7
+  },
+  {
+   "text": "MIGHTY TACO 12",
+   "what": "Fast food",
+   "low": 9,
+   "high": 26,
+   "per_week": 0.7
+  },
+  {
+   "text": "WALGREENS #3380",
+   "what": "Pharmacy",
+   "low": 8,
+   "high": 36,
+   "per_week": 0.6
+  }
+ ]
+}

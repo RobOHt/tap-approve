@@ -1,0 +1,183 @@
+{
+ "id": "walter",
+ "name": "Walter",
+ "who": "Retired machinist in Ocala, Social Security and a union pension",
+ "kind": "once a year",
+ "checking": 4027.93,
+ "savings": 24100,
+ "clue": "Citizens Property Insurance took $2,742 on Jan 8 and not once since, so it is home insurance paid for a whole year.",
+ "money": [
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-17": 1991,
+    "2026-01-21": 2046,
+    "2026-02-18": 2046,
+    "2026-03-18": 2046,
+    "2026-04-15": 2046,
+    "2026-05-20": 2046,
+    "2026-06-17": 2046,
+    "2026-07-15": 2046,
+    "2026-08-19": 2046,
+    "2026-09-16": 2046,
+    "2026-10-21": 2046,
+    "2026-11-18": 2046,
+    "2026-12-16": 2046,
+    "2027-01-20": 2099
+   }
+  },
+  {
+   "text": "IAM NATL PENSION FUND",
+   "what": "Union pension",
+   "amount": 644.28,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "AARP MEDICARE SUPP UHC",
+   "what": "Medicare supplement",
+   "amount": -203.18,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "CITIZENS PROPERTY INS",
+   "what": "Home insurance for the year",
+   "on": {
+    "2026-01-08": -2742,
+    "2027-01-07": -2886
+   },
+   "hard": true
+  },
+  {
+   "text": "GEICO *AUTO",
+   "what": "Car insurance, monthly",
+   "amount": -96.4,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet and TV",
+   "amount": -119.98,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "SECO ENERGY",
+   "what": "Electricity",
+   "amount": -158,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 50
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -36.25,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "TOYOTA FINANCIAL",
+   "what": "Truck loan",
+   "amount": -388.7,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "GREEN ACRES LAWN CARE",
+   "what": "Lawn service",
+   "amount": -120,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "SILVERSCRIPT RX",
+   "what": "Drug plan",
+   "amount": -44.7,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "TRANSFER TO SAV XX5521",
+   "what": "Automatic saving",
+   "amount": -400,
+   "every": "month",
+   "next": "2027-01-23"
+  },
+  {
+   "text": "DISABLED AMER VETERANS",
+   "what": "Monthly gift",
+   "amount": -20,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "SIRIUSXM",
+   "what": "Radio in the truck",
+   "amount": -13.92,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "MARION CO TAX COLLECTR",
+   "what": "Property tax",
+   "on": {
+    "2026-11-23": -1312.66
+   }
+  },
+  {
+   "text": "KNIGHTS HEARING & ENT",
+   "what": "Hearing test and doctor",
+   "on": {
+    "2026-05-06": -485
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PUBLIX #1320",
+   "what": "Groceries",
+   "low": 16,
+   "high": 74,
+   "per_week": 1.4
+  },
+  {
+   "text": "WINN-DIXIE #0157",
+   "what": "Groceries",
+   "low": 12,
+   "high": 48,
+   "per_week": 0.5
+  },
+  {
+   "text": "RACETRAC 2417",
+   "what": "Gas",
+   "low": 24,
+   "high": 52,
+   "per_week": 0.8
+  },
+  {
+   "text": "SONNYS BBQ #21",
+   "what": "Restaurant",
+   "low": 14,
+   "high": 34,
+   "per_week": 0.8
+  },
+  {
+   "text": "WALGREENS #2756",
+   "what": "Pharmacy",
+   "low": 9,
+   "high": 44,
+   "per_week": 0.6
+  },
+  {
+   "text": "TRACTOR SUPPLY #0689",
+   "what": "Garden",
+   "low": 12,
+   "high": 76,
+   "per_week": 0.4
+  }
+ ]
+}

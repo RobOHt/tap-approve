@@ -1,0 +1,173 @@
+{
+ "id": "imani",
+ "name": "Imani",
+ "who": "Preschool teacher in Baltimore, paid every second Friday",
+ "kind": "card",
+ "checking": 1604.68,
+ "savings": 430,
+ "card": {
+  "name": "Capital One SavorOne",
+  "owed": 1386.42
+ },
+ "clue": "The card is paid off around the 12th of every month, usually with about $320, but $1,386.42 is owed this time.",
+ "money": [
+  {
+   "text": "HARBOR KIDS PRESCHOOL PAY",
+   "what": "Paycheck",
+   "amount": 1016.08,
+   "every": "2 weeks",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "VENMO CASHOUT",
+   "what": "Babysitting money",
+   "amount": 160,
+   "every": "2 weeks",
+   "next": "2027-01-04",
+   "vary": 45
+  },
+  {
+   "text": "WAVERLY ROWHOMES LLC",
+   "what": "Rent",
+   "amount": -1065,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "LIBERTY MUTUAL",
+   "what": "Car insurance, monthly",
+   "amount": -131.07,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "CRICKET WIRELESS",
+   "what": "Phone",
+   "amount": -40,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "CAPITAL ONE CRCARDPMT",
+   "what": "Credit card, paid in full",
+   "on": {
+    "2025-12-12": -268.41,
+    "2026-01-12": -412.66,
+    "2026-02-12": -305.12,
+    "2026-03-12": -284.9,
+    "2026-04-12": -331.07,
+    "2026-05-12": -296.55,
+    "2026-06-12": -358.23,
+    "2026-07-12": -402.18,
+    "2026-08-12": -317.64,
+    "2026-09-12": -289.35,
+    "2026-10-12": -344.71,
+    "2026-11-12": -310.02,
+    "2026-12-12": -326.88,
+    "2027-01-12": -1386.42
+   },
+   "hard": true
+  },
+  {
+   "text": "BGE",
+   "what": "Electricity and gas",
+   "amount": -108,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 46
+  },
+  {
+   "text": "COMCAST XFINITY",
+   "what": "Internet",
+   "amount": -45,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "HULU",
+   "what": "Hulu",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "MOHELA",
+   "what": "Student loan",
+   "amount": -122.8,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "TRANSFER TO SAV",
+   "what": "Automatic saving",
+   "amount": -40,
+   "every": "2 weeks",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-23": 1126
+   }
+  },
+  {
+   "text": "MR TIRE 0318",
+   "what": "Brakes and a wheel bearing",
+   "on": {
+    "2026-05-20": -728.55
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "GIANT 0347",
+   "what": "Groceries",
+   "low": 16,
+   "high": 62,
+   "per_week": 1.2
+  },
+  {
+   "text": "LIDL #1104",
+   "what": "Groceries",
+   "low": 12,
+   "high": 46,
+   "per_week": 0.8
+  },
+  {
+   "text": "ROYAL FARMS 087",
+   "what": "Gas",
+   "low": 20,
+   "high": 40,
+   "per_week": 0.9
+  },
+  {
+   "text": "DUNKIN #345512",
+   "what": "Coffee",
+   "low": 3,
+   "high": 10,
+   "per_week": 1.6
+  },
+  {
+   "text": "DOLLAR TREE",
+   "what": "Classroom supplies",
+   "low": 4,
+   "high": 22,
+   "per_week": 0.6
+  },
+  {
+   "text": "TST* EKIBEN",
+   "what": "Restaurant",
+   "low": 12,
+   "high": 28,
+   "per_week": 0.7
+  },
+  {
+   "text": "CVS/PHARMACY #01482",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 26,
+   "per_week": 0.4
+  }
+ ]
+}

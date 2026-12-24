@@ -1,0 +1,178 @@
+{
+ "id": "deborah",
+ "name": "Deborah",
+ "who": "Parish secretary in Richmond, still working at 67, paid once a month on the 25th",
+ "kind": "every three months",
+ "checking": 3420.74,
+ "savings": 18300,
+ "clue": "Medicare billed $608.70 on the 20th of January, April, July and October.",
+ "money": [
+  {
+   "text": "HOLY FAMILY PARISH PAYROLL",
+   "what": "Paycheck",
+   "amount": 2985.15,
+   "every": "month",
+   "next": "2027-01-25"
+  },
+  {
+   "text": "TRANSFER TO SAV XX0951",
+   "what": "Automatic saving",
+   "amount": -300,
+   "every": "month",
+   "next": "2026-12-30"
+  },
+  {
+   "text": "AARP MEDIGAP UHC",
+   "what": "Medicare supplement",
+   "amount": -148.6,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "TRUIST MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1104.15,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "HUMANA RX PLAN",
+   "what": "Drug plan",
+   "amount": -41.3,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "VERIZON FIOS",
+   "what": "Internet",
+   "amount": -84.99,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "CITY OF RICHMOND UTIL",
+   "what": "Water and gas",
+   "amount": -104,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 36
+  },
+  {
+   "text": "NATIONWIDE INS",
+   "what": "Car insurance, monthly",
+   "amount": -97.25,
+   "every": "month",
+   "next": "2027-01-12"
+  },
+  {
+   "text": "DOMINION ENERGY",
+   "what": "Electricity",
+   "amount": -128,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 42
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -32.18,
+   "every": "month",
+   "next": "2027-01-17"
+  },
+  {
+   "text": "CMS MEDICARE PREMIUM",
+   "what": "Medicare Part B, billed every three months",
+   "amount": -608.7,
+   "every": "quarter",
+   "next": "2027-01-20",
+   "hard": true
+  },
+  {
+   "text": "RICHMOND TIMES-DISP",
+   "what": "Newspaper",
+   "amount": -21.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "INTEREST PAYMENT",
+   "what": "Interest",
+   "amount": 0.42,
+   "every": "month",
+   "next": "2026-12-31",
+   "vary": 0.09
+  },
+  {
+   "text": "AAA MID-ATLANTIC",
+   "what": "Roadside help for the year",
+   "amount": -72,
+   "every": "year",
+   "next": "2027-04-12"
+  },
+  {
+   "text": "BARTLETT TREE EXPERTS",
+   "what": "Taking down a dead oak",
+   "on": {
+    "2026-06-22": -1150
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PUBLIX #1587",
+   "what": "Groceries",
+   "low": 18,
+   "high": 72,
+   "per_week": 1.2
+  },
+  {
+   "text": "FOOD LION #1187",
+   "what": "Groceries",
+   "low": 12,
+   "high": 52,
+   "per_week": 0.9
+  },
+  {
+   "text": "WAWA 8634",
+   "what": "Gas",
+   "low": 24,
+   "high": 40,
+   "per_week": 0.7
+  },
+  {
+   "text": "PANERA BREAD #204",
+   "what": "Lunch",
+   "low": 10,
+   "high": 19,
+   "per_week": 1.0
+  },
+  {
+   "text": "CVS/PHARMACY #01554",
+   "what": "Pharmacy",
+   "low": 9,
+   "high": 38,
+   "per_week": 0.6
+  },
+  {
+   "text": "TJ MAXX #0481",
+   "what": "Clothes",
+   "low": 18,
+   "high": 64,
+   "per_week": 0.4
+  },
+  {
+   "text": "BARNES & NOBLE #2736",
+   "what": "Books",
+   "low": 11,
+   "high": 36,
+   "per_week": 0.3
+  },
+  {
+   "text": "LOWES #00591",
+   "what": "Garden",
+   "low": 14,
+   "high": 78,
+   "per_week": 0.4
+  }
+ ]
+}

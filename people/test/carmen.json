@@ -1,0 +1,173 @@
+{
+ "id": "carmen",
+ "name": "Carmen",
+ "who": "Medical assistant in Tampa, paid every second Friday",
+ "kind": "uneven dates",
+ "checking": 1997.81,
+ "savings": 720,
+ "clue": "The university was paid on Jan 9, May 15 and Aug 21, at the start of each term, so the spring term is next.",
+ "money": [
+  {
+   "text": "PAYCHEX BAYSIDE FAMILY MED",
+   "what": "Paycheck",
+   "amount": 1271.48,
+   "every": "2 weeks",
+   "next": "2027-01-01",
+   "vary": 35
+  },
+  {
+   "text": "FL STATE DISBURSEMENT",
+   "what": "Child support",
+   "amount": 460,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "PALMETTO RIDGE APTS",
+   "what": "Rent",
+   "amount": -1385,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "STATE FARM INSURANCE",
+   "what": "Car insurance, monthly",
+   "amount": -188.12,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "BOOST MOBILE",
+   "what": "Phones",
+   "amount": -75,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "USF TUITION PMT",
+   "what": "Daughter's university tuition, by semester",
+   "on": {
+    "2026-01-09": -1438.16,
+    "2026-05-15": -702.44,
+    "2026-08-21": -1486.3,
+    "2027-01-08": -1486.3
+   },
+   "hard": true
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet",
+   "amount": -65,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "HYUNDAI MOTOR FIN",
+   "what": "Car loan",
+   "amount": -312.64,
+   "every": "month",
+   "next": "2027-01-13"
+  },
+  {
+   "text": "TAMPA ELECTRIC TECO",
+   "what": "Electricity",
+   "amount": -156,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 52
+  },
+  {
+   "text": "CRUNCH FITNESS",
+   "what": "Gym",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -7.99,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "MONTHLY SERVICE FEE",
+   "what": "Bank fee",
+   "amount": -10,
+   "every": "month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "HILLSBOROUGH CO TAG",
+   "what": "Car registration",
+   "amount": -78.35,
+   "every": "year",
+   "next": "2027-05-12"
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-02-27": 2940
+   }
+  },
+  {
+   "text": "CHRISTIAN BROS AUTO",
+   "what": "Car repair",
+   "on": {
+    "2026-09-18": -1184.6
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "PUBLIX #0714",
+   "what": "Groceries",
+   "low": 24,
+   "high": 82,
+   "per_week": 1.2
+  },
+  {
+   "text": "WINN-DIXIE #0632",
+   "what": "Groceries",
+   "low": 14,
+   "high": 58,
+   "per_week": 0.7
+  },
+  {
+   "text": "WAWA 5193",
+   "what": "Gas",
+   "low": 24,
+   "high": 46,
+   "per_week": 1.2
+  },
+  {
+   "text": "WM SUPERCENTER #1968",
+   "what": "Shopping",
+   "low": 18,
+   "high": 88,
+   "per_week": 0.6
+  },
+  {
+   "text": "TST* CAFE HABANA TAMPA",
+   "what": "Lunch",
+   "low": 8,
+   "high": 19,
+   "per_week": 1.4
+  },
+  {
+   "text": "CVS/PHARMACY #03118",
+   "what": "Pharmacy",
+   "low": 6,
+   "high": 34,
+   "per_week": 0.5
+  },
+  {
+   "text": "ROSS STORES #0982",
+   "what": "Clothes",
+   "low": 14,
+   "high": 62,
+   "per_week": 0.25
+  }
+ ]
+}

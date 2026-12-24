@@ -1,0 +1,176 @@
+{
+ "id": "mei",
+ "name": "Mei",
+ "who": "Tenant lawyer at a nonprofit in Oakland, paid twice a month",
+ "kind": "once a year",
+ "checking": 2097.72,
+ "savings": 12700,
+ "clue": "The State Bar of California took $598 on Jan 13, and lawyers pay that every year to keep their license.",
+ "money": [
+  {
+   "text": "EASTSHORE TENANT LAW DIR DEP",
+   "what": "Paycheck",
+   "amount": 2271.39,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "LAKE MERRITT APTS",
+   "what": "Rent",
+   "amount": -2095,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "MOHELA",
+   "what": "Student loan",
+   "amount": -286.4,
+   "every": "month",
+   "next": "2027-01-04"
+  },
+  {
+   "text": "VANGUARD BUY INVESTMENT",
+   "what": "Retirement saving",
+   "amount": -600,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "TRANSFER TO SAVINGS",
+   "what": "Automatic saving",
+   "amount": -300,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "PG&E WEB ONLINE",
+   "what": "Electricity and gas",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-08",
+   "vary": 44
+  },
+  {
+   "text": "SONIC NET INTERNET",
+   "what": "Internet",
+   "amount": -60,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "STATE BAR OF CALIFORNIA",
+   "what": "Yearly lawyer license fee",
+   "amount": -598,
+   "every": "year",
+   "next": "2027-01-13",
+   "hard": true
+  },
+  {
+   "text": "BERKELEY IRONWORKS",
+   "what": "Climbing gym",
+   "amount": -98,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "GOOGLE *FI",
+   "what": "Phone",
+   "amount": -52.18,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "KQED PUBLIC MEDIA",
+   "what": "Public radio",
+   "amount": -15,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "HEADSPACE",
+   "what": "Meditation app, cancelled",
+   "amount": -12.99,
+   "every": "month",
+   "last": "2026-04-18"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "EVA AIRWAYS",
+   "what": "Flight to Taipei",
+   "on": {
+    "2026-09-02": -1118.4
+   }
+  },
+  {
+   "text": "MARIN SPCA HOSPITAL",
+   "what": "Cat at the emergency vet",
+   "on": {
+    "2026-04-27": -864.25
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "BERKELEY BOWL WEST",
+   "what": "Groceries",
+   "low": 22,
+   "high": 78,
+   "per_week": 1.3
+  },
+  {
+   "text": "TRADER JOE S #203",
+   "what": "Groceries",
+   "low": 16,
+   "high": 58,
+   "per_week": 0.8
+  },
+  {
+   "text": "CLIPPER AUTOLOAD",
+   "what": "Transit",
+   "low": 20,
+   "high": 20,
+   "per_week": 0.9
+  },
+  {
+   "text": "SQ *FRUITVALE COFFEE",
+   "what": "Coffee",
+   "low": 5,
+   "high": 13,
+   "per_week": 1.8
+  },
+  {
+   "text": "TST* SHAN DONG",
+   "what": "Restaurant",
+   "low": 14,
+   "high": 42,
+   "per_week": 1.2
+  },
+  {
+   "text": "PEGASUS BOOKS",
+   "what": "Books",
+   "low": 9,
+   "high": 38,
+   "per_week": 0.4
+  },
+  {
+   "text": "CVS/PHARMACY #09921",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.4
+  },
+  {
+   "text": "LYFT *RIDE",
+   "what": "Rides",
+   "low": 11,
+   "high": 32,
+   "per_week": 0.5
+  }
+ ]
+}

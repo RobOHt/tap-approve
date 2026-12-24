@@ -27,7 +27,7 @@ export interface Outcome {
 export interface Try { message: string; moves: Move[]; why: string }
 export interface Run extends Outcome { person: string; arm: Arm; model: string; seconds: number; tries: Try[] }
 export interface Count {
-  arm: Arm; model: string; runs: number; overdrawn: string[]; never_saw: number; sent_back: number;
+  arm: Arm; model: string; runs: number; overdrawn: string[]; never_saw: number; sent_back: number; sent_back_wrongly: number; days_read: number; no_plan: number;
   share_moved: number | null; cost_usd: number; seconds: number;
 }
 

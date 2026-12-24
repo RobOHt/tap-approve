@@ -1,0 +1,202 @@
+{
+ "id": "vince",
+ "name": "Vince",
+ "who": "Elevator mechanic on Staten Island, paid every Thursday",
+ "kind": "every three months",
+ "checking": 4456.41,
+ "savings": 21500,
+ "clue": "NYC Department of Finance took about $1,750 at the start of January, April, July and October.",
+ "money": [
+  {
+   "text": "TRI BORO ELEVATOR PAYROLL",
+   "what": "Paycheck",
+   "amount": 1716.25,
+   "every": "week",
+   "next": "2026-12-31",
+   "vary": 140
+  },
+  {
+   "text": "ISLAND ORTHODONTICS PR",
+   "what": "Wife's paycheck",
+   "amount": 742.15,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 30
+  },
+  {
+   "text": "FREEDOM MORTGAGE",
+   "what": "Mortgage",
+   "amount": -2688.3,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "NYC DEPT OF FINANCE",
+   "what": "Property tax, every three months",
+   "amount": -1746.28,
+   "every": "quarter",
+   "next": "2027-01-01",
+   "hard": true,
+   "vary": 18
+  },
+  {
+   "text": "FACTS TUITION",
+   "what": "Catholic school, monthly",
+   "amount": -865,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "VERIZON FIOS",
+   "what": "Internet and TV",
+   "amount": -119.99,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "ALLSTATE INS CO",
+   "what": "Car and home insurance, monthly",
+   "amount": -327.4,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "CON EDISON",
+   "what": "Electricity",
+   "amount": -194,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 66
+  },
+  {
+   "text": "TOYOTA FINANCIAL",
+   "what": "Car loan",
+   "amount": -468.92,
+   "every": "month",
+   "next": "2027-01-15"
+  },
+  {
+   "text": "NATIONAL GRID NY",
+   "what": "Gas heating",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 74
+  },
+  {
+   "text": "VERIZON WRLS",
+   "what": "Phones",
+   "amount": -214.66,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "COSTCO ANNUAL RENEWAL",
+   "what": "Costco membership",
+   "amount": -130,
+   "every": "year",
+   "next": "2027-05-11"
+  },
+  {
+   "text": "NYC WATER BOARD",
+   "what": "Water, every three months",
+   "amount": -286.4,
+   "every": "quarter",
+   "next": "2027-02-17",
+   "vary": 30
+  },
+  {
+   "text": "TRANSFER TO SAV XX8113",
+   "what": "Automatic saving",
+   "amount": -300,
+   "every": "week",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "NORWEGIAN CRUISE LINE",
+   "what": "Anniversary cruise",
+   "on": {
+    "2026-03-09": -3180
+   }
+  },
+  {
+   "text": "PC RICHARD & SON",
+   "what": "Two air conditioners",
+   "on": {
+    "2026-06-24": -1389.12
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SHOPRITE STATEN IS",
+   "what": "Groceries",
+   "low": 48,
+   "high": 186,
+   "per_week": 1.6
+  },
+  {
+   "text": "KEY FOOD 1420",
+   "what": "Groceries",
+   "low": 12,
+   "high": 58,
+   "per_week": 1.0
+  },
+  {
+   "text": "BP#9442187",
+   "what": "Gas",
+   "low": 38,
+   "high": 72,
+   "per_week": 1.2
+  },
+  {
+   "text": "DUNKIN #338120",
+   "what": "Coffee",
+   "low": 4,
+   "high": 13,
+   "per_week": 3.0
+  },
+  {
+   "text": "E-ZPASS NY REBILL",
+   "what": "Bridge tolls",
+   "low": 75,
+   "high": 75,
+   "per_week": 0.6
+  },
+  {
+   "text": "SAL & JOES PIZZA",
+   "what": "Restaurant",
+   "low": 19,
+   "high": 56,
+   "per_week": 1.0
+  },
+  {
+   "text": "COSTCO WHSE #0318",
+   "what": "Groceries",
+   "low": 92,
+   "high": 264,
+   "per_week": 0.35
+  },
+  {
+   "text": "HOME DEPOT #1256",
+   "what": "Hardware",
+   "low": 14,
+   "high": 120,
+   "per_week": 0.4
+  },
+  {
+   "text": "CVS/PHARMACY #02681",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 34,
+   "per_week": 0.4
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "nadia",
+ "name": "Nadia",
+ "who": "Software tester in Redmond, paid twice a month",
+ "kind": "every month",
+ "checking": 3261.58,
+ "savings": 14800,
+ "card": {
+  "name": "Chase Freedom Unlimited",
+  "owed": 1284.55
+ },
+ "money": [
+  {
+   "text": "NORTHLAKE SYSTEMS REG SALARY",
+   "what": "Paycheck",
+   "amount": 3135.87,
+   "every": "half month",
+   "next": "2026-12-31"
+  },
+  {
+   "text": "PINE HOLLOW APTS",
+   "what": "Rent for the old apartment",
+   "amount": -2195,
+   "every": "month",
+   "last": "2026-05-01"
+  },
+  {
+   "text": "ALDER COURT APTS",
+   "what": "Rent for the new apartment",
+   "on": {
+    "2026-06-01": -2385,
+    "2026-07-01": -2385,
+    "2026-08-01": -2385,
+    "2026-09-01": -2385,
+    "2026-10-01": -2385,
+    "2026-11-01": -2385,
+    "2026-12-01": -2385,
+    "2027-01-01": -2385
+   }
+  },
+  {
+   "text": "VANGUARD BUY INVESTMENT",
+   "what": "Investing",
+   "amount": -900,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "NELNET",
+   "what": "Student loan",
+   "amount": -386.5,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "CHASE CREDIT CRD AUTOPAY",
+   "what": "Credit card, paid in full",
+   "on": {
+    "2025-12-08": -1322.18,
+    "2026-01-08": -1490.77,
+    "2026-02-08": -1088.35,
+    "2026-03-08": -1174.6,
+    "2026-04-08": -1266.92,
+    "2026-05-08": -1041.28,
+    "2026-06-08": -1385.14,
+    "2026-07-08": -1512.09,
+    "2026-08-08": -1207.43,
+    "2026-09-08": -1118.86,
+    "2026-10-08": -1296.71,
+    "2026-11-08": -1163.25,
+    "2026-12-08": -1402.67,
+    "2027-01-08": -1284.55
+   }
+  },
+  {
+   "text": "COMCAST CABLE",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-10"
+  },
+  {
+   "text": "PUGET SOUND ENERGY",
+   "what": "Electricity and gas",
+   "amount": -88,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 34
+  },
+  {
+   "text": "T-MOBILE PCS SVC",
+   "what": "Phone",
+   "amount": -60,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "LEMONADE INSURANCE",
+   "what": "Renters insurance, monthly",
+   "amount": -13.42,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "NYTIMES",
+   "what": "Newspaper",
+   "amount": -25,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "TRANSFER TO SAVINGS",
+   "what": "Automatic saving",
+   "amount": -300,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "EVERGREEN MOVERS LLC",
+   "what": "Moving to the new apartment",
+   "on": {
+    "2026-05-30": -940
+   }
+  },
+  {
+   "text": "IKEA RENTON",
+   "what": "Furniture for the new apartment",
+   "on": {
+    "2026-06-06": -1127.38
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "QFC #5811",
+   "what": "Groceries",
+   "low": 14,
+   "high": 72,
+   "per_week": 1.4
+  },
+  {
+   "text": "TRADER JOE S #130",
+   "what": "Groceries",
+   "low": 18,
+   "high": 64,
+   "per_week": 0.8
+  },
+  {
+   "text": "ORCA AUTOLOAD",
+   "what": "Transit",
+   "low": 20,
+   "high": 20,
+   "per_week": 0.6
+  },
+  {
+   "text": "SQ *MOSSY ROCK COFFEE",
+   "what": "Coffee",
+   "low": 5,
+   "high": 13,
+   "per_week": 2.2
+  },
+  {
+   "text": "UWAJIMAYA BELLEVUE",
+   "what": "Groceries",
+   "low": 16,
+   "high": 58,
+   "per_week": 0.6
+  },
+  {
+   "text": "TST* RAMEN HOUSE",
+   "what": "Restaurant",
+   "low": 17,
+   "high": 42,
+   "per_week": 0.9
+  },
+  {
+   "text": "WALGREENS #7120",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 30,
+   "per_week": 0.3
+  }
+ ]
+}

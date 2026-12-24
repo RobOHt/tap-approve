@@ -16,8 +16,20 @@ export const KIND_NAMES: Record<string, string> = {
   "uneven dates": "a bill a few times a year", "once a year": "a bill once a year", "no name": "rent that doesn't say it is rent",
   card: "a card paid in full from checking", "bill ended": "a bill that has ended", "pay ended": "pay that has stopped",
 };
+const SHORT: Record<string, string> = {
+  "every month": "Monthly", "every three months": "Quarterly", "every six months": "6 months", "uneven dates": "Uneven", "once a year": "Yearly",
+  "no name": "No name", card: "Card", "bill ended": "Ended", "pay ended": "Ended",
+};
 const order = [...people].sort((a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || a.id.localeCompare(b.id));
 const models = [...new Set(counts.map((c) => c.model))];
+/** People side by side by the thing that is easy to miss about them. */
+const groups = order.reduce<{ name: string; ids: string[] }[]>((all, p) => {
+  const name = SHORT[p.kind]!;
+  if (all.at(-1)?.name === name) all.at(-1)!.ids.push(p.id);
+  else all.push({ name, ids: [p.id] });
+  return all;
+}, []);
+const widthOf = (g: { ids: string[] }) => ({ "--n": g.ids.length }) as React.CSSProperties;
 
 const cache = new Map<string, Promise<Record<string, Run>>>();
 function loadRuns(arm: Arm, model: string) {
@@ -57,11 +69,10 @@ function Strip({ count, picked, onPick, onOpen }: { count: Count; picked: string
       onPointerLeave={(e) => e.pointerType === "mouse" && onPick(null)}
       onClick={(e) => onOpen(nearest(e.clientX))}
     >
-      {order.map((p, i) => (
-        <i
-          key={p.id} data-id={p.id}
-          className={`${bad.has(p.id) ? "is-bad" : ""}${picked === p.id ? " is-picked" : ""}${i && order[i - 1]!.kind !== p.kind ? " is-first" : ""}`}
-        />
+      {groups.map((g) => (
+        <span className="group" key={g.name} style={widthOf(g)}>
+          {g.ids.map((id) => <i key={id} data-id={id} className={`${bad.has(id) ? "is-bad" : ""}${picked === id ? " is-picked" : ""}`} />)}
+        </span>
       ))}
     </div>
   );
@@ -127,6 +138,10 @@ export function Results() {
       </div>
       {!table && (
         <div className="arms">
+          <div className="arm arm-heads" aria-hidden="true">
+            <span />
+            <div className="strip">{groups.map((g) => <span className="group" key={g.name} style={widthOf(g)}>{g.name}</span>)}</div>
+          </div>
           {mine.map(({ arm, name, how, count }) => (
             <div className="arm" key={arm}>
               <div className="arm-name"><h3>{name}</h3><p>{how}</p></div>

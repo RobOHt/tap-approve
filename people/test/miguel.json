@@ -1,0 +1,166 @@
+{
+ "id": "miguel",
+ "name": "Miguel",
+ "who": "Welder in Fort Worth, paid every Friday",
+ "kind": "once a year",
+ "checking": 3716.44,
+ "savings": 5600,
+ "clue": "Tarrant County took $3,084.52 last January, on the 21st, and property tax in Texas is due once a year by the end of January.",
+ "money": [
+  {
+   "text": "CLEAR FORK STEEL PAYROLL",
+   "what": "Paycheck",
+   "amount": 936.32,
+   "every": "week",
+   "next": "2027-01-01",
+   "vary": 140
+  },
+  {
+   "text": "COLONIAL SAVINGS MTG",
+   "what": "Mortgage",
+   "amount": -1165.42,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "TEXAS FARM BUREAU INS",
+   "what": "Car and home insurance, monthly",
+   "amount": -236.8,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones and internet",
+   "amount": -168.44,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "FORD MOTOR CR",
+   "what": "Truck loan",
+   "amount": -512.35,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "TXU ENERGY",
+   "what": "Electricity",
+   "amount": -164,
+   "every": "month",
+   "next": "2027-01-13",
+   "vary": 70
+  },
+  {
+   "text": "ATMOS ENERGY",
+   "what": "Gas heating",
+   "amount": -58,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 34
+  },
+  {
+   "text": "CITY OF FT WORTH WATER",
+   "what": "Water",
+   "amount": -84,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 14
+  },
+  {
+   "text": "TARRANT COUNTY TAX",
+   "what": "Property tax for the year",
+   "on": {
+    "2026-01-21": -3084.52,
+    "2027-01-20": -3196.7
+   },
+   "hard": true
+  },
+  {
+   "text": "VIX PREMIUM",
+   "what": "Soccer on TV",
+   "amount": -8.99,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "ORKIN PEST CONTROL",
+   "what": "Pest control, every three months",
+   "amount": -118,
+   "every": "quarter",
+   "next": "2027-02-09"
+  },
+  {
+   "text": "DISCOUNT TIRE TXD 14",
+   "what": "Tires for the truck",
+   "on": {
+    "2026-01-08": -768.32
+   }
+  },
+  {
+   "text": "IRS TREAS 310 TAX REF",
+   "what": "Tax refund",
+   "on": {
+    "2026-03-06": 1954
+   }
+  },
+  {
+   "text": "VOLARIS AIRLINES",
+   "what": "Flights to Monterrey",
+   "on": {
+    "2026-06-29": -1126.4
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "FIESTA MART #42",
+   "what": "Groceries",
+   "low": 38,
+   "high": 126,
+   "per_week": 1.4
+  },
+  {
+   "text": "WM SUPERCENTER #0807",
+   "what": "Shopping",
+   "low": 22,
+   "high": 102,
+   "per_week": 0.8
+  },
+  {
+   "text": "QT 0872",
+   "what": "Gas",
+   "low": 34,
+   "high": 72,
+   "per_week": 1.5
+  },
+  {
+   "text": "WHATABURGER 351",
+   "what": "Fast food",
+   "low": 11,
+   "high": 34,
+   "per_week": 1.3
+  },
+  {
+   "text": "RACETRAC 6702",
+   "what": "Snacks",
+   "low": 4,
+   "high": 16,
+   "per_week": 1.5
+  },
+  {
+   "text": "HARBOR FREIGHT 0584",
+   "what": "Tools",
+   "low": 12,
+   "high": 88,
+   "per_week": 0.35
+  },
+  {
+   "text": "ACADEMY SPORTS #17",
+   "what": "Shopping",
+   "low": 18,
+   "high": 92,
+   "per_week": 0.2
+  }
+ ]
+}

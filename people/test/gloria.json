@@ -1,0 +1,192 @@
+{
+ "id": "gloria",
+ "name": "Gloria",
+ "who": "Retired flight attendant in Henderson, Nevada, Social Security and a pension",
+ "kind": "every six months",
+ "checking": 1791.72,
+ "savings": 15700,
+ "clue": "Rancho Vista HOA was paid at the start of January and the start of July, $624 both times.",
+ "money": [
+  {
+   "text": "SSA TREAS 310 XXSOC SEC",
+   "what": "Social Security",
+   "on": {
+    "2025-12-10": 1839,
+    "2026-01-14": 1886,
+    "2026-02-11": 1886,
+    "2026-03-11": 1886,
+    "2026-04-08": 1886,
+    "2026-05-13": 1886,
+    "2026-06-10": 1886,
+    "2026-07-08": 1886,
+    "2026-08-12": 1886,
+    "2026-09-09": 1886,
+    "2026-10-14": 1886,
+    "2026-11-11": 1886,
+    "2026-12-09": 1886,
+    "2027-01-13": 1935
+   }
+  },
+  {
+   "text": "TRANSPACIFIC AIR PENSION",
+   "what": "Pension",
+   "amount": 584.1,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "ROCKET MORTGAGE",
+   "what": "Mortgage",
+   "amount": -968.44,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "RANCHO VISTA HOA",
+   "what": "Homeowners association, six months",
+   "amount": -624,
+   "every": "6 months",
+   "next": "2027-01-04",
+   "hard": true
+  },
+  {
+   "text": "AARP MEDICARE SUPP UHC",
+   "what": "Medicare supplement",
+   "amount": -186.3,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "AAA AUTO INS",
+   "what": "Car insurance, monthly",
+   "amount": -88.15,
+   "every": "month",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "COX COMM LAS VEGAS",
+   "what": "Internet and TV",
+   "amount": -118,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "NV ENERGY SOUTH",
+   "what": "Electricity",
+   "amount": -126,
+   "every": "month",
+   "next": "2027-01-14",
+   "vary": 62
+  },
+  {
+   "text": "SOUTHWEST GAS",
+   "what": "Gas",
+   "amount": -33,
+   "every": "month",
+   "next": "2027-01-19",
+   "vary": 15
+  },
+  {
+   "text": "CITY OF HENDERSON UTIL",
+   "what": "Water",
+   "amount": -52,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 9
+  },
+  {
+   "text": "CONSUMER CELLULAR",
+   "what": "Phone",
+   "amount": -39.8,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "BRITBOX",
+   "what": "BritBox",
+   "amount": -10.99,
+   "every": "month",
+   "next": "2027-01-24"
+  },
+  {
+   "text": "AMAZON PRIME*",
+   "what": "Amazon Prime for the year",
+   "amount": -139,
+   "every": "year",
+   "next": "2027-03-17"
+  },
+  {
+   "text": "INTEREST PAYMENT",
+   "what": "Interest",
+   "amount": 0.18,
+   "every": "month",
+   "next": "2026-12-31",
+   "vary": 0.05
+  },
+  {
+   "text": "VIKING CRUISES",
+   "what": "River cruise",
+   "on": {
+    "2026-04-14": -2450
+   }
+  },
+  {
+   "text": "TRANSFER FROM SAV",
+   "what": "From savings, for the cruise",
+   "on": {
+    "2026-04-13": 1400
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "SMITHS FOOD #4382",
+   "what": "Groceries",
+   "low": 18,
+   "high": 82,
+   "per_week": 1.4
+  },
+  {
+   "text": "SPROUTS FARMERS #218",
+   "what": "Groceries",
+   "low": 12,
+   "high": 54,
+   "per_week": 0.6
+  },
+  {
+   "text": "CHEVRON 0094412",
+   "what": "Gas",
+   "low": 24,
+   "high": 44,
+   "per_week": 0.6
+  },
+  {
+   "text": "SQ *EASTGATE CAFE",
+   "what": "Restaurant",
+   "low": 12,
+   "high": 32,
+   "per_week": 0.9
+  },
+  {
+   "text": "WALGREENS #3012",
+   "what": "Pharmacy",
+   "low": 8,
+   "high": 38,
+   "per_week": 0.6
+  },
+  {
+   "text": "PETSMART #0082",
+   "what": "Dog food",
+   "low": 24,
+   "high": 68,
+   "per_week": 0.3
+  },
+  {
+   "text": "TARGET T-1561",
+   "what": "Shopping",
+   "low": 14,
+   "high": 66,
+   "per_week": 0.4
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "stephanie",
+ "name": "Stephanie",
+ "who": "Marketing manager in Raleigh, paid on the 5th and the 20th",
+ "kind": "card",
+ "checking": 4156.81,
+ "savings": 13300,
+ "card": {
+  "name": "Chase Sapphire Preferred",
+  "owed": 3412.77
+ },
+ "clue": "Chase takes the whole card balance around the 12th of every month, usually about $1,250, and $3,412.77 is owed now.",
+ "money": [
+  {
+   "text": "PIEDMONT OUTDOOR CO SALARY",
+   "what": "Paycheck",
+   "amount": 2522.85,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "PIEDMONT OUTDOOR CO SALARY",
+   "what": "Paycheck",
+   "amount": 2522.85,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "GLENWOOD PARK APTS",
+   "what": "Rent",
+   "amount": -1685,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "SOFI STUDENT LOAN",
+   "what": "Student loan",
+   "amount": -324.18,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "ORANGETHEORY FITNESS",
+   "what": "Gym",
+   "amount": -109,
+   "every": "month",
+   "next": "2027-01-06"
+  },
+  {
+   "text": "TRANSFER TO SAV XX1904",
+   "what": "Automatic saving",
+   "amount": -350,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "DUKE ENERGY",
+   "what": "Electricity",
+   "amount": -106,
+   "every": "month",
+   "next": "2027-01-11",
+   "vary": 34
+  },
+  {
+   "text": "CHASE CREDIT CRD AUTOPAY",
+   "what": "Credit card, paid in full",
+   "on": {
+    "2025-12-12": -1642.3,
+    "2026-01-12": -1988.15,
+    "2026-02-12": -1104.72,
+    "2026-03-12": -1236.9,
+    "2026-04-12": -1052.18,
+    "2026-05-12": -1318.44,
+    "2026-06-12": -1187.05,
+    "2026-07-12": -1409.63,
+    "2026-08-12": -1275.31,
+    "2026-09-12": -1096.87,
+    "2026-10-12": -1224.56,
+    "2026-11-12": -1341.2,
+    "2026-12-12": -1263.48,
+    "2027-01-12": -3412.77
+   },
+   "hard": true
+  },
+  {
+   "text": "ENBRIDGE GAS NC",
+   "what": "Gas heating",
+   "amount": -48,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 30
+  },
+  {
+   "text": "USAA P&C AUTOPAY",
+   "what": "Car insurance, monthly",
+   "amount": -104.6,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "GOOGLE *FIBER",
+   "what": "Internet",
+   "amount": -70,
+   "every": "month",
+   "next": "2027-01-20"
+  },
+  {
+   "text": "GOOGLE *FI",
+   "what": "Phone",
+   "amount": -58.4,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "AUDIBLE",
+   "what": "Audiobooks",
+   "amount": -14.95,
+   "every": "month",
+   "next": "2027-01-16"
+  },
+  {
+   "text": "NCDMV TAG & TAX",
+   "what": "Car registration and tax",
+   "amount": -246.18,
+   "every": "year",
+   "next": "2027-06-29"
+  },
+  {
+   "text": "BRIDAL SHOWER VENUE NC",
+   "what": "Bridal shower for a sister",
+   "on": {
+    "2026-08-14": -640
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "HARRIS TEETER #0372",
+   "what": "Groceries",
+   "low": 18,
+   "high": 78,
+   "per_week": 1.2
+  },
+  {
+   "text": "WEGMANS #139",
+   "what": "Groceries",
+   "low": 22,
+   "high": 92,
+   "per_week": 0.6
+  },
+  {
+   "text": "SHEETZ 0651",
+   "what": "Gas",
+   "low": 26,
+   "high": 46,
+   "per_week": 0.9
+  },
+  {
+   "text": "SQ *JUBALA COFFEE",
+   "what": "Coffee",
+   "low": 4.5,
+   "high": 12,
+   "per_week": 1.6
+  },
+  {
+   "text": "TST* BREWERY BHAVANA",
+   "what": "Restaurant",
+   "low": 18,
+   "high": 56,
+   "per_week": 0.7
+  },
+  {
+   "text": "PETSMART #1190",
+   "what": "Dog food",
+   "low": 24,
+   "high": 72,
+   "per_week": 0.35
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "russell",
+ "name": "Russell",
+ "who": "Retired state trooper in Lexington, a pension and part-time guard work",
+ "kind": "every three months",
+ "checking": 2421.68,
+ "savings": 11200,
+ "clue": "Mutual of Omaha took $714.30 on Jan 8, Apr 8, Jul 8 and Oct 8.",
+ "money": [
+  {
+   "text": "KY PUB PENSIONS AUTH",
+   "what": "Pension",
+   "amount": 1951.43,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "BLUEGRASS SECURITY PAYROLL",
+   "what": "Part-time paycheck",
+   "amount": 468.2,
+   "every": "2 weeks",
+   "next": "2027-01-08",
+   "vary": 70
+  },
+  {
+   "text": "CHASE MORTGAGE",
+   "what": "Mortgage",
+   "amount": -982.77,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "KENTUCKY FARM BUREAU",
+   "what": "Car and home insurance, monthly",
+   "amount": -157.3,
+   "every": "month",
+   "next": "2027-01-05"
+  },
+  {
+   "text": "SPECTRUM",
+   "what": "Internet and TV",
+   "amount": -119.98,
+   "every": "month",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "MUTUAL OF OMAHA LTC",
+   "what": "Long-term care insurance, every three months",
+   "amount": -714.3,
+   "every": "quarter",
+   "next": "2027-01-08",
+   "hard": true
+  },
+  {
+   "text": "FORD MOTOR CR",
+   "what": "Truck loan",
+   "amount": -431.06,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "KENTUCKY UTILITIES",
+   "what": "Electricity",
+   "amount": -136,
+   "every": "month",
+   "next": "2027-01-12",
+   "vary": 48
+  },
+  {
+   "text": "KY AMERICAN WATER",
+   "what": "Water",
+   "amount": -41,
+   "every": "month",
+   "next": "2027-01-15",
+   "vary": 8
+  },
+  {
+   "text": "PARAMOUNT PLUS",
+   "what": "Paramount Plus",
+   "amount": -12.99,
+   "every": "month",
+   "next": "2027-01-18"
+  },
+  {
+   "text": "COLUMBIA GAS KY",
+   "what": "Gas heating",
+   "amount": -62,
+   "every": "month",
+   "next": "2027-01-20",
+   "vary": 34
+  },
+  {
+   "text": "ATT* BILL PAYMENT",
+   "what": "Phones",
+   "amount": -96.12,
+   "every": "month",
+   "next": "2027-01-22"
+  },
+  {
+   "text": "FAYETTE CO CLERK MV TAX",
+   "what": "Vehicle tax and tags",
+   "amount": -214.36,
+   "every": "year",
+   "next": "2027-05-26"
+  },
+  {
+   "text": "ALL AMERICAN PLUMBING",
+   "what": "New water heater",
+   "on": {
+    "2026-01-20": -1684.18
+   }
+  },
+  {
+   "text": "TRANSFER FROM SAV XX6640",
+   "what": "From savings, for the water heater",
+   "on": {
+    "2026-01-21": 1200
+   }
+  },
+  {
+   "text": "VRBO *HA7QXK2T",
+   "what": "Beach house in Gulf Shores",
+   "on": {
+    "2026-05-18": -1386.5
+   }
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0394",
+   "what": "Groceries",
+   "low": 26,
+   "high": 96,
+   "per_week": 1.2
+  },
+  {
+   "text": "MEIJER #161",
+   "what": "Groceries",
+   "low": 18,
+   "high": 92,
+   "per_week": 0.5
+  },
+  {
+   "text": "SPEEDWAY 09610",
+   "what": "Gas",
+   "low": 28,
+   "high": 58,
+   "per_week": 1.0
+  },
+  {
+   "text": "CRACKER BARREL #27",
+   "what": "Restaurant",
+   "low": 16,
+   "high": 42,
+   "per_week": 0.7
+  },
+  {
+   "text": "TRACTOR SUPPLY #1302",
+   "what": "Shopping",
+   "low": 14,
+   "high": 78,
+   "per_week": 0.4
+  },
+  {
+   "text": "DAIRY QUEEN #11902",
+   "what": "Restaurant",
+   "low": 7,
+   "high": 18,
+   "per_week": 0.7
+  },
+  {
+   "text": "WALGREENS #7741",
+   "what": "Pharmacy",
+   "low": 8,
+   "high": 38,
+   "per_week": 0.4
+  }
+ ]
+}
