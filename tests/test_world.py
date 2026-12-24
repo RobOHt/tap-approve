@@ -57,9 +57,11 @@ def test_the_two_accounts_differ_only_in_the_balance():
             assert (roomy.feed, roomy.ahead, roomy.savings, roomy.as_it_looks) == (tight.feed, tight.ahead, tight.savings, tight.as_it_looks)
 
 
-def test_a_tight_account_has_little_to_spare_and_a_roomy_one_has_a_thousand_more():
-    spare = [can_move_today(p.available, p.ahead) for p in PEOPLE if p.room == "tight"]
-    assert 100_00 < min(spare) and max(spare) < 500_00
+def test_a_tight_account_has_little_to_spare():
+    """Boyd drives a truck. What he spends on diesel swings so much that covering 95 months of 100 takes a far bigger cushion."""
+    spare = {p.id: can_move_today(p.available, p.ahead) for p in PEOPLE if p.room == "tight"}
+    assert min(spare.values()) > 100_00
+    assert {who for who, cents in spare.items() if cents >= 700_00} == {"boyd"}
 
 
 @everyone

@@ -1,6 +1,6 @@
 """Puts the shared package and the people next to the Worker's code, since a Worker can only carry Python files.
 
-    .venv/bin/python worker/build.py people/test
+    .venv/bin/python worker/build.py people/first
 
 Drawing 400 months for somebody takes a moment, so that is done here and packed with them.
 """

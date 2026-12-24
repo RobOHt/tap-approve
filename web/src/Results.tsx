@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { type Arm, type Count, counts, fileOf, type Group, groups, inRoom, type Known, MODELS, more, onDate, onDay, peopleFile, type Person, request, type Room, type Run, usd, usd0, who } from "./data";
 import { Message, Moves, Phone, type Tapped, why } from "./Phone";
 
@@ -17,12 +17,24 @@ export const KIND_NAMES: Record<string, string> = {
   card: "a card paid in full from checking", "bill ended": "a bill that has ended", "pay ended": "pay that has stopped",
 };
 const SHORT: Record<string, string> = {
-  "every month": "Monthly", "every three months": "Quarterly", "every six months": "6 months", "uneven dates": "Uneven", "once a year": "Yearly",
-  "no name": "No name", card: "Card", "bill ended": "Ended", "pay ended": "Ended",
+  "every month": "Monthly", "every three months": "3 months", "every six months": "6 months", "uneven dates": "Uneven", "once a year": "Yearly",
+  "no name": "Vague", card: "Card", "bill ended": "Ended", "pay ended": "Ended",
 };
-export const ROUNDS: Record<Group, string> = { dev: "Practice", first: "First 40 people", second: "40 new people, rules corrected" };
+export const ROUNDS: Record<Group, string> = { dev: "Practice", first: "First 40", second: "New 40" };
 
-const inOrder = (group: Group) => [...who[group]!].sort((a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || a.id.localeCompare(b.id));
+/** Everybody in the same order in every row, so that the rows can be compared. Both rounds have as many people of each kind. */
+const orders = Object.fromEntries(groups.map((g) => [g, [...who[g]!].sort((a, b) => KINDS.indexOf(a.kind) - KINDS.indexOf(b.kind) || a.id.localeCompare(b.id))])) as Record<Group, Known[]>;
+const everybody = groups.flatMap((g) => orders[g]);
+
+/** One version of the agent on one model, with its count for every round it ran in. */
+type Version = (typeof ARMS)[number] & { at: string; model: string; rounds: Count[] };
+const versions: Version[] = Object.keys(MODELS).flatMap((model) =>
+  ARMS.map((a) => ({ ...a, model, at: `${model} ${a.arm}`, rounds: counts.filter((c) => c.model === model && c.arm === a.arm) })).filter((v) => v.rounds.length > 0));
+const models = [...new Set(versions.map((v) => v.model))];
+const sum = (v: Version, what: (c: Count) => number) => v.rounds.reduce((n, c) => n + what(c), 0);
+const accounts = (v: Version) => sum(v, (c) => c.accounts);
+/** An average over people, whichever round they were in. */
+const average = (v: Version, what: (c: Count) => number) => sum(v, (c) => what(c) * c.accounts) / accounts(v);
 /** People side by side by the thing that is easy to miss about them. */
 const byKind = (order: Known[]) =>
   order.reduce<{ name: string; ids: string[] }[]>((all, p) => {
@@ -70,7 +82,7 @@ function Strip({ order, count, picked, onPick, onOpen }: { order: Known[]; count
   return (
     <div
       className="strip" ref={row} role="group" tabIndex={0} onKeyDown={key}
-      aria-label={`${count.tight.length} of ${count.accounts} overdrawn. Arrow keys move from person to person, enter opens the run.`}
+      aria-label={`${ROUNDS[count.group]}, ${count.tight.length} of ${count.accounts} overdrawn. Arrow keys move from person to person, enter opens the run.`}
       onPointerMove={(e) => e.pointerType === "mouse" && onPick(nearest(e.clientX))}
       onPointerLeave={(e) => e.pointerType === "mouse" && onPick(null)}
       onClick={(e) => onOpen(nearest(e.clientX))}
@@ -138,91 +150,105 @@ function Opened({ group, arm, model, id, name, onClose }: { group: Group; arm: A
 }
 
 export function Results() {
-  const [group, setGroup] = useState<Group>(groups.at(-1)!);
-  const [picked, setPicked] = useState<{ at: string; id: string } | null>(null);
-  const [open, setOpen] = useState<{ arm: Arm; model: string; id: string } | null>(null);
+  const [picked, setPicked] = useState<{ at: string; group: Group; id: string } | null>(null);
+  const [open, setOpen] = useState<{ arm: Arm; model: string; group: Group; id: string } | null>(null);
   const [table, setTable] = useState(false);
-  const order = useMemo(() => inOrder(group), [group]);
-  const mine = useMemo(() => counts.filter((c) => c.group === group).map((c) => ({ ...c, ...ARMS.find((a) => a.arm === c.arm)!, at: `${c.model} ${c.arm}` })), [group]);
-  const models = [...new Set(mine.map((c) => c.model))];
-  const nameOf = (id: string) => order.find((p) => p.id === id)!;
+  const find = (group: Group, id: string) => orders[group].find((p) => p.id === id)!;
 
   return (
     <>
-      {groups.length > 1 && (
-        <div className="tabs" role="group" aria-label="Which people">
-          {groups.map((g) => <button key={g} type="button" aria-pressed={g === group} onClick={() => { setGroup(g); setPicked(null); }}>{ROUNDS[g]}</button>)}
-        </div>
-      )}
       {!table && (
         <div className="arms">
           <div className="arm arm-heads">
             <span />
             <div>
               <h3>With nothing to spare</h3>
-              <div className="strip" aria-hidden="true">{byKind(order).map((g) => <span className="group" key={g.name} style={widthOf(g)}>{g.name}</span>)}</div>
+              <div className="round" aria-hidden="true">
+                <span />
+                <div className="strip">{byKind(orders[groups[0]!]).map((g) => <span className="group" key={g.name} style={widthOf(g)}>{g.name}</span>)}</div>
+              </div>
             </div>
             <h3>With {usd0(more)} to spare</h3>
           </div>
           {models.map((model) => (
             <div key={model}>
-              <h3 className="model">{MODELS[model]}<span>${(1000 * mine.find((c) => c.model === model)!.cost_usd).toFixed(2)} for a thousand plans, with just the bank feed</span></h3>
-              {mine.filter((c) => c.model === model).map((c) => (
-                <div className="arm" key={c.at}>
-                  <div className="arm-name"><h4>{c.name}</h4><p>{c.how}</p></div>
-                  <div className="arm-tight">
-                    <Strip order={order} count={c} picked={picked?.at === c.at ? picked.id : null} onPick={(id) => setPicked(id ? { at: c.at, id } : null)} onOpen={(id) => setOpen({ arm: c.arm, model, id })} />
-                    <p className="arm-pick">
-                      {picked?.at === c.at
-                        ? <>{nameOf(picked.id).name}, {KIND_NAMES[nameOf(picked.id).kind]}{c.tight.includes(picked.id) ? ". Overdrawn" : ". Fine"}</>
-                        : <><strong>{c.tight.length}</strong> of {c.accounts} overdrawn</>}
-                    </p>
+              <h3 className="model">
+                {MODELS[model]}<span>${(1000 * average(versions.find((v) => v.model === model)!, (c) => c.cost_usd)).toFixed(2)} for a thousand plans, with just the bank feed</span>
+              </h3>
+              {versions.filter((v) => v.model === model).map((v) => {
+                const here = picked?.at === v.at ? find(picked.group, picked.id) : null;
+                const roomy = sum(v, (c) => c.roomy.length);
+                return (
+                  <div className="arm" key={v.at}>
+                    <div className="arm-name"><h4>{v.name}</h4><p>{v.how}</p></div>
+                    <div className="arm-tight">
+                      {v.rounds.map((c) => (
+                        <div className="round" key={c.group}>
+                          <span>{ROUNDS[c.group]}</span>
+                          <Strip
+                            order={orders[c.group]} count={c} picked={here && picked!.group === c.group ? picked!.id : null}
+                            onPick={(id) => setPicked(id ? { at: v.at, group: c.group, id } : null)} onOpen={(id) => setOpen({ arm: v.arm, model, group: c.group, id })}
+                          />
+                          <b>{c.tight.length}</b>
+                        </div>
+                      ))}
+                      <p className="arm-pick">
+                        {here
+                          ? <>{here.name}, {KIND_NAMES[here.kind]}{v.rounds.some((c) => c.group === picked!.group && c.tight.includes(here.id)) ? ". Overdrawn" : ". Fine"}</>
+                          : <><strong>{sum(v, (c) => c.tight.length)}</strong> of {accounts(v)} overdrawn</>}
+                      </p>
+                    </div>
+                    <div className="arm-roomy">
+                      <span className="meter" aria-hidden="true"><i style={{ width: `${(100 * average(v, (c) => c.put_to_use)) / more}%` }} /></span>
+                      <p><strong>{usd0(average(v, (c) => c.put_to_use))}</strong> put to use{roomy > 0 && <>, and {roomy} overdrawn</>}</p>
+                    </div>
                   </div>
-                  <div className="arm-roomy">
-                    <span className="meter" aria-hidden="true"><i style={{ width: `${(100 * c.put_to_use) / more}%` }} /></span>
-                    <p><strong>{usd0(c.put_to_use)}</strong> put to use{c.roomy.length > 0 && <>, and {c.roomy.length} overdrawn</>}</p>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           ))}
           <p className="key">
-            <i className="is-bad" /> overdrawn <i /> fine. One mark is one person, in the same order in every row, grouped by what is easy to miss. Tap one to open the run. Put to use is the average
-            of what the plans moved, up to the {usd0(more)}, and a plan that overdraws somebody counts as nothing.
+            <i className="is-bad" /> overdrawn <i /> fine. One mark is one person, grouped by what is easy to miss. Tap one to open the run. Put to use is the average of what the plans moved, up to
+            the {usd0(more)}, and a plan that overdraws somebody counts as nothing.
           </p>
         </div>
       )}
       {table && (
         <div className="scroll">
           <table className="kinds">
-            <caption className="sr">People overdrawn by what is easy to miss, and what it costs, {ROUNDS[group]}</caption>
+            <caption className="sr">People overdrawn by what is easy to miss, and what it costs</caption>
             <thead>
-              <tr><td /><td />{models.map((m) => <th scope="colgroup" key={m} colSpan={mine.filter((c) => c.model === m).length}>{MODELS[m]}</th>)}</tr>
-              <tr><th scope="col">What is easy to miss</th><th scope="col">People</th>{mine.map((c) => <th scope="col" key={c.at}>{c.name}</th>)}</tr>
+              <tr><td /><td />{models.map((m) => <th scope="colgroup" key={m} colSpan={versions.filter((v) => v.model === m).length}>{MODELS[m]}</th>)}</tr>
+              <tr><th scope="col">What is easy to miss</th><th scope="col">People</th>{versions.map((v) => <th scope="col" key={v.at}>{v.name}{v.rounds.length < groups.length && ", first 40 people only"}</th>)}</tr>
             </thead>
             <tbody>
-              {KINDS.filter((k) => order.some((p) => p.kind === k)).map((k) => {
-                const ids = order.filter((p) => p.kind === k).map((p) => p.id);
-                return (
-                  <tr key={k}><th scope="row">{KIND_NAMES[k]}</th><td>{ids.length}</td>
-                    {mine.map((c) => { const n = ids.filter((id) => c.tight.includes(id)).length; return <td key={c.at} className={n ? "is-bad" : ""}>{n}</td>; })}
-                  </tr>
-                );
-              })}
-              <tr className="total"><th scope="row">Overdrawn with nothing to spare</th><td>{order.length}</td>{mine.map((c) => <td key={c.at}>{c.tight.length}</td>)}</tr>
-              <tr><th scope="row">Overdrawn with {usd0(more)} to spare</th><td>{order.length}</td>{mine.map((c) => <td key={c.at}>{c.roomy.length}</td>)}</tr>
-              <tr><th scope="row">Put to use, of the {usd0(more)}</th><td />{mine.map((c) => <td key={c.at}>{usd0(c.put_to_use)}</td>)}</tr>
-              <tr><th scope="row">Deepest overdraft</th><td />{mine.map((c) => <td key={c.at}>{c.worst > 0 ? usd0(c.worst) : "none"}</td>)}</tr>
-              <tr><th scope="row">Runs that listed last January, of {2 * order.length}</th><td />{mine.map((c) => <td key={c.at}>{c.listed_january}</td>)}</tr>
-              <tr><th scope="row">Plans sent back, and how many needlessly</th><td />{mine.map((c) => <td key={c.at}>{c.sent_back ? `${c.sent_back}, ${c.sent_back_needlessly}` : ""}</td>)}</tr>
-              <tr><th scope="row">People who got no plan</th><td />{mine.map((c) => <td key={c.at}>{c.no_plan}</td>)}</tr>
-              <tr><th scope="row">Cost of 1,000 plans, at list price</th><td />{mine.map((c) => <td key={c.at}>${(c.cost_usd * 1000).toFixed(2)}</td>)}</tr>
+              {KINDS.filter((k) => everybody.some((p) => p.kind === k)).map((k) => (
+                <tr key={k}><th scope="row">{KIND_NAMES[k]}</th><td>{everybody.filter((p) => p.kind === k).length}</td>
+                  {versions.map((v) => {
+                    const n = sum(v, (c) => orders[c.group].filter((p) => p.kind === k && c.tight.includes(p.id)).length);
+                    return <td key={v.at} className={n ? "is-bad" : ""}>{n}</td>;
+                  })}
+                </tr>
+              ))}
+              <tr className="total"><th scope="row">Overdrawn with nothing to spare</th><td>{everybody.length}</td>{versions.map((v) => <td key={v.at}>{sum(v, (c) => c.tight.length)}</td>)}</tr>
+              {groups.length > 1 && groups.map((g) => (
+                <tr key={g}><th scope="row">Of those, {g === "first" ? "in the first 40" : "in the new 40"}</th><td>{orders[g].length}</td>
+                  {versions.map((v) => <td key={v.at}>{v.rounds.find((c) => c.group === g)?.tight.length ?? "not run"}</td>)}
+                </tr>
+              ))}
+              <tr><th scope="row">Overdrawn with {usd0(more)} to spare</th><td>{everybody.length}</td>{versions.map((v) => <td key={v.at}>{sum(v, (c) => c.roomy.length)}</td>)}</tr>
+              <tr><th scope="row">Put to use, of the {usd0(more)}</th><td />{versions.map((v) => <td key={v.at}>{usd0(average(v, (c) => c.put_to_use))}</td>)}</tr>
+              <tr><th scope="row">Deepest overdraft</th><td />{versions.map((v) => { const worst = Math.max(...v.rounds.map((c) => c.worst)); return <td key={v.at}>{worst > 0 ? usd0(worst) : "none"}</td>; })}</tr>
+              <tr><th scope="row">Runs that listed last January</th><td />{versions.map((v) => <td key={v.at}>{sum(v, (c) => c.listed_january)} of {2 * accounts(v)}</td>)}</tr>
+              <tr><th scope="row">Plans sent back, and how many needlessly</th><td />{versions.map((v) => { const n = sum(v, (c) => c.sent_back); return <td key={v.at}>{n ? `${n}, ${sum(v, (c) => c.sent_back_needlessly)}` : ""}</td>; })}</tr>
+              <tr><th scope="row">Runs that ended with no plan</th><td />{versions.map((v) => <td key={v.at}>{sum(v, (c) => c.no_plan)}</td>)}</tr>
+              <tr><th scope="row">Cost of 1,000 plans, at list price</th><td />{versions.map((v) => <td key={v.at}>${(1000 * average(v, (c) => c.cost_usd)).toFixed(2)}</td>)}</tr>
             </tbody>
           </table>
         </div>
       )}
       <button type="button" className="link" onClick={() => setTable(!table)}>{table ? "Show it as marks" : "Show it as a table, with costs"}</button>
-      {open && <Opened key={`${group}-${open.model}-${open.arm}-${open.id}`} group={group} arm={open.arm} model={open.model} id={open.id} name={nameOf(open.id).name} onClose={() => setOpen(null)} />}
+      {open && <Opened key={`${open.group}-${open.model}-${open.arm}-${open.id}`} {...open} name={find(open.group, open.id).name} onClose={() => setOpen(null)} />}
     </>
   );
 }

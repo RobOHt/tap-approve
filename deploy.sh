@@ -4,11 +4,11 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 .venv/bin/python -m pytest -q
-.venv/bin/python -m harness.publish --set test
+.venv/bin/python -m harness.publish
 (cd web && npx vitest run && npm run build)
 
 if [[ "${1:-}" == "--worker" ]]; then
-  .venv/bin/python worker/build.py people/test
+  .venv/bin/python worker/build.py people/first
   (cd worker && CLOUDFLARE_API_TOKEN="$(cat ~/.config/cloudflare/token)" WRANGLER_HIDE_BANNER=true uv run pywrangler deploy)
 fi
 
