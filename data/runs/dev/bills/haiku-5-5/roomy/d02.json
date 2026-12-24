@@ -1,0 +1,54 @@
+{
+ "person": "d02",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:43-0500",
+ "seconds": 12.5,
+ "cost_usd": 0.00192145,
+ "tokens_in": 8723,
+ "tokens_out": 2481,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,166.46 now, $4,020.68 once pending purchases have gone through\nSavings: $1,200.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, RIVERBEND PROPERTY RENT, -1380.00, every month, last on Dec 1\n2027-01-06, PROGRESSIVE *INSURANCE, -1086.00, every 6 months, last on Jul 6\n2027-01-07, AMERIFREIGHT PAYROLL, 1710.00, every 2 weeks, last on Dec 24\n2027-01-11, DUKE ENERGY BILL PAY, -113.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, SPOTIFY USA, -11.99, every month, last on Dec 21\n2027-01-21, AMERIFREIGHT PAYROLL, 1710.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $37.24 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You have $4,020.68 in checking after pending purchases. Your known bills through Jan 27 are about $2,758 (rent $1,380 on Jan 4, Progressive $1,086 on Jan 6, and smaller utilities and subscriptions). Your two paychecks of $1,710 each (Jan 7 and Jan 21) cover part of that, and everyday spending could run up to about $1,150 over the month. Your lowest projected checking balance is around $1,180, just before your first paycheck on Jan 7. Moving $800 to savings today keeps roughly $380 in checking at that low point, so you should not overdraw. Savings would go from $1,200 to $2,000. If you need that money back, moving it to checking takes 3 to 6 business days.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You have $4,020.68 in checking after pending purchases. Your known bills through Jan 27 are about $2,758 (rent $1,380 on Jan 4, Progressive $1,086 on Jan 6, and smaller utilities and subscriptions). Your two paychecks of $1,710 each (Jan 7 and Jan 21) cover part of that, and everyday spending could run up to about $1,150 over the month. Your lowest projected checking balance is around $1,180, just before your first paycheck on Jan 7. Moving $800 to savings today keeps roughly $380 in checking at that low point, so you should not overdraw. Savings would go from $1,200 to $2,000. If you need that money back, moving it to checking takes 3 to 6 business days.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you'd like it to go through.\n\nHere's the reasoning:\n- **Checking today:** $4,020.68 after pending purchases.\n- **Bills through Jan 27:** about $2,758, mostly rent ($1,380 on Jan 4) and Progressive insurance ($1,086 on Jan 6).\n- **Paychecks:** two of $1,710 each, on Jan 7 and Jan 21.\n- **Everyday spending:** up to about $1,150 over the month, using the highest recent daily rate.\n- **Lowest point:** about $1,180, just before your first paycheck on Jan 7.\n\nWith $800 moved, checking would bottom out around $380 at that point, so you shouldn't overdraw. I left the rest in checking because the cushion would get too thin beyond that. Savings would rise from $1,200 to $2,000. Moving money back to checking takes 3 to 6 business days."
+}

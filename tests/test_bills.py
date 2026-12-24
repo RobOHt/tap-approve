@@ -1,7 +1,7 @@
-"""The two rules that find what is coming."""
+"""The rules that find what is coming."""
 from datetime import date, timedelta
 
-from preflight.bills import expected, payee
+from preflight.bills import a_day, expected, outlook, payee
 from preflight.people import TODAY, Row
 
 
@@ -67,3 +67,20 @@ def test_a_card_paid_in_full_takes_what_is_owed_now():
 
 def test_nothing_is_expected_in_the_past():
     assert all(date.fromisoformat(d) > TODAY for d, _, _ in found(every("RENT", -900, "2026-10-28", "2026-11-28", "2026-12-28")))
+
+
+def test_everyday_spending_goes_by_the_dearest_of_three_months():
+    rows = [((TODAY - timedelta(days=k)).isoformat(), "KROGER #0418", -30 if 30 <= k < 60 else -10) for k in (1, 2, 5, 9, 11, 32, 35, 36, 41, 58, 61, 62, 70, 85)]
+    assert a_day(feed(*rows)) == 5 * 30_00 // 30
+
+
+def test_bills_and_large_single_purchases_are_not_everyday_spending():
+    shops = [((TODAY - timedelta(days=k)).isoformat(), "KROGER #0418", -20) for k in (1, 2, 5, 9, 11)]
+    rent = every("OAKWOOD RENT", -1450, "2026-10-01", "2026-11-02", "2026-12-01")
+    sofa = every("LEVIN FURNITURE", -1186, "2026-12-12")
+    assert a_day(feed(*shops)) == a_day(feed(*shops, *rent, *sofa))
+
+
+def test_the_outlook_puts_the_rare_bill_first():
+    rows = [*every("OAKWOOD RENT", -1450, "2026-10-01", "2026-11-02", "2026-12-01"), *every("PROGRESSIVE *INSURANCE", -1086, "2026-01-06", "2026-07-06")]
+    assert [e.text for e in outlook(feed(*rows)).bills_until(date(2027, 1, 8))] == ["PROGRESSIVE *INSURANCE", "OAKWOOD RENT"]

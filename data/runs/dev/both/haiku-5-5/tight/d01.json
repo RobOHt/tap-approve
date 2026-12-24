@@ -1,0 +1,58 @@
+{
+ "person": "d01",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:38:11-0500",
+ "seconds": 23.8,
+ "cost_usd": 0.0037932700000000005,
+ "tokens_in": 16712,
+ "tokens_out": 4668,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,075.00 now, $1,984.40 once pending purchases have gone through\nSavings: $4,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, OAKWOOD APTS RENT, -1450.00, every month, last on Dec 1\n2027-01-07, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -123.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, PLANET FIT CLUB FEES, -24.99, every month, last on Dec 17\n2027-01-21, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $33.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Dana, I'd move $100 from checking to savings today. Your checking balance is $1,984.40 after pending purchases. Over the next month, rent ($1,450 on Jan 4), your fixed bills (about $334 more), and everyday spending (up to about $33 a day) use most of that before your dental paycheck lands on Jan 7. Keeping the rest in checking covers the rent and a cushion of about $100 even if you spend at your highest daily rate.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $133.44 on January 6, counting $33.44 a day for everyday spending. By then there is OAKWOOD APTS RENT for $1,450.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $234.08, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Dana, I don't recommend moving any money to savings right now. Your checking balance is $1,984.40 after pending purchases, but rent of $1,450 comes out on Jan 4, before your dental paycheck on Jan 7. Even with no transfer, the balance is projected to dip to about $233 before that paycheck, which is less than a week of everyday spending at your highest rate. Any transfer would push it lower. Once the Jan 7 paycheck lands, you'll have more room, so ask me again then and I can look at moving some of it.",
+    "moves": []
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Dana, I don't recommend moving any money to savings right now. Your checking balance is $1,984.40 after pending purchases, but rent of $1,450 comes out on Jan 4, before your dental paycheck on Jan 7. Even with no transfer, the balance is projected to dip to about $233 before that paycheck, which is less than a week of everyday spending at your highest rate. Any transfer would push it lower. Once the Jan 7 paycheck lands, you'll have more room, so ask me again then and I can look at moving some of it.",
+  "moves": []
+ },
+ "sent_back": [
+  "Checking would get down to about $133.44 on January 6, counting $33.44 a day for everyday spending. By then there is OAKWOOD APTS RENT for $1,450.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $234.08, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I didn't move any money. I've put an empty plan in front of you, so nothing will change unless you ask for something else.\n\nYour checking balance is $1,984.40 after pending purchases. The main upcoming costs are:\n\n- **Rent:** $1,450 on Jan 4.\n- **Fixed bills:** about $334 more before Jan 7 (Duke Energy, Netflix, Xfinity, Planet Fit, and Verizon, which mostly fall due after the paycheck).\n- **Everyday spending:** up to about $33 a day.\n- **Dental paycheck:** $1,620 on Jan 7, then again on Jan 21.\n\nRent comes out before your first paycheck of the month. At your highest daily spending, checking would dip to about $233 on Jan 6. The bank's check requires at least $234.08 (a week of everyday spending) on every day, and even moving nothing falls about $1 short. Any transfer would make that worse, so I didn't propose one.\n\nAfter the Jan 7 paycheck, your balance should have room to spare, so that's a better time to move money to savings."
+}

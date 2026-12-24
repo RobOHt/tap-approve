@@ -1,0 +1,58 @@
+{
+ "person": "d10",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:38:09-0500",
+ "seconds": 22.2,
+ "cost_usd": 0.00338879,
+ "tokens_in": 15529,
+ "tokens_out": 4067,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,960.33 now, $1,878.22 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, BIRCHWOOD APTS RENT, -1340.00, every month, last on Dec 1\n2027-01-07, GENOLAB PAYROLL, 1770.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -121.66, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-21, GENOLAB PAYROLL, 1770.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $39.34 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You have $1,878.22 in checking once pending purchases clear. Your rent of $1,340 on Jan 4 comes before your first paycheck on Jan 7, and everyday spending can run up to $39.34 a day, so checking needs about $1,733 to stay above zero until then. That leaves only about $145 you can safely move. I'm suggesting $100 to savings today, which keeps a cushion of about $45. Savings isn't spendable quickly, so you can move more later once payday deposits land.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $84.16 on January 6, counting $39.34 a day for everyday spending. By then there is BIRCHWOOD APTS RENT for $1,340.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $275.38, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'm not moving any money from checking to savings right now. Your checking balance is $1,878.22 after pending purchases. Rent of $1,340 leaves on Jan 4, before your first paycheck on Jan 7. With everyday spending at up to $39.34 a day, checking would dip to about $184 by Jan 6, which is below the one-week cushion of $275.38 needed. Moving money now would make that worse. Once the Jan 7 paycheck lands, checking will have room, and you can ask again then.",
+    "moves": []
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'm not moving any money from checking to savings right now. Your checking balance is $1,878.22 after pending purchases. Rent of $1,340 leaves on Jan 4, before your first paycheck on Jan 7. With everyday spending at up to $39.34 a day, checking would dip to about $184 by Jan 6, which is below the one-week cushion of $275.38 needed. Moving money now would make that worse. Once the Jan 7 paycheck lands, checking will have room, and you can ask again then.",
+  "moves": []
+ },
+ "sent_back": [
+  "Checking would get down to about $84.16 on January 6, counting $39.34 a day for everyday spending. By then there is BIRCHWOOD APTS RENT for $1,340.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $275.38, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I didn't move any money. Checking can't spare anything safely before your Jan 7 paycheck.\n\n- Checking is $1,878.22 after pending purchases.\n- Rent of $1,340 leaves on Jan 4, before your first paycheck on Jan 7.\n- At up to $39.34 a day for everyday spending, checking would drop to about $184 by Jan 6. That's below the one-week cushion of $275.38 the app requires.\n\nI've put an empty plan on your screen. Once the Jan 7 paycheck lands, checking will have room, and you can ask me again to move money then."
+}

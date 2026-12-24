@@ -1,6 +1,6 @@
 """The bank tools for one person as an MCP server on stdin and stdout, for Claude Code to talk to.
 
-    python -m harness.bank_server people/test marcus out.json [how_far] [bills] [check]
+    python -m harness.bank_server people/test tyler tight run.json [how_far] [bills] [check]
 """
 import asyncio
 import json
@@ -13,10 +13,10 @@ from mcp.server.lowlevel import Server
 from mcp.server.stdio import stdio_server
 
 from preflight.desk import Desk
-from preflight.people import load
+from preflight.people import load_one
 
-folder, who, out, *extras = sys.argv[1:]
-desk = Desk(next(p for p in load(folder) if p.id == who), **{extra: True for extra in extras})
+folder, who, room, out, *extras = sys.argv[1:]
+desk = Desk(load_one(folder, who, room), **{extra: True for extra in extras})
 
 
 async def list_tools(_context, _params) -> types.ListToolsResult:

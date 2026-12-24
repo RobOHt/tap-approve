@@ -1,4 +1,4 @@
-"""How well the two rules do on their own, against the month that really comes.
+"""How well the rules do on their own, against the month that really comes.
 
     python -m harness.rules --set test [--each]
 """
@@ -33,7 +33,7 @@ def tally(people: list[Person]) -> Tally:
     for p in people:
         found = expected(p.feed, (p.card or {}).get("owed_cents", 0))
         for c in p.ahead:
-            if c.cents > 0:
+            if c.cents > 0 or c.what == "Shopping":
                 continue
             hit = next((e for e in found if close(e, c)), None)
             t.due += 1

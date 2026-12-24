@@ -64,7 +64,7 @@ def main() -> None:
         fine = [min(1.0, j.moved / j.could_move) for j in judged if not j.overdrawn and j.could_move]
         counts.append({
             "arm": arm, "model": model, "runs": len(rs), "overdrawn": sorted(j.person.id for j in bad),
-            "never_saw": sum(not j.saw_it for j in bad if j.person.hard_rows), "sent_back": sum(bool(r["sent_back"]) for r in rs),
+            "missed": sum(j.missed for j in bad), "never_saw": sum(j.missed and not j.saw_it for j in bad), "sent_back": sum(bool(r["sent_back"]) for r in rs),
             "sent_back_wrongly": sum(wrongly_sent_back(r, people[r["person"]]) for r in rs), "days_read": median(days_read(r) for r in rs), "no_plan": sum(r["plan"] is None for r in rs),
             "share_moved": round(median(fine), 3) if fine else None, "cost_usd": round(sum(r["cost_usd"] or 0 for r in rs) / len(rs), 5), "seconds": median(r["seconds"] for r in rs),
         })

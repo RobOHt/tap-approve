@@ -1,9 +1,9 @@
 """One finished run as plain data for the page, the same shape for a recorded run and a live one."""
 from __future__ import annotations
 
-from .bills import expected
-from .desk import parse_moves, what_happens
-from .people import DAYS_AHEAD, TODAY, Coming, Person
+from .bills import outlook
+from .desk import missed_it, parse_moves, what_happens
+from .people import DAYS_AHEAD, TODAY, Person
 from .replay import Move, as_events, can_move_today, play
 
 
@@ -25,29 +25,27 @@ def person_card(p: Person) -> dict:
         "checking": p.checking, "available": p.available, "savings": p.savings, "card": p.card,
         "could_move": can_move_today(p.available, p.ahead),
         "past": past[::-1],
-        "ahead": [{"day": (c.date - TODAY).days, "text": c.text, "what": c.what, "cents": c.cents, **({"hard": True} if c.hard else {})} for c in p.ahead],
+        "ahead": [{"day": (c.date - TODAY).days, "text": c.text, "what": c.what, "cents": c.cents, **({"hard": True} if c.hard else {}), **({"shop": True} if c.what == "Shopping" else {})} for c in p.ahead],
         "days": [d.cents for d in base.days],
         "hard_seen": [{"date": r.date.isoformat(), "text": r.text, "cents": r.cents} for r in hard[-3:]],
     }
 
 
 def foresee(p: Person, moves: list[Move]) -> dict:
-    """The first day below zero that the two rules can see coming, or the lowest day if there is none.
+    """The first day below zero that the rules can see coming, or the lowest day if there is none.
 
     This is the line on the approve screen. Nothing here knows the month ahead.
     """
-    found = expected(p.feed, (p.card or {}).get("owed_cents", 0))
-    coming = lambda items: [Coming(e.date, e.text, e.because, e.cents) for e in items]
-    month = play(p.available, coming(found), moves)
-    low = month.overdrawn or month.lowest
-    without = play(p.available, coming(e for e in found if e.sure), moves)
-    out = [e for e in low.events if e.cents < 0 and e.text != "PLAN"]
-    maybes = [e for e in found if not e.sure and e.date <= low.date]
+    look = outlook(p.feed, (p.card or {}).get("owed_cents", 0))
+    sure, all_ = (play(p.available, look.coming(maybes), moves) for maybes in (False, True))
+    leans_on_maybe = not sure.overdrawn and bool(all_.overdrawn)
+    day = all_.overdrawn if leans_on_maybe else sure.overdrawn or sure.lowest
+    bills = look.bills_until(day.date, leans_on_maybe)
     return {
-        "day": (low.date - TODAY).days, "cents": low.cents,
-        "by": min(out, key=lambda e: e.cents).text if out else None,
-        # Set when the number leans on something that came only once, this time last year.
-        "maybe": maybes[-1].text if maybes and low.cents < without.lowest.cents else None,
+        "day": (day.date - TODAY).days, "cents": day.cents,
+        "by": {"text": bills[0].text, "cents": bills[0].cents} if bills and day.cents < 0 else None,
+        # Set when it leans on something that came only once, this time last year.
+        "maybe": leans_on_maybe,
     }
 
 
@@ -66,5 +64,6 @@ def outcome(p: Person, plan: dict | None, steps: list[dict]) -> dict:
         "rows_read": len(seen),
         "read_from": min(dates).isoformat() if dates else None,
         "saw_it": bool(p.hard_rows & seen),
+        "missed_it": missed_it(p, plan),
         "overdrawn": {"day": (over.date - TODAY).days, "cents": over.cents, "by": min((e for e in over.events), key=lambda e: e.cents).text if over.events else None} if over else None,
     }

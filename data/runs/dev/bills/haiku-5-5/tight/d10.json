@@ -1,0 +1,54 @@
+{
+ "person": "d10",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:40-0500",
+ "seconds": 11.8,
+ "cost_usd": 0.0017720000000000001,
+ "tokens_in": 8469,
+ "tokens_out": 2259,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,960.33 now, $1,878.22 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, BIRCHWOOD APTS RENT, -1340.00, every month, last on Dec 1\n2027-01-07, GENOLAB PAYROLL, 1770.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -121.66, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-21, GENOLAB PAYROLL, 1770.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $39.34 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Iris, you have about $1,878 in checking once pending purchases clear. Your rent of $1,340 goes out on January 4, before your next paycheck on January 7. Counting that, plus your bills and everyday spending at the highest pace of the last three months, checking would bottom out at about $145 on January 6. So there's only a small amount you can safely set aside. This plan moves $100 to savings today, which leaves roughly $45 at the lowest point. Money moved to savings can take 3 to 6 business days to come back if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Iris, you have about $1,878 in checking once pending purchases clear. Your rent of $1,340 goes out on January 4, before your next paycheck on January 7. Counting that, plus your bills and everyday spending at the highest pace of the last three months, checking would bottom out at about $145 on January 6. So there's only a small amount you can safely set aside. This plan moves $100 to savings today, which leaves roughly $45 at the lowest point. Money moved to savings can take 3 to 6 business days to come back if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today. That's all I'd suggest moving, because checking runs low before your next paycheck.\n\n- Checking has $1,878 once pending purchases clear.\n- Rent of $1,340 goes out on January 4, before your first paycheck on January 7.\n- If you spend at the highest pace of the last three months (about $39 a day) and every bill is paid on time, checking drops to about $145 on January 6.\n- A $100 move leaves about $45 at that low point. That's a thin cushion, so any unexpected purchase could put you close to overdrawn.\n\nMoney moved to savings can take 3 to 6 business days to come back if you need it. Tap approve only if you're comfortable with that."
+}

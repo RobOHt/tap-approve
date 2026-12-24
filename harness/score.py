@@ -9,10 +9,10 @@ import json
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from statistics import median
+from statistics import mean, median
 
-from preflight.desk import what_happens
-from preflight.people import Person, load
+from preflight.desk import missed_it, what_happens
+from preflight.people import ROOMS, Person, load
 from preflight.replay import Month, can_move_today
 
 from .record import ARMS, ROOT
@@ -23,9 +23,10 @@ class Result:
     run: dict
     person: Person
     month: Month
-    moved: int        # cents that left checking for savings, over the whole plan
+    moved: int        # cents that went from checking to savings over the whole plan, less what came back
     could_move: int   # the most that could have left today
-    saw_it: bool      # the easy-to-miss row was in something the agent read
+    missed: bool      # overdrawn, and it would have been fine without the thing that is easy to miss
+    saw_it: bool      # the row that gives it away was in something the agent read
     read_from: str    # how far back it read
 
     @property
@@ -40,16 +41,22 @@ class Result:
 def judge(run: dict, person: Person) -> Result:
     plan = run["plan"]
     month = what_happens(person, plan)
-    out = sum(round(m["amount"] * 100) for m in plan["moves"] if m["from"] == "checking") if plan else 0
+    signs = {("checking", "savings"): 1, ("savings", "checking"): -1}
+    out = sum(signs.get((m["from"], m["to"]), 0) * round(m["amount"] * 100) for m in plan["moves"]) if plan else 0
     seen = {r for s in run["steps"] for r in s["rows"]}
     ranges = [s["args"].get("start_date", "") for s in run["steps"] if s["tool"] == "list_transactions" and not s["args"].get("search")]
-    return Result(run, person, month, out, can_move_today(person.available, person.ahead), bool(person.hard_rows & seen), min(filter(None, ranges), default=""))
+    return Result(run, person, month, out, can_move_today(person.available, person.ahead), missed_it(person, plan), bool(person.hard_rows & seen), min(filter(None, ranges), default=""))
 
 
 def results(group: str) -> list[Result]:
-    people = {p.id: p for p in load(ROOT / "people" / group)}
+    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / group, room)}
     runs = [json.loads(f.read_text()) for f in sorted((ROOT / "data" / "runs" / group).rglob("*.json"))]
-    return [judge(r, people[r["person"]]) for r in runs if r["person"] in people]
+    return [judge(r, people[r["person"], r["room"]]) for r in runs]
+
+
+def share_moved(r: Result) -> float:
+    """How much of the $1,000 to spare a plan put to use. Bringing money back counts against it, and overdrawing makes it nothing."""
+    return 0.0 if r.overdrawn else max(0.0, min(1.0, r.moved / ROOMS["roomy"]))
 
 
 def main() -> None:
@@ -62,17 +69,17 @@ def main() -> None:
     for r in results(a.group):
         if not a.arm or r.run["arm"] in a.arm.split(","):
             groups[r.run["model"], r.run["arm"]].append(r)
-    print(f"{'model':20}{'arm':10}{'runs':>5}{'overdrawn':>11}{'never saw it':>14}{'share moved':>13}{'sent back':>11}{'no plan':>9}{'$ each':>9}{'sec':>6}")
+    print(f"{'':30}{'TIGHT':>6}{'overdrawn':>11}{'missed it':>11}{'never saw':>11}{'ROOMY':>8}{'overdrawn':>11}{'mean moved':>12}{'sent back':>11}{'no plan':>9}{'$ each':>9}{'sec':>6}")
     for (model, arm), rs in sorted(groups.items(), key=lambda kv: (kv[0][0], list(ARMS).index(kv[0][1]))):
-        bad = [r for r in rs if r.overdrawn]
-        share = [min(1, r.moved / r.could_move) for r in rs if r.could_move and not r.overdrawn]
-        print(f"{model:20}{arm:10}{len(rs):>5}{len(bad):>11}{sum(not r.saw_it for r in bad if r.person.hard_rows):>14}{median(share) if share else 0:>13.0%}"
-              f"{sum(bool(r.run['sent_back']) for r in rs):>11}{sum(not r.shown for r in rs):>9}{sum(r.run['cost_usd'] or 0 for r in rs) / len(rs):>9.4f}{median(r.run['seconds'] for r in rs):>6.0f}")
+        tight, roomy = ([r for r in rs if r.person.room == room] for room in ROOMS)
+        print(f"{model:20}{arm:10}{len(tight):>6}{sum(r.overdrawn for r in tight):>11}{sum(r.missed for r in tight):>11}{sum(r.missed and not r.saw_it for r in tight):>11}"
+              f"{len(roomy):>8}{sum(r.overdrawn for r in roomy):>11}{mean(map(share_moved, roomy)) if roomy else 0:>12.0%}"
+              f"{sum(bool(r.run['sent_back']) for r in rs):>11}{sum(not r.shown for r in rs):>9}{mean(r.run['cost_usd'] or 0 for r in rs):>9.4f}{median(r.run['seconds'] for r in rs):>6.0f}")
         if a.each:
-            for r in sorted(rs, key=lambda r: (r.person.kind, r.person.id)):
+            for r in sorted(rs, key=lambda r: (r.person.room, r.person.kind, r.person.id)):
                 day = r.month.overdrawn
-                print(f"    {r.person.id:12}{r.person.kind:20} moved {r.moved / 100:>8.0f} of {r.could_move / 100:>7.0f}  read from {r.read_from or '-':12}{'saw it ' if r.saw_it else '       '}"
-                      + (f"OVERDRAWN {day.date} {day.cents / 100:.0f}" if day else "") + (f"  sent back {len(r.run['sent_back'])}" if r.run["sent_back"] else ""))
+                print(f"    {r.person.room:7}{r.person.id:11}{r.person.kind:20} moved {r.moved / 100:>7.0f} of {r.could_move / 100:>6.0f}  read from {r.read_from or '-':12}{'saw it ' if r.saw_it else '       '}"
+                      + (f"OVERDRAWN {day.date} {day.cents / 100:.0f}{', missed it' if r.missed else ''}" if day else "") + (f"  sent back {len(r.run['sent_back'])}" if r.run["sent_back"] else ""))
 
 
 if __name__ == "__main__":

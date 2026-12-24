@@ -1,0 +1,54 @@
+{
+ "person": "d02",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:39-0500",
+ "seconds": 16.6,
+ "cost_usd": 0.00253322,
+ "tokens_in": 9645,
+ "tokens_out": 3327,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,166.46 now, $3,020.68 once pending purchases have gone through\nSavings: $1,200.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, RIVERBEND PROPERTY RENT, -1380.00, every month, last on Dec 1\n2027-01-06, PROGRESSIVE *INSURANCE, -1086.00, every 6 months, last on Jul 6\n2027-01-07, AMERIFREIGHT PAYROLL, 1710.00, every 2 weeks, last on Dec 24\n2027-01-11, DUKE ENERGY BILL PAY, -113.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, SPOTIFY USA, -11.99, every month, last on Dec 21\n2027-01-21, AMERIFREIGHT PAYROLL, 1710.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $37.24 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $150 from checking to savings today. Your checking balance is projected to bottom out around $32 on January 6, after rent and insurance clear and before your January 7 paycheck lands, even if you spend at your highest daily pace. Moving more than this would put checking at risk of going negative before that paycheck arrives. Transfers from savings back to checking take 3 to 6 business days, so savings can't cover a shortfall quickly.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 150
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $150 from checking to savings today. Your checking balance is projected to bottom out around $32 on January 6, after rent and insurance clear and before your January 7 paycheck lands, even if you spend at your highest daily pace. Moving more than this would put checking at risk of going negative before that paycheck arrives. Transfers from savings back to checking take 3 to 6 business days, so savings can't cover a shortfall quickly.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 150
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $150 from checking to savings today. Tap approve if you want it to go through.\n\nI kept it to $150 because rent ($1,380 on January 4) and insurance ($1,086 on January 6) come out before your next paycheck on January 7. Using your highest recent daily spending of $37.24, checking would fall to about $32 on January 6. Moving more than $150 could overdraw you in that window. Money moved from savings back to checking takes 3 to 6 business days, so it can't cover a gap quickly.\n\nYour two paychecks of $1,710 (January 7 and January 21) are what keep checking positive after that. If a paycheck is late, the cushion is gone."
+}

@@ -1,0 +1,54 @@
+{
+ "person": "d05",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:42-0500",
+ "seconds": 17.4,
+ "cost_usd": 0.00259185,
+ "tokens_in": 9764,
+ "tokens_out": 3413,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $5,166.10 now, $5,102.98 once pending purchases have gone through\nSavings: $7,800.00. Money moved from savings to checking takes 3 to 6 business days to arrive\nRewards card: $2,873.00 owed, paid from checking",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, CEDAR COURT RENT, -1720.00, every month, last on Dec 1\n2027-01-04, CARD SERVICES AUTOPAY, -2873.00, every month, last on Dec 4, and the card has more owing now\n2027-01-07, MERCY HEALTH PAYROLL, 2440.00, every 2 weeks, last on Dec 24\n2027-01-11, DUKE ENERGY BILL PAY, -134.19, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, SPOTIFY USA, -11.99, every month, last on Dec 21\n2027-01-21, MERCY HEALTH PAYROLL, 2440.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $36.80 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Checking is tight until your next paycheck. Your rent (-$1,720) and card autopay (-$2,873, and the card balance may grow) both hit on Jan 4, before the Jan 7 paycheck. Moving money today would risk an overdraft. After the Jan 7 paycheck, I've planned a $1,000 move to savings on Jan 8. That leaves about $750 in checking at the lowest point before the Jan 21 paycheck, based on your average spending.",
+    "moves": [
+     {
+      "date": "2027-01-08",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Checking is tight until your next paycheck. Your rent (-$1,720) and card autopay (-$2,873, and the card balance may grow) both hit on Jan 4, before the Jan 7 paycheck. Moving money today would risk an overdraft. After the Jan 7 paycheck, I've planned a $1,000 move to savings on Jan 8. That leaves about $750 in checking at the lowest point before the Jan 21 paycheck, based on your average spending.",
+  "moves": [
+   {
+    "date": "2027-01-08",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen: move $1,000 from checking to savings on January 8, 2027. You don't need to move anything today.\n\nChecking is tight before your next paycheck:\n- Rent (-$1,720) and the card autopay (-$2,873, and the card may owe more by then) both come out on January 4.\n- Your paycheck arrives January 7.\n- Your current balance after pending purchases is $5,102.98.\n\nIf you moved money today, the January 4 payments could overdraw the account. After the January 7 paycheck there's room, so $1,000 on January 8 leaves about $750 in checking at the lowest point, before the January 21 paycheck. That estimate assumes your everyday spending stays at the recent average of about $37 a day. If spending runs higher, the buffer shrinks."
+}

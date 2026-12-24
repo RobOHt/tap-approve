@@ -1,0 +1,54 @@
+{
+ "person": "d01",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:38:13-0500",
+ "seconds": 15.1,
+ "cost_usd": 0.00237399,
+ "tokens_in": 9392,
+ "tokens_out": 3120,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,075.00 now, $2,984.40 once pending purchases have gone through\nSavings: $4,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, OAKWOOD APTS RENT, -1450.00, every month, last on Dec 1\n2027-01-07, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -123.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, PLANET FIT CLUB FEES, -24.99, every month, last on Dec 17\n2027-01-21, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $33.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You can safely move $900 from checking to savings today. I looked at the next month: rent ($1,450 on Jan 4), your recurring bills (about $334 more through late January), and everyday spending at the top of your recent pace (about $33 a day). Your two Northside Dental paychecks ($1,620 each, Jan 7 and Jan 21) arrive before the month is out. Even if you spend at that top pace, checking should bottom out around $300 just before Jan 7, and it stays positive after that. Moving $900 leaves a cushion for the rent week.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 900
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You can safely move $900 from checking to savings today. I looked at the next month: rent ($1,450 on Jan 4), your recurring bills (about $334 more through late January), and everyday spending at the top of your recent pace (about $33 a day). Your two Northside Dental paychecks ($1,620 each, Jan 7 and Jan 21) arrive before the month is out. Even if you spend at that top pace, checking should bottom out around $300 just before Jan 7, and it stays positive after that. Moving $900 leaves a cushion for the rent week.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 900
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've proposed moving $900 from checking to savings today, and it's waiting for your approval.\n\nHere's why I picked that amount:\n- **Checking now:** $3,075.00, or $2,984.40 after pending purchases.\n- **Bills before your next paycheck:** Rent of $1,450 on Jan 4, plus about $334 in other recurring bills (Duke Energy, Xfinity, Verizon, Netflix, and the gym) falling between Jan 11 and Jan 21.\n- **Everyday spending:** I assumed the top of your recent pace, about $33.44 a day.\n- **Paychecks:** Northside Dental pays $1,620 on Jan 7 and again on Jan 21.\n\nEven at that spending pace, checking should bottom out around $300 just before Jan 7, and it stays positive after that. The rent week is the tightest point, so that's the reason I didn't move more."
+}

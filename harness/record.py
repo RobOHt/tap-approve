@@ -18,7 +18,7 @@ import time
 from pathlib import Path
 
 from preflight.desk import LOOK_BACK, SYSTEM, task
-from preflight.people import load
+from preflight.people import ROOMS, load
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -29,18 +29,19 @@ ARMS = {
     "sentence": {"look_back": True},
     "bills": {"tools": ["bills"]},
     "check": {"tools": ["check"]},
+    "both": {"tools": ["bills", "check"]},
 }
 
 
-def run_path(group: str, arm: str, model: str, person: str, take: int = 1) -> Path:
-    return ROOT / "data" / "runs" / group / arm / model.removeprefix("claude-") / f"{person}{'' if take == 1 else f'.{take}'}.json"
+def run_path(group: str, arm: str, model: str, room: str, person: str) -> Path:
+    return ROOT / "data" / "runs" / group / arm / model.removeprefix("claude-") / room / f"{person}.json"
 
 
-async def record(group: str, person, arm: str, model: str, take: int = 1) -> dict:
+async def record(group: str, person, arm: str, model: str) -> dict:
     how = ARMS[arm]
     with tempfile.TemporaryDirectory() as scratch:
         log = Path(scratch) / "log.json"
-        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(ROOT / "people" / group), person.id, str(log), *how.get("tools", [])], "env": {"PYTHONPATH": str(ROOT)}}
+        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(ROOT / "people" / group), person.id, person.room, str(log), *how.get("tools", [])], "env": {"PYTHONPATH": str(ROOT)}}
         args = [
             "claude", "-p", "--model", model, "--output-format", "json",
             "--system-prompt", SYSTEM + ("\n" + LOOK_BACK if how.get("look_back") else ""),
@@ -64,7 +65,7 @@ async def record(group: str, person, arm: str, model: str, take: int = 1) -> dic
             raise RuntimeError("the agent never proposed a plan")
     usage = reply.get("usage", {})
     return {
-        "person": person.id, "arm": arm, "model": model, "take": take, "recorded": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "person": person.id, "room": person.room, "arm": arm, "model": model, "recorded": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "seconds": round(time.time() - started, 1), "cost_usd": reply.get("total_cost_usd"),
         "tokens_in": sum(usage.get(k, 0) for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")), "tokens_out": usage.get("output_tokens"),
         **done, "last_words": reply.get("result", ""),
@@ -76,22 +77,22 @@ async def main() -> None:
     parser.add_argument("--set", dest="group", default="dev")
     parser.add_argument("--arm", default="plain", help="one or more of " + ", ".join(ARMS))
     parser.add_argument("--model", default="claude-haiku-5-5")
-    parser.add_argument("--takes", type=int, default=1)
+    parser.add_argument("--room", default=",".join(ROOMS))
     parser.add_argument("--jobs", type=int, default=16)
     parser.add_argument("people", nargs="*")
     a = parser.parse_args()
-    people = [p for p in load(ROOT / "people" / a.group) if not a.people or p.id in a.people]
-    todo = [(p, arm, model, take) for arm in a.arm.split(",") for model in a.model.split(",") for take in range(1, a.takes + 1) for p in people]
-    todo = [t for t in todo if not run_path(a.group, t[1], t[2], t[0].id, t[3]).exists()]
+    people = [p for room in a.room.split(",") for p in load(ROOT / "people" / a.group, room) if not a.people or p.id in a.people]
+    todo = [(p, arm, model) for arm in a.arm.split(",") for model in a.model.split(",") for p in people]
+    todo = [(p, arm, model) for p, arm, model in todo if not run_path(a.group, arm, model, p.room, p.id).exists()]
     print(f"{len(todo)} runs to record", flush=True)
     slots, failed, cost = asyncio.Semaphore(a.jobs), 0, 0.0
 
-    async def one(person, arm, model, take):
+    async def one(person, arm, model):
         nonlocal failed, cost
         async with slots:
             for attempt in (1, 2, 3):
                 try:
-                    run = await record(a.group, person, arm, model, take)
+                    run = await record(a.group, person, arm, model)
                     break
                 except (RuntimeError, asyncio.TimeoutError) as problem:
                     print(f"  {person.id} {arm} {model} try {attempt}: {problem!r}", flush=True)
@@ -99,7 +100,7 @@ async def main() -> None:
                 failed += 1
                 return
         cost += run["cost_usd"] or 0
-        path = run_path(a.group, arm, model, person.id, take)
+        path = run_path(a.group, arm, model, person.room, person.id)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(run, indent=1) + "\n")
 

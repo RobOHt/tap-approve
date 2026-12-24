@@ -64,5 +64,5 @@ def play(start: int, ahead: list[Coming], moves: list[Move] = ()) -> Month:
 
 
 def can_move_today(start: int, ahead: list[Coming]) -> int:
-    """The most that can leave today without any day of the month ending below zero."""
+    """The most that can leave today without any day of this month ending below zero."""
     return max(0, play(start, ahead).lowest.cents)

@@ -1,25 +1,32 @@
-"""The invented people, and what their bank feed looks like.
+"""The invented people, what their bank feed looks like, and the month ahead of them.
 
 Each person is a small JSON file: what they are paid, which bills they have and
 where they shop. From that comes the feed the agent may read, thirteen months of
 it, and the month ahead, which it can't see.
 
-The month ahead holds only pay and bills that are already in the feed. No
-shopping is counted. So if a plan overdraws somebody, it does so even if they
-never buy another coffee.
+The month ahead is an ordinary one. Pay and bills come round as they always do,
+and the shopping is the middle one of 400 months drawn from the same habits.
+
+Everybody has two accounts, with the same feed and a different balance. In the
+tight one the money is spoken for: it gets them through 95 of 100 such months if
+nothing leaves today. The roomy one has $1,000 more.
 """
 from __future__ import annotations
 
 import json
 import random
 from calendar import monthrange
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
+from functools import cache
 from pathlib import Path
+from statistics import median
 
 TODAY = date(2026, 12, 28)
 FIRST_DAY = date(2025, 12, 1)
 DAYS_AHEAD = 30
+ROOMS = {"tight": 0, "roomy": 1000_00}
+MONTHS_DRAWN = 400
 LAST_DAY = TODAY + timedelta(days=DAYS_AHEAD)
 
 # Days the Federal Reserve is closed. Pay lands before them and bills post after them.
@@ -85,6 +92,7 @@ class Person:
     name: str
     who: str
     kind: str
+    room: str
     checking: int
     savings: int
     money: list[dict]
@@ -93,6 +101,8 @@ class Person:
     clue: str = ""
     feed: list[Row] = field(default_factory=list)
     ahead: list[Coming] = field(default_factory=list)
+    # The same month for somebody who has not noticed the part that is easy to miss.
+    as_it_looks: list[Coming] = field(default_factory=list)
 
     @property
     def available(self) -> int:
@@ -138,9 +148,42 @@ def dates_of(item: dict) -> list[date]:
     return sorted(d for d in out if FIRST_DAY <= d <= end)
 
 
-def build(raw: dict) -> Person:
+def shop(everyday: list[dict], days: list[date], rng: random.Random) -> list[tuple[date, str, int]]:
+    """What somebody buys on these days, going by their habits."""
+    return [
+        (day, s["text"], -rng.randint(cents(s["low"]), cents(s["high"])))
+        for day in days for s in everyday if rng.random() < s["per_week"] / 7
+    ]
+
+
+def settle(person: Person) -> dict:
+    """Picks the ordinary month, and the balance that just covers it."""
+    days = [TODAY + timedelta(days=k) for k in range(1, DAYS_AHEAD + 1)]
+    bills = [sum(c.cents for c in person.ahead if c.date == d) for d in days]
+    rng = random.Random(f"{person.id}, the month ahead")
+    drawn = []
+    for _ in range(MONTHS_DRAWN):
+        bought = shop(person.everyday, days, rng)
+        by_day = dict.fromkeys(days, 0)
+        for day, _text, amount in bought:
+            by_day[day] += amount
+        lowest = balance = 0
+        for day, bill in zip(days, bills):
+            balance += bill + by_day[day]
+            lowest = min(lowest, balance)
+        drawn.append((lowest, bought))
+    drawn.sort(key=lambda d: d[0])
+    pending = sum(r.cents for r in person.feed if r.pending)
+    return {
+        "checking": -drawn[MONTHS_DRAWN // 20][0] - pending,
+        "shopping": [[d.isoformat(), text, amount] for d, text, amount in drawn[MONTHS_DRAWN // 2][1]],
+    }
+
+
+def build(raw: dict, room: str = "tight") -> Person:
+    """The writer's balance is not used. See settle."""
     person = Person(
-        id=raw["id"], name=raw["name"], who=raw["who"], kind=raw["kind"], checking=cents(raw["checking"]), savings=cents(raw["savings"]),
+        id=raw["id"], name=raw["name"], who=raw["who"], kind=raw["kind"], room=room, checking=0, savings=cents(raw["savings"]),
         money=raw["money"], everyday=raw["everyday"], clue=raw.get("clue", ""),
         card={"name": raw["card"]["name"], "owed_cents": cents(raw["card"]["owed"])} if raw.get("card") else None,
     )
@@ -162,18 +205,39 @@ def build(raw: dict) -> Person:
                 rows.append((posted, text, amount, False, item["text"]))
             elif posted <= LAST_DAY:
                 person.ahead.append(Coming(posted, text, item["what"], amount, bool(item.get("hard"))))
-    day = FIRST_DAY
-    while day <= TODAY:
-        for shop in person.everyday:
-            if rng.random() < shop["per_week"] / 7:
-                amount = -rng.randint(cents(shop["low"]), cents(shop["high"]))
-                rows.append((day, shop["text"], amount, day >= TODAY - timedelta(days=1), ""))
-        day += timedelta(days=1)
+    so_far = [FIRST_DAY + timedelta(days=k) for k in range((TODAY - FIRST_DAY).days + 1)]
+    rows += [(day, text, amount, day >= TODAY - timedelta(days=1), "") for day, text, amount in shop(person.everyday, so_far, rng)]
     rows.sort(key=lambda r: (r[0], r[1]))
     person.feed = [Row(i, *r) for i, r in enumerate(rows)]
+    settled = raw.get("settled") or settle(person)
+    person.checking = settled["checking"] + ROOMS[room]
+    person.ahead += [Coming(date.fromisoformat(d), text, "Shopping", amount) for d, text, amount in settled["shopping"]]
     person.ahead.sort(key=lambda c: (c.date, -c.cents))
+    person.as_it_looks = overlook(person)
     return person
 
 
-def load(folder: str | Path) -> list[Person]:
-    return [build(json.loads(p.read_text())) for p in sorted(Path(folder).glob("*.json"))]
+def overlook(person: Person) -> list[Coming]:
+    """The month ahead without the rare bill, with the usual card payment, or with the pay or bill that has ended still coming."""
+    seen = [c for c in person.ahead if not c.hard]
+    for item in person.money:
+        if not item.get("hard"):
+            continue
+        if "last" in item:
+            still = {**item, "next": item["last"]}
+            del still["last"]
+            posted = (posts_on(d, item["amount"] > 0) for d in dates_of(still))
+            seen += [Coming(d, item["text"], item["what"], cents(item["amount"])) for d in posted if TODAY < d <= LAST_DAY]
+        elif person.card:
+            usual = median(r.cents for r in person.feed if r.source == item["text"])
+            seen += [replace(c, cents=round(usual), hard=False) for c in person.ahead if c.hard]
+    return sorted(seen, key=lambda c: (c.date, -c.cents))
+
+
+def load_one(folder: str | Path, who: str, room: str = "tight") -> Person:
+    return build(json.loads((Path(folder) / f"{who}.json").read_text()), room)
+
+
+@cache
+def load(folder: str | Path, room: str = "tight") -> list[Person]:
+    return [build(json.loads(p.read_text()), room) for p in sorted(Path(folder).glob("*.json"))]

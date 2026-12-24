@@ -1,0 +1,54 @@
+{
+ "person": "d07",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:41-0500",
+ "seconds": 13.4,
+ "cost_usd": 0.00202017,
+ "tokens_in": 8710,
+ "tokens_out": 2654,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,087.22 now, $2,087.22 once pending purchases have gone through\nSavings: $3,300.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, CHECK 1161, -1560.00, every month, last on Dec 4\n2027-01-07, VOLTLINE ELECTRIC PAYROLL, 2060.00, every 2 weeks, last on Dec 24\n2027-01-11, DUKE ENERGY BILL PAY, -136.95, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, SPOTIFY USA, -11.99, every month, last on Dec 21\n2027-01-21, VOLTLINE ELECTRIC PAYROLL, 2060.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $37.66 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "You have $2,087.22 in checking. Your biggest bill is the $1,560 check that clears on Jan 4, and your paychecks of $2,060 arrive Jan 7 and Jan 21. The lowest point in checking before the Jan 7 paycheck comes after the check clears and a week of spending, around $150 if you spend at your highest recent daily pace. Moving $100 to savings leaves roughly $50 in that worst case, so checking should stay positive. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it sooner.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "You have $2,087.22 in checking. Your biggest bill is the $1,560 check that clears on Jan 4, and your paychecks of $2,060 arrive Jan 7 and Jan 21. The lowest point in checking before the Jan 7 paycheck comes after the check clears and a week of spending, around $150 if you spend at your highest recent daily pace. Moving $100 to savings leaves roughly $50 in that worst case, so checking should stay positive. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it sooner.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today. It's the only move I'd make, since money you need for the next month is mostly tied up in upcoming bills and everyday spending.\n\nHere's the reasoning. Your checking balance is $2,087.22. Between now and Jan 27, the main outflows are:\n- $1,560 check clearing on Jan 4\n- $136.95 Duke Energy (Jan 11), $89 Xfinity (Jan 14), $11.99 Spotify (Jan 19), $78.40 Verizon (Jan 21)\n- About $37.66 a day for groceries, gas, and other spending\n\nYour two $2,060 paychecks arrive Jan 7 and Jan 21. The tightest stretch is between the Jan 4 check and the Jan 7 paycheck. If you spend at your highest recent daily rate, checking would fall to about $150 before that paycheck. Moving $100 leaves about $50 in that worst case, so you shouldn't overdraw. Your actual spending may be lower, which would leave more room.\n\nIf you need that $100 back before the next paycheck, a transfer from savings to checking takes 3 to 6 business days."
+}

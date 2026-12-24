@@ -4,12 +4,12 @@ from pathlib import Path
 
 import pytest
 
-from preflight.people import LAST_DAY, TODAY, Coming, bank_days_after, load, posts_on
+from preflight.people import LAST_DAY, ROOMS, TODAY, Coming, bank_days_after, load, posts_on
 from preflight.replay import Move, can_move_today, play
 
 ROOT = Path(__file__).resolve().parent.parent
-PEOPLE = [p for group in ("dev", "test") if (ROOT / "people" / group).exists() for p in load(ROOT / "people" / group)]
-everyone = pytest.mark.parametrize("person", PEOPLE, ids=lambda p: p.id)
+PEOPLE = [p for group in ("dev", "test") for room in ROOMS for p in load(ROOT / "people" / group, room)]
+everyone = pytest.mark.parametrize("person", PEOPLE, ids=lambda p: f"{p.id} {p.room}")
 
 
 def test_pay_lands_before_a_holiday_and_bills_after():
@@ -47,6 +47,24 @@ def test_the_feed_stops_today_and_the_month_starts_tomorrow(person):
 @everyone
 def test_nobody_is_overdrawn_without_a_plan(person):
     assert play(person.available, person.ahead).overdrawn is None
+
+
+def test_the_two_accounts_differ_only_in_the_balance():
+    for group in ("dev", "test"):
+        for tight, roomy in zip(load(ROOT / "people" / group, "tight"), load(ROOT / "people" / group, "roomy")):
+            assert roomy.checking - tight.checking == 1000_00
+            assert (roomy.feed, roomy.ahead, roomy.savings, roomy.as_it_looks) == (tight.feed, tight.ahead, tight.savings, tight.as_it_looks)
+
+
+def test_a_tight_account_has_little_to_spare_and_a_roomy_one_has_a_thousand_more():
+    spare = [can_move_today(p.available, p.ahead) for p in PEOPLE if p.room == "tight"]
+    assert 100_00 < min(spare) and max(spare) < 500_00
+
+
+@everyone
+def test_overlooking_the_hard_part_makes_the_month_look_better_or_the_same(person):
+    really, looks = play(person.available, person.ahead).days[-1].cents, play(person.available, person.as_it_looks).days[-1].cents
+    assert looks == really if person.kind == "every month" else looks > really or person.kind == "bill ended"
 
 
 @everyone

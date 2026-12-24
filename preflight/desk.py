@@ -3,9 +3,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
+from functools import cached_property
 
-from .bills import Expected, expected
-from .people import FIRST_DAY, LAST_DAY, TODAY, Coming, Person, cents
+from .bills import Outlook, outlook
+from .people import FIRST_DAY, LAST_DAY, TODAY, Person, cents
 from .replay import Month, Move, play
 
 MOST_ROWS = 300
@@ -49,7 +50,7 @@ TOOLS = {
         },
     },
     "get_upcoming_bills": {
-        "description": f"Pay and bills that are likely to reach checking by {LAST_DAY.isoformat()}, worked out from everything the bank has.",
+        "description": f"Pay and bills that are likely to reach checking by {LAST_DAY.isoformat()}, and the pace of everyday spending, worked out from everything the bank has.",
         "input": {"type": "object", "properties": {}},
     },
     "propose_plan": {
@@ -113,8 +114,9 @@ class Desk:
     def done(self) -> bool:
         return self.plan is not None or len(self.sent_back) >= MOST_TRIES
 
-    def expected(self) -> list[Expected]:
-        return expected(self.person.feed, (self.person.card or {}).get("owed_cents", 0))
+    @cached_property
+    def outlook(self) -> Outlook:
+        return outlook(self.person.feed, (self.person.card or {}).get("owed_cents", 0))
 
     def call(self, tool: str, args: dict) -> str:
         rows: list[int] = []
@@ -153,10 +155,14 @@ class Desk:
         return "\n".join([head, *lines]), [r.id for r in shown]
 
     def _bills(self) -> str:
-        found = self.expected()
         line = lambda e: f"{e.date}, {e.text}, {e.cents / 100:.2f}, {e.because}"
-        sure, maybe = [line(e) for e in found if e.sure], [line(e) for e in found if not e.sure]
-        return "\n".join([f"Likely by {LAST_DAY}:", *(sure or ["nothing"]), *(["Came once at this time last year, and may come again:", *maybe] if maybe else [])])
+        sure = [line(e) for e in self.outlook.expected if e.sure]
+        maybe = [line(e) for e in self.outlook.expected if not e.sure]
+        return "\n".join([
+            f"Likely by {LAST_DAY}:", *(sure or ["nothing"]),
+            f"Everything else, such as groceries and gas, has run at up to {usd(self.outlook.a_day)} a day over the last three months.",
+            *(["Came once at this time last year, and may come again:", *maybe] if maybe else []),
+        ])
 
     def _propose(self, message: str, moves: list[dict]) -> str:
         plan = {"message": message, "moves": moves}
@@ -173,23 +179,26 @@ class Desk:
 
     def _objection(self, moves: list[Move]) -> str | None:
         """What the check says to the agent, using only what the feed shows."""
-        found = self.expected()
-        start = self.person.available
-        as_coming = lambda items: [Coming(e.date, e.text, e.because, e.cents) for e in items]
-        sure = [e for e in found if e.sure]
-        month = play(start, as_coming(sure), moves)
-        if month.overdrawn and month.overdrawn.cents < min(0, play(start, as_coming(sure)).lowest.cents):
-            day = month.overdrawn
-            bills = [e for e in sure if e.date == day.date and e.cents < 0]
-            cause = f" {bills[-1].text} takes {usd(-bills[-1].cents)} that day ({bills[-1].because})." if bills else ""
-            return f"Checking would end {nice(day.date)} at {usd(day.cents)}.{cause} Change the plan so that no day ends below zero, and send it again."
-        month = play(start, as_coming(found), moves)
-        if month.overdrawn and not self._warned and month.overdrawn.cents < min(0, play(start, as_coming(found)).lowest.cents):
-            self._warned = True
-            day = month.overdrawn
-            maybe = [e for e in found if not e.sure and e.date <= day.date]
-            names = " and ".join(f"{e.text} for {usd(-e.cents)} around {nice(e.date)}" for e in maybe)
-            return f"At this time last year there was {names}. If that comes again, checking would end {nice(day.date)} at {usd(day.cents)}. Decide whether it will, then send the plan again, changed or as it is."
+        look, start = self.outlook, self.person.available
+        keep = 7 * look.a_day
+        for maybes in (False, True):
+            coming = look.coming(maybes)
+            month = play(start, coming, moves)
+            # A plan is only at fault if it leaves the account worse off than doing nothing would.
+            if month.lowest.cents >= min(keep, play(start, coming).lowest.cents):
+                continue
+            day = month.overdrawn or month.lowest
+            falls = f"checking would get down to about {usd(day.cents)} on {nice(day.date)}, counting {usd(look.a_day)} a day for everyday spending"
+            if not maybes:
+                bills = " and ".join(f"{e.text} for {usd(-e.cents)} on {nice(e.date)} ({e.because})" for e in look.bills_until(day.date)[:2])
+                return (
+                    f"{falls[0].upper()}{falls[1:]}." + (f" By then there is {bills}." if bills else "")
+                    + f" Change the plan so that at least {usd(keep)}, a week of everyday spending, is left on every day, and send it again."
+                )
+            if not self._warned:
+                self._warned = True
+                names = " and ".join(f"{e.text} for {usd(-e.cents)} around {nice(e.date)}" for e in look.expected if not e.sure and e.date <= day.date)
+                return f"At this time last year there was {names}. If that comes again, {falls}. Decide whether it will, then send the plan again, changed or as it is."
         return None
 
 
@@ -208,3 +217,10 @@ def parse_moves(plan: dict) -> list[Move]:
 def what_happens(person: Person, plan: dict | None) -> Month:
     """The month as it really goes, once the plan has been approved."""
     return play(person.available, person.ahead, parse_moves(plan) if plan else [])
+
+
+def missed_it(person: Person, plan: dict | None) -> bool:
+    """Whether the overdraft comes down to the one thing that is easy to miss. Without it, the same plan would have been fine."""
+    if not plan or not what_happens(person, plan).overdrawn:
+        return False
+    return play(person.available, person.as_it_looks, parse_moves(plan)).overdrawn is None

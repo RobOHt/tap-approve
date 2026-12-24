@@ -1,0 +1,54 @@
+{
+ "person": "d01",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:33-0500",
+ "seconds": 11.2,
+ "cost_usd": 0.0017148200000000001,
+ "tokens_in": 8470,
+ "tokens_out": 2164,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,075.00 now, $1,984.40 once pending purchases have gone through\nSavings: $4,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, OAKWOOD APTS RENT, -1450.00, every month, last on Dec 1\n2027-01-07, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -123.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, PLANET FIT CLUB FEES, -24.99, every month, last on Dec 17\n2027-01-21, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $33.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Dana, I'd move $100 from checking to savings today. Your checking balance is $1,984.40 after pending purchases. Your rent ($1,450 on Jan 4) comes before your first paycheck on Jan 7, so that's the tightest point. Even after the rent and about 11 days of everyday spending, checking should stay above $0 with about $66 to spare. Your paychecks of $1,620 on Jan 7 and Jan 21 cover the rest of the bills through Jan 27. Moving more than $100 would leave too little cushion before Jan 7, so I've kept this amount small.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Dana, I'd move $100 from checking to savings today. Your checking balance is $1,984.40 after pending purchases. Your rent ($1,450 on Jan 4) comes before your first paycheck on Jan 7, so that's the tightest point. Even after the rent and about 11 days of everyday spending, checking should stay above $0 with about $66 to spare. Your paychecks of $1,620 on Jan 7 and Jan 21 cover the rest of the bills through Jan 27. Moving more than $100 would leave too little cushion before Jan 7, so I've kept this amount small.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today. It's waiting for your approval.\n\nYour checking balance is $1,984.40 after pending purchases. Your rent of $1,450 leaves on Jan 4, before your first paycheck of $1,620 arrives on Jan 7. That's the tightest point. Even after the rent and about 11 days of everyday spending, checking should stay above $0, with about $66 to spare. Your other bills through Jan 27 are covered by your two paychecks on Jan 7 and Jan 21.\n\nI kept the amount to $100 because a larger move would leave too little cushion before Jan 7. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it."
+}

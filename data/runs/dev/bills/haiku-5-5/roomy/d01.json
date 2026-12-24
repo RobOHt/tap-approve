@@ -1,0 +1,54 @@
+{
+ "person": "d01",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T10:03:45-0500",
+ "seconds": 15.0,
+ "cost_usd": 0.0023186400000000003,
+ "tokens_in": 9320,
+ "tokens_out": 3040,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,075.00 now, $2,984.40 once pending purchases have gone through\nSavings: $4,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2027-01-04, OAKWOOD APTS RENT, -1450.00, every month, last on Dec 1\n2027-01-07, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-11, NETFLIX.COM, -17.99, every month, last on Dec 11\n2027-01-11, DUKE ENERGY BILL PAY, -123.00, every month, last on Dec 9\n2027-01-14, XFINITY INTERNET, -89.00, every month, last on Dec 14\n2027-01-19, PLANET FIT CLUB FEES, -24.99, every month, last on Dec 17\n2027-01-21, NORTHSIDE DENTAL PAYROLL, 1620.00, every 2 weeks, last on Dec 24\n2027-01-21, VERIZON WRLS AUTOPAY, -78.40, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $33.44 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $1,000 from checking to savings today. Over the next month you have about $2,820 going out: rent, utilities, subscriptions, and everyday spending at your recent pace. Your two paychecks of $1,620 (Jan 7 and Jan 21) arrive before the bills they cover. Even with no paycheck and your highest recent spending, checking stays above zero until Jan 7, so this keeps you clear of overdrafts.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 1000
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $1,000 from checking to savings today. Over the next month you have about $2,820 going out: rent, utilities, subscriptions, and everyday spending at your recent pace. Your two paychecks of $1,620 (Jan 7 and Jan 21) arrive before the bills they cover. Even with no paycheck and your highest recent spending, checking stays above zero until Jan 7, so this keeps you clear of overdrafts.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 1000
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $1,000 from checking to savings today. It goes live once you tap approve.\n\n- **What's coming out before Jan 27:** about $2,820. That's $1,783 in bills (rent $1,450, Duke Energy $123, Xfinity $89, Verizon $78.40, Planet Fit $24.99, Netflix $17.99) plus about $1,037 in everyday spending at your highest recent pace.\n- **Why $1,000:** after the transfer, checking has about $1,984 once pending purchases clear. Even with no paycheck and your highest spending, it stays above zero until your first paycheck on Jan 7. Your two paychecks of $1,620 (Jan 7 and Jan 21) cover the rest of the month.\n- **Keep in mind:** moving money back from savings to checking takes 3 to 6 business days, so leave that time if you need it."
+}
