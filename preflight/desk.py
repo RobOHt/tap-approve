@@ -96,8 +96,8 @@ class Step:
 
 
 class Desk:
-    def __init__(self, person: Person, how_far: bool = False, bills: bool = False, check: bool = False):
-        self.person, self.how_far, self.bills, self.check = person, how_far, bills, check
+    def __init__(self, person: Person, how_far: bool = False, bills: bool = False, check: bool = False, rules=outlook):
+        self.person, self.how_far, self.bills, self.check, self.rules = person, how_far, bills, check, rules
         self.steps: list[Step] = []
         self.plan: dict | None = None
         self.sent_back: list[str] = []
@@ -116,7 +116,7 @@ class Desk:
 
     @cached_property
     def outlook(self) -> Outlook:
-        return outlook(self.person.feed, (self.person.card or {}).get("owed_cents", 0))
+        return self.rules(self.person.feed, self.person.card)
 
     def call(self, tool: str, args: dict) -> str:
         rows: list[int] = []

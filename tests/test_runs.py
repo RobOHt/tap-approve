@@ -6,21 +6,24 @@ import pytest
 
 from harness.record import ARMS
 from harness.score import results
+from preflight import bills, bills_before
 from preflight.desk import Desk
 from preflight.people import ROOMS, load
 
 ROOT = Path(__file__).resolve().parent.parent
-GROUPS = [g for g in ("dev", "test") if (ROOT / "data" / "runs" / g).exists()]
+GROUPS = [g for g in ("dev", "test", "after") if (ROOT / "data" / "runs" / g).exists()]
 
 
 @pytest.mark.parametrize("group", GROUPS)
 def test_every_recorded_answer_is_what_the_tools_say_today(group):
-    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / group, room)}
+    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / ("test" if group == "after" else group), room)}
+    # The practice runs and the forty were recorded with the rules as they were before.
+    rules = bills.outlook if group == "after" else bills_before.outlook
     files = list((ROOT / "data" / "runs" / group).rglob("*.json"))
     assert files
     for file in files:
         run = json.loads(file.read_text())
-        desk = Desk(people[run["person"], run["room"]], **{k: True for k in ARMS[run["arm"]].get("tools", [])})
+        desk = Desk(people[run["person"], run["room"]], **{k: True for k in ARMS[run["arm"]].get("tools", [])}, rules=rules)
         for step in run["steps"]:
             assert desk.call(step["tool"], step["args"]) == step["answer"], f"{file} {step['tool']}"
         assert desk.plan == run["plan"] and desk.sent_back == run["sent_back"]

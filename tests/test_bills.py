@@ -1,6 +1,8 @@
 """The rules that find what is coming."""
 from datetime import date, timedelta
 
+import pytest
+
 from preflight.bills import a_day, expected, outlook, payee
 from preflight.people import TODAY, Row
 
@@ -13,8 +15,8 @@ def every(text, dollars, *days):
     return [(d, text, dollars) for d in days]
 
 
-def found(rows, **k):
-    return [(e.date.isoformat(), e.cents / 100, e.sure) for e in expected(feed(*rows), **k)]
+def found(rows, card=None):
+    return [(e.date.isoformat(), e.cents / 100, e.sure) for e in expected(feed(*rows), card)]
 
 
 def test_store_numbers_do_not_split_a_payee():
@@ -60,9 +62,47 @@ def test_the_careful_amount_is_the_largest_recent_bill_and_the_smallest_recent_p
     assert all(amount == 1950 for _, amount, _ in found(pay))
 
 
-def test_a_card_paid_in_full_takes_what_is_owed_now():
-    card = every("CARD SERVICES AUTOPAY", -950, "2026-10-05", "2026-11-04", "2026-12-04")
-    assert found(card, card_owed=287300) == [("2027-01-04", -2873, True)]
+PAID = [("2026-09-04", -1044), ("2026-10-05", -986), ("2026-11-04", -912), ("2026-12-04", -999)]
+
+
+@pytest.mark.parametrize("name, text", [
+    ("Rewards card", "CARD SERVICES AUTOPAY"), ("Amex Blue Cash Preferred", "AMEX EPAYMENT ACH PMT"), ("Citi Double Cash", "CITI AUTOPAY PAYMENT"),
+    ("Chase Sapphire Preferred", "CHASE CREDIT CRD AUTOPAY"), ("Capital One SavorOne", "CAPITAL ONE CRCARDPMT"),
+])
+def test_a_card_paid_in_full_takes_what_is_owed_now(name, text):
+    assert found([(d, text, c) for d, c in PAID], {"name": name, "owed_cents": 287300}) == [("2027-01-04", -2873, True)]
+
+
+def test_a_card_paid_a_little_at_a_time_takes_the_same_as_always():
+    paid = every("CAPITAL ONE CRCARDPMT", -125, "2026-10-13", "2026-11-13", "2026-12-14")
+    assert found(paid, {"name": "Capital One Quicksilver", "owed_cents": 231640}) == [("2027-01-13", -125, True)]
+
+
+def test_a_mortgage_at_the_same_bank_is_not_the_card():
+    home = every("CHASE MORTGAGE", -1290, "2026-10-01", "2026-11-02", "2026-12-01")
+    assert found(home, {"name": "Chase Freedom Unlimited", "owed_cents": 128455}) == [("2027-01-04", -1290, True)]
+
+
+def test_social_security_on_the_second_wednesday():
+    # November 11 is a bank holiday, so that one came a day early.
+    pay = every("SSA TREAS 310 XXSOC SEC", 1886, "2026-08-12", "2026-09-09", "2026-10-14", "2026-11-10", "2026-12-09")
+    assert found(pay) == [("2027-01-13", 1886, True)]
+
+
+def test_pay_on_the_fifth_and_the_twentieth_is_not_every_two_weeks():
+    pay = every("PIEDMONT OUTDOOR SALARY", 2522.85, "2026-09-04", "2026-09-18", "2026-10-05", "2026-10-20", "2026-11-05", "2026-11-20", "2026-12-04", "2026-12-18")
+    assert found(pay) == [("2027-01-05", 2522.85, True), ("2027-01-20", 2522.85, True)]
+
+
+def test_pay_on_the_fifteenth_and_the_last_day():
+    pay = every("HALVORSEN LAW PAYROLL", 2150, "2026-09-30", "2026-10-15", "2026-10-30", "2026-11-13", "2026-11-30", "2026-12-15")
+    assert found(pay) == [("2026-12-31", 2150, True), ("2027-01-15", 2150, True)]
+
+
+def test_a_holiday_does_not_shift_the_paydays_after_it():
+    # Every second Friday. Christmas Day was one, so that paycheck came on Thursday.
+    pay = every("GEM AIR HEATING PAYROLL", 1290, "2026-10-30", "2026-11-13", "2026-11-27", "2026-12-11", "2026-12-24")
+    assert found(pay) == [("2027-01-08", 1290, True), ("2027-01-22", 1290, True)]
 
 
 def test_nothing_is_expected_in_the_past():

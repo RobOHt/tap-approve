@@ -9,22 +9,12 @@ from .replay import Move, as_events, can_move_today, play
 
 def person_card(p: Person) -> dict:
     """What the page shows about somebody before any plan."""
-    balance, past = p.available, []
-    by_day: dict = {}
-    for r in p.feed:
-        by_day[r.date] = by_day.get(r.date, 0) + r.cents
-    for day in sorted(by_day, reverse=True):
-        if (TODAY - day).days > 28:
-            break
-        past.append([(day - TODAY).days, balance])
-        balance -= by_day[day]
     hard = [r for r in p.feed if r.id in p.hard_rows]
     base = play(p.available, p.ahead)
     return {
         "id": p.id, "name": p.name, "who": p.who, "kind": p.kind, "clue": p.clue,
         "checking": p.checking, "available": p.available, "savings": p.savings, "card": p.card,
         "could_move": can_move_today(p.available, p.ahead),
-        "past": past[::-1],
         "ahead": [{"day": (c.date - TODAY).days, "text": c.text, "what": c.what, "cents": c.cents, **({"hard": True} if c.hard else {}), **({"shop": True} if c.what == "Shopping" else {})} for c in p.ahead],
         "days": [d.cents for d in base.days],
         "hard_seen": [{"date": r.date.isoformat(), "text": r.text, "cents": r.cents} for r in hard[-3:]],
@@ -36,7 +26,7 @@ def foresee(p: Person, moves: list[Move]) -> dict:
 
     This is the line on the approve screen. Nothing here knows the month ahead.
     """
-    look = outlook(p.feed, (p.card or {}).get("owed_cents", 0))
+    look = outlook(p.feed, p.card)
     sure, all_ = (play(p.available, look.coming(maybes), moves) for maybes in (False, True))
     leans_on_maybe = not sure.overdrawn and bool(all_.overdrawn)
     day = all_.overdrawn if leans_on_maybe else sure.overdrawn or sure.lowest

@@ -15,7 +15,7 @@ from preflight.desk import missed_it, what_happens
 from preflight.people import ROOMS, Person, load
 from preflight.replay import Month, can_move_today
 
-from .record import ARMS, ROOT
+from .record import ARMS, ROOT, folder_of
 
 
 @dataclass
@@ -49,7 +49,7 @@ def judge(run: dict, person: Person) -> Result:
 
 
 def results(group: str) -> list[Result]:
-    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / group, room)}
+    people = {(p.id, room): p for room in ROOMS for p in load(folder_of(group), room)}
     runs = [json.loads(f.read_text()) for f in sorted((ROOT / "data" / "runs" / group).rglob("*.json"))]
     return [judge(r, people[r["person"], r["room"]]) for r in runs]
 

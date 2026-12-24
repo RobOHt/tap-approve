@@ -8,14 +8,14 @@ import argparse
 import json
 from datetime import date
 from pathlib import Path
-from statistics import median
+from statistics import mean, median
 
 from preflight.desk import REQUEST, parse_moves, what_happens
-from preflight.people import FIRST_DAY, TODAY, load
+from preflight.people import FIRST_DAY, ROOMS, TODAY, load
 from preflight.story import outcome, person_card
 
 from .record import ARMS, ROOT
-from .score import judge
+from .score import judge, share_moved
 
 SITE = ROOT / "web" / "public" / "data"
 FIRST = ROOT / "web" / "src" / "first.json"
@@ -47,9 +47,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--set", dest="group", default="test")
     a = parser.parse_args()
-    people = {p.id: p for p in load(ROOT / "people" / a.group)}
-    files = sorted((ROOT / "data" / "runs" / a.group).rglob("*.json"))
-    runs = [json.loads(f.read_text()) for f in files]
+    people = {(p.id, room): p for room in ROOMS for p in load(ROOT / "people" / a.group, room)}
+    runs = [json.loads(f.read_text()) for f in sorted((ROOT / "data" / "runs" / a.group).rglob("*.json"))]
     SITE.mkdir(parents=True, exist_ok=True)
     for old in SITE.glob("*.json"):
         old.unlink()
@@ -59,27 +58,32 @@ def main() -> None:
         groups.setdefault((run["arm"], run["model"]), []).append(run)
     counts, told = [], {}
     for (arm, model), rs in sorted(groups.items(), key=lambda kv: (kv[0][1], list(ARMS).index(kv[0][0]))):
-        judged = [judge(r, people[r["person"]]) for r in rs]
-        bad = [j for j in judged if j.overdrawn]
-        fine = [min(1.0, j.moved / j.could_move) for j in judged if not j.overdrawn and j.could_move]
+        judged = [judge(r, people[r["person"], r["room"]]) for r in rs]
+        tight, roomy = ([j for j in judged if j.person.room == room] for room in ROOMS)
         counts.append({
-            "arm": arm, "model": model, "runs": len(rs), "overdrawn": sorted(j.person.id for j in bad),
-            "missed": sum(j.missed for j in bad), "never_saw": sum(j.missed and not j.saw_it for j in bad), "sent_back": sum(bool(r["sent_back"]) for r in rs),
-            "sent_back_wrongly": sum(wrongly_sent_back(r, people[r["person"]]) for r in rs), "days_read": median(days_read(r) for r in rs), "no_plan": sum(r["plan"] is None for r in rs),
-            "share_moved": round(median(fine), 3) if fine else None, "cost_usd": round(sum(r["cost_usd"] or 0 for r in rs) / len(rs), 5), "seconds": median(r["seconds"] for r in rs),
+            "arm": arm, "model": model, "accounts": len(tight),
+            "tight": sorted(j.person.id for j in tight if j.overdrawn), "roomy": sorted(j.person.id for j in roomy if j.overdrawn),
+            "missed": sum(j.missed for j in tight), "never_saw": sum(j.missed and not j.saw_it for j in tight),
+            "moved": round(mean(map(share_moved, roomy)) * ROOMS["roomy"]) if roomy else 0,
+            "days_read": median(days_read(r) for r in rs), "opened_it": sum(j.saw_it for j in tight), "to_open": sum(bool(j.person.hard_rows) for j in tight),
+            "sent_back": sum(bool(r["sent_back"]) for r in rs), "sent_back_wrongly": sum(wrongly_sent_back(r, people[r["person"], r["room"]]) for r in rs),
+            "no_plan": sum(r["plan"] is None for r in rs),
+            "cost_usd": round(mean(r["cost_usd"] or 0 for r in rs), 5), "seconds": median(r["seconds"] for r in rs),
         })
-        shown = {
-            r["person"]: {"person": r["person"], "arm": arm, "model": model, "seconds": r["seconds"], "tries": tries(r), **outcome(people[r["person"]], r["plan"], r["steps"])}
-            for r in rs
-        }
+        shown: dict[str, dict] = {room: {} for room in ROOMS}
+        for r in rs:
+            shown[r["room"]][r["person"]] = {
+                "person": r["person"], "room": r["room"], "arm": arm, "model": model, "seconds": r["seconds"], "tries": tries(r),
+                **outcome(people[r["person"], r["room"]], r["plan"], r["steps"]),
+            }
         told[arm, model] = shown
         (SITE / f"{arm}-{model.removeprefix('claude-')}.json").write_text(json.dumps(shown, separators=(",", ":")))
 
     five = json.loads((ROOT / "data" / f"five-{a.group}.json").read_text())
     first = {
-        "today": TODAY.isoformat(), "request": REQUEST, "counts": counts,
-        "people": [person_card(p) for p in people.values()],
-        "five": [told[f["arm"], f["model"]][f["person"]] for f in five],
+        "today": TODAY.isoformat(), "request": REQUEST, "more": ROOMS["roomy"], "counts": counts,
+        "people": [person_card(p) for (_, room), p in people.items() if room == "tight"],
+        "five": [told[f["arm"], f["model"]][f["room"]][f["person"]] for f in five],
     }
     FIRST.write_text(json.dumps(first, separators=(",", ":")))
     print(f"{len(runs)} runs, first.json {FIRST.stat().st_size / 1024:.0f} KB, runs {sum(f.stat().st_size for f in SITE.glob('*.json')) / 1024:.0f} KB")
