@@ -3,14 +3,14 @@
  "name": "Mei",
  "who": "Tenant lawyer at a nonprofit in Oakland, paid twice a month",
  "kind": "once a year",
- "checking": 2097.72,
+ "checking": 2099.22,
  "savings": 12700,
  "clue": "The State Bar of California took $598 on Jan 13, and lawyers pay that every year to keep their license.",
  "money": [
   {
    "text": "EASTSHORE TENANT LAW DIR DEP",
    "what": "Paycheck",
-   "amount": 2271.39,
+   "amount": 2272.89,
    "every": "half month",
    "next": "2026-12-31"
   },
@@ -45,7 +45,7 @@
   {
    "text": "PG&E WEB ONLINE",
    "what": "Electricity and gas",
-   "amount": -118,
+   "amount": -121,
    "every": "month",
    "next": "2027-01-08",
    "vary": 44
@@ -108,7 +108,7 @@
    }
   },
   {
-   "text": "MARIN SPCA HOSPITAL",
+   "text": "EAST BAY SPCA CLINIC",
    "what": "Cat at the emergency vet",
    "on": {
     "2026-04-27": -864.25

@@ -3,14 +3,14 @@
  "name": "Vince",
  "who": "Elevator mechanic on Staten Island, paid every Thursday",
  "kind": "every three months",
- "checking": 4456.41,
+ "checking": 4455.48,
  "savings": 21500,
  "clue": "NYC Department of Finance took about $1,750 at the start of January, April, July and October.",
  "money": [
   {
    "text": "TRI BORO ELEVATOR PAYROLL",
    "what": "Paycheck",
-   "amount": 1716.25,
+   "amount": 1717.18,
    "every": "week",
    "next": "2026-12-31",
    "vary": 140
@@ -78,7 +78,7 @@
   {
    "text": "NATIONAL GRID NY",
    "what": "Gas heating",
-   "amount": -118,
+   "amount": -122,
    "every": "month",
    "next": "2027-01-19",
    "vary": 74

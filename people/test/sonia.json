@@ -3,14 +3,14 @@
  "name": "Sonia",
  "who": "Hair stylist in Nashville who rents a chair, card payouts every Monday",
  "kind": "uneven dates",
- "checking": 2770.8,
+ "checking": 2705.63,
  "savings": 6900,
  "clue": "The IRS was paid on Jan 15, Apr 15, Jun 15 and Sep 15, and the last part of the year is due on Jan 15.",
  "money": [
   {
    "text": "SQUARE INC TRANSFER",
    "what": "Client payments",
-   "amount": 1369.49,
+   "amount": 1364.06,
    "every": "week",
    "next": "2027-01-04",
    "vary": 290

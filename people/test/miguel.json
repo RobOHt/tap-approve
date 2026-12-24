@@ -3,14 +3,14 @@
  "name": "Miguel",
  "who": "Welder in Fort Worth, paid every Friday",
  "kind": "once a year",
- "checking": 3716.44,
+ "checking": 3714.82,
  "savings": 5600,
  "clue": "Tarrant County took $3,084.52 last January, on the 21st, and property tax in Texas is due once a year by the end of January.",
  "money": [
   {
    "text": "CLEAR FORK STEEL PAYROLL",
    "what": "Paycheck",
-   "amount": 936.32,
+   "amount": 936.86,
    "every": "week",
    "next": "2027-01-01",
    "vary": 140
@@ -86,7 +86,7 @@
   {
    "text": "ORKIN PEST CONTROL",
    "what": "Pest control, every three months",
-   "amount": -118,
+   "amount": -127,
    "every": "quarter",
    "next": "2027-02-09"
   },

@@ -3,14 +3,14 @@
  "name": "Greg",
  "who": "County road foreman in Duluth, Minnesota, paid every second Thursday",
  "kind": "uneven dates",
- "checking": 1612.73,
+ "checking": 1610.54,
  "savings": 5400,
  "clue": "The hockey club took money on Jan 9, Apr 20, Sep 11 and Oct 30, so the winter installment should come in early January again.",
  "money": [
   {
    "text": "LAKEHEAD COUNTY PAYROLL",
    "what": "Paycheck",
-   "amount": 1626.88,
+   "amount": 1625.07,
    "every": "2 weeks",
    "next": "2026-12-31",
    "vary": 120
@@ -81,7 +81,7 @@
   {
    "text": "MINNESOTA POWER",
    "what": "Electricity",
-   "amount": -118,
+   "amount": -114,
    "every": "month",
    "next": "2027-01-11",
    "vary": 30

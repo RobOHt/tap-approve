@@ -3,7 +3,7 @@
  "name": "Gloria",
  "who": "Retired flight attendant in Henderson, Nevada, Social Security and a pension",
  "kind": "every six months",
- "checking": 1791.72,
+ "checking": 1789.72,
  "savings": 15700,
  "clue": "Rancho Vista HOA was paid at the start of January and the start of July, $624 both times.",
  "money": [
@@ -66,7 +66,7 @@
   {
    "text": "COX COMM LAS VEGAS",
    "what": "Internet and TV",
-   "amount": -118,
+   "amount": -116,
    "every": "month",
    "next": "2027-01-11"
   },

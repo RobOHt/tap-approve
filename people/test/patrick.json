@@ -3,14 +3,14 @@
  "name": "Patrick",
  "who": "Union carpenter in Worcester, paid every Thursday",
  "kind": "bill ended",
- "checking": 2231.23,
+ "checking": 2229.89,
  "savings": 10400,
  "clue": "Maplewood took $1,650 at the start of every month until Nov 2, and nothing at all in December.",
  "money": [
   {
    "text": "BAY STATE INTERIORS PAY",
    "what": "Paycheck",
-   "amount": 1536.73,
+   "amount": 1538.07,
    "every": "week",
    "next": "2026-12-31",
    "vary": 95
@@ -48,7 +48,7 @@
   {
    "text": "EVERSOURCE GAS",
    "what": "Gas heating",
-   "amount": -118,
+   "amount": -124,
    "every": "month",
    "next": "2027-01-12",
    "vary": 76
