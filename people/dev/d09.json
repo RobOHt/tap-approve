@@ -1,0 +1,113 @@
+{
+ "id": "d09",
+ "name": "Victor",
+ "who": "Bus driver, paid every second Friday",
+ "kind": "every three months",
+ "checking": 2510,
+ "savings": 2900,
+ "clue": "Taken in January, April, July and October",
+ "money": [
+  {
+   "text": "METRO TRANSIT PAYROLL",
+   "what": "Paycheck",
+   "amount": 1890,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "CHASE MORTGAGE",
+   "what": "Mortgage",
+   "amount": -1290,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "LAKEVIEW HOA DUES",
+   "what": "Building dues, quarterly",
+   "amount": -690,
+   "every": "quarter",
+   "next": "2027-01-05",
+   "hard": true
+  },
+  {
+   "text": "VERIZON WRLS AUTOPAY",
+   "what": "Phone",
+   "amount": -78.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "XFINITY INTERNET",
+   "what": "Internet",
+   "amount": -89.0,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "DUKE ENERGY BILL PAY",
+   "what": "Electricity",
+   "amount": -118.0,
+   "every": "month",
+   "next": "2027-01-09",
+   "vary": 26.0
+  },
+  {
+   "text": "PLANET FIT CLUB FEES",
+   "what": "Gym",
+   "amount": -24.99,
+   "every": "month",
+   "next": "2027-01-17"
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0418",
+   "what": "Groceries",
+   "low": 28,
+   "high": 94,
+   "per_week": 1.6
+  },
+  {
+   "text": "SHELL OIL 57442",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHIPOTLE 1187",
+   "what": "Restaurant",
+   "low": 11,
+   "high": 26,
+   "per_week": 1.1
+  },
+  {
+   "text": "STARBUCKS STORE 08812",
+   "what": "Coffee",
+   "low": 4.8,
+   "high": 9.4,
+   "per_week": 2.2
+  },
+  {
+   "text": "TARGET T-2214",
+   "what": "Shopping",
+   "low": 15,
+   "high": 82,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 64,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #03377",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

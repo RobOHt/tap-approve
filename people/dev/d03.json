@@ -1,0 +1,121 @@
+{
+ "id": "d03",
+ "name": "Priya",
+ "who": "Freelance illustrator, paid when clients pay",
+ "kind": "uneven dates",
+ "checking": 7420,
+ "savings": 2600,
+ "clue": "Four times a year, last on Sep 15",
+ "money": [
+  {
+   "text": "STRIPE TRANSFER",
+   "what": "Client payment",
+   "on": {
+    "2026-01-22": 2890,
+    "2026-02-19": 3340,
+    "2026-03-25": 2710,
+    "2026-04-22": 3580,
+    "2026-05-20": 3010,
+    "2026-06-24": 2650,
+    "2026-07-22": 3620,
+    "2026-08-26": 3130,
+    "2026-09-23": 2980,
+    "2026-10-21": 3420,
+    "2026-11-25": 2790,
+    "2026-12-21": 3260
+   }
+  },
+  {
+   "text": "ZELLE TO R FERREIRA",
+   "what": "Rent",
+   "amount": -1650,
+   "every": "month",
+   "next": "2027-01-01",
+   "any_day": true
+  },
+  {
+   "text": "IRS USATAXPYMT",
+   "what": "Quarterly estimated tax",
+   "hard": true,
+   "on": {
+    "2026-01-15": -2840,
+    "2026-04-15": -2840,
+    "2026-06-15": -2840,
+    "2026-09-15": -2840,
+    "2027-01-15": -2840
+   }
+  },
+  {
+   "text": "VERIZON WRLS AUTOPAY",
+   "what": "Phone",
+   "amount": -78.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "XFINITY INTERNET",
+   "what": "Internet",
+   "amount": -89.0,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "APPLE.COM/BILL",
+   "what": "iCloud",
+   "amount": -2.99,
+   "every": "month",
+   "next": "2027-01-06"
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0418",
+   "what": "Groceries",
+   "low": 28,
+   "high": 94,
+   "per_week": 1.6
+  },
+  {
+   "text": "SHELL OIL 57442",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHIPOTLE 1187",
+   "what": "Restaurant",
+   "low": 11,
+   "high": 26,
+   "per_week": 1.1
+  },
+  {
+   "text": "STARBUCKS STORE 08812",
+   "what": "Coffee",
+   "low": 4.8,
+   "high": 9.4,
+   "per_week": 2.2
+  },
+  {
+   "text": "TARGET T-2214",
+   "what": "Shopping",
+   "low": 15,
+   "high": 82,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 64,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #03377",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

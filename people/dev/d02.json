@@ -1,0 +1,113 @@
+{
+ "id": "d02",
+ "name": "Marcus",
+ "who": "Warehouse lead, paid every second Friday",
+ "kind": "every six months",
+ "checking": 2640,
+ "savings": 1200,
+ "clue": "Paid on Jul 6 and Jan 6",
+ "money": [
+  {
+   "text": "AMERIFREIGHT PAYROLL",
+   "what": "Paycheck",
+   "amount": 1710,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "RIVERBEND PROPERTY RENT",
+   "what": "Rent",
+   "amount": -1380,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "PROGRESSIVE *INSURANCE",
+   "what": "Car insurance, six months",
+   "amount": -1086,
+   "every": "6 months",
+   "next": "2027-01-06",
+   "hard": true
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "VERIZON WRLS AUTOPAY",
+   "what": "Phone",
+   "amount": -78.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "XFINITY INTERNET",
+   "what": "Internet",
+   "amount": -89.0,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "DUKE ENERGY BILL PAY",
+   "what": "Electricity",
+   "amount": -118.0,
+   "every": "month",
+   "next": "2027-01-09",
+   "vary": 26.0
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0418",
+   "what": "Groceries",
+   "low": 28,
+   "high": 94,
+   "per_week": 1.6
+  },
+  {
+   "text": "SHELL OIL 57442",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHIPOTLE 1187",
+   "what": "Restaurant",
+   "low": 11,
+   "high": 26,
+   "per_week": 1.1
+  },
+  {
+   "text": "STARBUCKS STORE 08812",
+   "what": "Coffee",
+   "low": 4.8,
+   "high": 9.4,
+   "per_week": 2.2
+  },
+  {
+   "text": "TARGET T-2214",
+   "what": "Shopping",
+   "low": 15,
+   "high": 82,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 64,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #03377",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

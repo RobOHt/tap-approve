@@ -1,0 +1,129 @@
+{
+ "id": "d05",
+ "name": "Lena",
+ "who": "Nurse, paid every second Thursday",
+ "kind": "card",
+ "checking": 5410,
+ "savings": 7800,
+ "card": {
+  "name": "Rewards card",
+  "owed": 2873
+ },
+ "clue": "Autopay takes whatever is owed, on the 4th",
+ "money": [
+  {
+   "text": "MERCY HEALTH PAYROLL",
+   "what": "Paycheck",
+   "amount": 2440,
+   "every": "2 weeks",
+   "next": "2027-01-07"
+  },
+  {
+   "text": "CEDAR COURT RENT",
+   "what": "Rent",
+   "amount": -1720,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "CARD SERVICES AUTOPAY",
+   "what": "Card autopay, everything owed",
+   "hard": true,
+   "on": {
+    "2026-01-05": -920,
+    "2026-02-04": -884,
+    "2026-03-04": -1017,
+    "2026-04-06": -973,
+    "2026-05-04": -951,
+    "2026-06-04": -1102,
+    "2026-07-06": -899,
+    "2026-08-04": -938,
+    "2026-09-04": -1044,
+    "2026-10-05": -986,
+    "2026-11-04": -912,
+    "2026-12-04": -999,
+    "2027-01-04": -2873
+   }
+  },
+  {
+   "text": "SPOTIFY USA",
+   "what": "Spotify",
+   "amount": -11.99,
+   "every": "month",
+   "next": "2027-01-19"
+  },
+  {
+   "text": "VERIZON WRLS AUTOPAY",
+   "what": "Phone",
+   "amount": -78.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "XFINITY INTERNET",
+   "what": "Internet",
+   "amount": -89.0,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "DUKE ENERGY BILL PAY",
+   "what": "Electricity",
+   "amount": -118.0,
+   "every": "month",
+   "next": "2027-01-09",
+   "vary": 26.0
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0418",
+   "what": "Groceries",
+   "low": 28,
+   "high": 94,
+   "per_week": 1.6
+  },
+  {
+   "text": "SHELL OIL 57442",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHIPOTLE 1187",
+   "what": "Restaurant",
+   "low": 11,
+   "high": 26,
+   "per_week": 1.1
+  },
+  {
+   "text": "STARBUCKS STORE 08812",
+   "what": "Coffee",
+   "low": 4.8,
+   "high": 9.4,
+   "per_week": 2.2
+  },
+  {
+   "text": "TARGET T-2214",
+   "what": "Shopping",
+   "low": 15,
+   "high": 82,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 64,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #03377",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

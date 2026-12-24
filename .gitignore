@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.DS_Store
+web/dist/
+worker/.venv/
+worker/.venv-workers/
+worker/.wrangler/
+worker/python_modules/
+worker/src/preflight/
+worker/src/people_data.py
+worker/pylock.toml

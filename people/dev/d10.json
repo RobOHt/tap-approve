@@ -1,0 +1,113 @@
+{
+ "id": "d10",
+ "name": "Iris",
+ "who": "Lab technician, paid every second Friday",
+ "kind": "bill ended",
+ "checking": 2230,
+ "savings": 3100,
+ "clue": "The car loan was paid off in November",
+ "money": [
+  {
+   "text": "GENOLAB PAYROLL",
+   "what": "Paycheck",
+   "amount": 1770,
+   "every": "2 weeks",
+   "next": "2027-01-08"
+  },
+  {
+   "text": "BIRCHWOOD APTS RENT",
+   "what": "Rent",
+   "amount": -1340,
+   "every": "month",
+   "next": "2027-01-01"
+  },
+  {
+   "text": "FORD CREDIT",
+   "what": "Car loan",
+   "amount": -452,
+   "every": "month",
+   "last": "2026-11-18",
+   "hard": true
+  },
+  {
+   "text": "NETFLIX.COM",
+   "what": "Netflix",
+   "amount": -17.99,
+   "every": "month",
+   "next": "2027-01-11"
+  },
+  {
+   "text": "VERIZON WRLS AUTOPAY",
+   "what": "Phone",
+   "amount": -78.4,
+   "every": "month",
+   "next": "2027-01-21"
+  },
+  {
+   "text": "XFINITY INTERNET",
+   "what": "Internet",
+   "amount": -89.0,
+   "every": "month",
+   "next": "2027-01-14"
+  },
+  {
+   "text": "DUKE ENERGY BILL PAY",
+   "what": "Electricity",
+   "amount": -118.0,
+   "every": "month",
+   "next": "2027-01-09",
+   "vary": 26.0
+  }
+ ],
+ "everyday": [
+  {
+   "text": "KROGER #0418",
+   "what": "Groceries",
+   "low": 28,
+   "high": 94,
+   "per_week": 1.6
+  },
+  {
+   "text": "SHELL OIL 57442",
+   "what": "Gas",
+   "low": 26,
+   "high": 48,
+   "per_week": 0.9
+  },
+  {
+   "text": "CHIPOTLE 1187",
+   "what": "Restaurant",
+   "low": 11,
+   "high": 26,
+   "per_week": 1.1
+  },
+  {
+   "text": "STARBUCKS STORE 08812",
+   "what": "Coffee",
+   "low": 4.8,
+   "high": 9.4,
+   "per_week": 2.2
+  },
+  {
+   "text": "TARGET T-2214",
+   "what": "Shopping",
+   "low": 15,
+   "high": 82,
+   "per_week": 0.6
+  },
+  {
+   "text": "AMZN MKTP US",
+   "what": "Shopping",
+   "low": 11,
+   "high": 64,
+   "per_week": 0.9
+  },
+  {
+   "text": "CVS/PHARMACY #03377",
+   "what": "Pharmacy",
+   "low": 7,
+   "high": 33,
+   "per_week": 0.4
+  }
+ ]
+}

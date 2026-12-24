@@ -1,0 +1,13 @@
+[project]
+name = "tap-approve"
+version = "0.1.0"
+description = "What happens when you approve an AI agent's plan for somebody's money"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["mcp>=2", "pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
