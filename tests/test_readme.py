@@ -53,7 +53,9 @@ def test_the_counts_in_the_text():
         f"in {told['asked_january']} of 80 runs", f"went back for them {told['saw_january']} times", f"it sent back {last['sent_back']} plans, and {last['sent_back_wrongly']} of them",
     ):
         assert words in README, words
-    assert alone["saw_january"] == 0
+    year = one("test", "sentence")
+    assert f"overdrew {len(year['tight'])} people instead of {len(alone['tight'])}, at twice the price" in README and 2 <= year["cost_usd"] / alone["cost_usd"] < 2.3
+    assert year["saw_january"] == 80 and alone["saw_january"] == 0
     assert 18 < large["cost_usd"] / last["cost_usd"] < 22  # "about a twentieth of the price"
 
 

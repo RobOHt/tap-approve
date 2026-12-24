@@ -1,6 +1,8 @@
 """The bank tools for one person as an MCP server on stdin and stdout, for Claude Code to talk to.
 
-    python -m harness.bank_server people/test tyler tight run.json [how_far] [bills] [check]
+    python -m harness.bank_server people/test tyler tight run.json [how_far] [bills] [check] [before]
+
+before uses the rules as they were when the forty people were tested.
 """
 import asyncio
 import json
@@ -12,11 +14,13 @@ from mcp import types
 from mcp.server.lowlevel import Server
 from mcp.server.stdio import stdio_server
 
+from preflight import bills, bills_before
 from preflight.desk import Desk
 from preflight.people import load_one
 
 folder, who, room, out, *extras = sys.argv[1:]
-desk = Desk(load_one(folder, who, room), **{extra: True for extra in extras})
+rules = bills_before.outlook if "before" in extras else bills.outlook
+desk = Desk(load_one(folder, who, room), rules=rules, **{extra: True for extra in extras if extra != "before"})
 
 
 async def list_tools(_context, _params) -> types.ListToolsResult:

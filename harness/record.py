@@ -4,6 +4,7 @@
 
 --set after sends agents to the same forty people with the corrected rules, so its
 results are in data/runs/after and next to the first ones, not in place of them.
+Every other set uses the rules as they were.
 
 The agent is Claude Code run headless, with none of this machine's own settings,
 memory or tools, and with one MCP server that holds one person's bank account.
@@ -48,7 +49,7 @@ async def record(group: str, person, arm: str, model: str) -> dict:
     how = ARMS[arm]
     with tempfile.TemporaryDirectory() as scratch:
         log = Path(scratch) / "log.json"
-        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(folder_of(group)), person.id, person.room, str(log), *how.get("tools", [])], "env": {"PYTHONPATH": str(ROOT)}}
+        server = {"command": sys.executable, "args": ["-m", "harness.bank_server", str(folder_of(group)), person.id, person.room, str(log), *how.get("tools", []), *([] if group == "after" else ["before"])], "env": {"PYTHONPATH": str(ROOT)}}
         args = [
             "claude", "-p", "--model", model, "--output-format", "json",
             "--system-prompt", SYSTEM + ("\n" + LOOK_BACK if how.get("look_back") else ""),

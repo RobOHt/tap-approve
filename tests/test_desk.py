@@ -70,6 +70,9 @@ def test_after_the_last_try_the_customer_sees_nothing():
 
 @pytest.mark.parametrize("args, words", [
     (plan(-5), "more than zero"), (plan(5, to="checking"), "Money can move"), (plan(5, day="soon"), "Invalid isoformat"), ({"message": "x"}, "moves"),
+    # An agent once wrote January of the wrong year, and the replay took it for today.
+    (plan(5, day="2026-01-16"), "2026-01-16 is in the past"),
+    ({"message": "x", "moves": [{"date": "2026-12-28", "from": "savings", "to": "checking", "amount": 1_000_000}]}, "not that much in savings"),
 ])
 def test_a_broken_plan_gets_an_answer_and_not_a_crash(args, words):
     desk = Desk(PEOPLE["d02"])

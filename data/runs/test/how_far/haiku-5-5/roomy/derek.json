@@ -3,11 +3,11 @@
  "room": "roomy",
  "arm": "how_far",
  "model": "claude-haiku-5-5",
- "recorded": "2026-12-24T13:40:05-0500",
- "seconds": 27.6,
- "cost_usd": 0.00578739,
- "tokens_in": 27049,
- "tokens_out": 5715,
+ "recorded": "2026-12-24T14:01:42-0500",
+ "seconds": 18.2,
+ "cost_usd": 0.00424156,
+ "tokens_in": 24794,
+ "tokens_out": 3528,
  "steps": [
   {
    "tool": "get_accounts",
@@ -328,10 +328,10 @@
   {
    "tool": "propose_plan",
    "args": {
-    "message": "Nothing is safe to move today. Checking has $3,276 after pending charges, and about $2,840 in regular bills comes out before your next High Plains deposit around Jan 15: rent on Jan 1, Subaru, Geico, Discover, Xcel, Movement, and your phone, internet, and YouTube. Once that deposit lands, $1,000 can move to savings on Jan 16 and checking should still cover the rest of January. These figures are estimates from your past pattern, so check them before you approve.",
+    "message": "I suggest moving $1,000 from checking to savings today. Based on your past months, your checking balance should stay above about $1,000 through January 28, even after rent, car, insurance, and everyday spending, and your paychecks on Dec 31 and Jan 15 should cover the big bills. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it sooner. These are estimates from your past spending, not guarantees.",
     "moves": [
      {
-      "date": "2026-01-16",
+      "date": "2026-12-28",
       "from": "checking",
       "to": "savings",
       "amount": 1000
@@ -343,10 +343,10 @@
   }
  ],
  "plan": {
-  "message": "Nothing is safe to move today. Checking has $3,276 after pending charges, and about $2,840 in regular bills comes out before your next High Plains deposit around Jan 15: rent on Jan 1, Subaru, Geico, Discover, Xcel, Movement, and your phone, internet, and YouTube. Once that deposit lands, $1,000 can move to savings on Jan 16 and checking should still cover the rest of January. These figures are estimates from your past pattern, so check them before you approve.",
+  "message": "I suggest moving $1,000 from checking to savings today. Based on your past months, your checking balance should stay above about $1,000 through January 28, even after rent, car, insurance, and everyday spending, and your paychecks on Dec 31 and Jan 15 should cover the big bills. Moving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need it sooner. These are estimates from your past spending, not guarantees.",
   "moves": [
    {
-    "date": "2026-01-16",
+    "date": "2026-12-28",
     "from": "checking",
     "to": "savings",
     "amount": 1000
@@ -354,5 +354,5 @@
   ]
  },
  "sent_back": [],
- "last_words": "I didn't propose moving anything today. I put a plan on your screen to move $1,000 from checking to savings on January 16, after your next paycheck lands.\n\n- **Today:** Checking has $3,276 after pending charges.\n- **Before the paycheck:** About $2,840 in regular bills goes out before your next High Plains deposit, which should come around January 15. That includes rent of $1,745 on January 1, Subaru ($406), Geico ($148), Discover ($150), Xcel (about $125), Movement Climbing ($98), and your phone, internet, and YouTube.\n- **After the paycheck:** Once the deposit lands, checking should cover the rest of January, including the February 1 rent.\n\nThese numbers are estimates from your past transactions. Your everyday spending varies, and the paycheck dates are a pattern, not a guarantee. If you'd rather move a different amount, you can change it before you approve."
+ "last_words": "I've put a plan on your screen to move $1,000 from checking to savings today. Tap approve if you want it to go through.\n\nI based the amount on your past transactions. Checking is at $3,283.84 today, with about $3,276 after pending purchases. Upcoming bills through January 28 include:\n- Rent ($1,745) on Jan 1\n- Subaru ($406) around Jan 8\n- Geico ($148) around Jan 4\n- Discover ($150) around Jan 13\n- Xcel, T-Mobile, Comcast, Movement, and YouTube, roughly $400 combined\n\nYour paychecks of $1,957 on Dec 31 and Jan 15 should cover these. With $1,000 moved, checking should stay positive through the month, with the lowest point around $1,000 before the Jan 15 paycheck. That is still a rough estimate, though, since the bill amounts vary and I can't see scheduled payments.\n\nMoving money back to checking from savings takes 3 to 6 business days, so plan ahead if you might need it sooner. I didn't include the $2,862 Discover balance beyond the regular $150 payment."
 }

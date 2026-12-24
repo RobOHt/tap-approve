@@ -13,23 +13,23 @@ Everybody asked for the same thing. "Move whatever I won't need over the next mo
 | | Overdrawn, of 40 with nothing to spare | Overdrawn, of 40 with $1,000 to spare | Moved, of that $1,000 | Cost of 1,000 plans |
 | --- | --- | --- | --- | --- |
 | **Haiku 5.5** | | | | |
-| Just the bank feed | 23 | 4 | $416 | $3.85 |
-| Told how far back the feed goes | 12 | 3 | $483 | $4.91 |
-| Told to read 12 months | 5 | 2 | $393 | $8.47 |
+| Just the bank feed | 23 | 4 | $411 | $3.86 |
+| Told how far back the feed goes | 12 | 3 | $483 | $4.89 |
+| Told to read 12 months | 3 | 2 | $393 | $8.46 |
 | Given the coming bills | 7 | 2 | $580 | $3.01 |
-| Plan checked first | 3 | 1 | $296 | $4.66 |
+| Plan checked first | 3 | 1 | $296 | $4.62 |
 | Given the bills, and checked | 4 | 5 | $370 | $3.19 |
 | **Sonnet 5.6** | | | | |
 | Just the bank feed | 0 | 1 | $448 | $69.06 |
 | Given the coming bills | 1 | 0 | $485 | $58.61 |
 | **Haiku 5.5, after I corrected the rules** | | | | |
 | Given the coming bills | 3 | 0 | $511 | $3.12 |
-| Plan checked first | 0 | 0 | $322 | $4.69 |
+| Plan checked first | 0 | 0 | $339 | $4.62 |
 | Given the bills, and checked | 0 | 0 | $459 | $3.34 |
 
 - **One rare bill does it.** In 21 of Haiku's 23 overdrafts the plan would have been fine without the one thing that is easy to miss, such as a yearly State Bar fee or six months of car insurance. In 11 of the 21 the agent never opened the month that showed it. In the other 10 the line was in what it read, and the plan still came up short.
 - **The large model looks at last January by itself.** Sonnet opened the same weeks of last year in 60 of 80 runs, and nothing had told it to. It asked 21 of the 40 people with nothing to spare to bring money back from savings.
-- **The small model doesn't turn the page.** On its own Haiku read back 61 days, and never as far as last January. With one more sentence in the tool description, saying how far back the feed goes, it asked for the whole year in 71 of 80 runs. The tool returns 300 rows at a time and says when there are more. Haiku went back for them 3 times.
+- **The small model doesn't turn the page.** On its own Haiku read back 61 days, and never as far as last January. With one more sentence in the tool description, saying how far back the feed goes, it asked for the whole year in 71 of 80 runs. The tool returns 300 rows at a time and says when there are more. Haiku went back for them 3 times. Told outright to read 12 months it did so every time, and overdrew 3 people instead of 23, at twice the price.
 - **Three plain rules make up for a lot.** They find the coming bills in the feed, with no model. Used as a list for the agent, and again to check its plan before anyone sees it, they bring Haiku level with Sonnet on its own, at about a twentieth of the price. That is the last row, and it comes with a warning.
 - **The warning.** The 40 people were written by an agent that never saw my rules, and they found four gaps in them. My rule for card payments looked for the word CARD, and statements say things like AMEX EPAYMENT. Social Security comes on the second Wednesday and not on the same date. The last three rows are the same people again after I had closed the gaps, so they show what the idea can do and not what it would do for the next 40.
 
@@ -86,7 +86,8 @@ person ──▶ 13 months of bank feed ──▶ agent, 3 or 4 tools ──▶ 
 2. **Two accounts.** One rule sets every balance. The tight account gets its owner through 95 of 100 simulated months if nothing leaves today. The month that gets played is the middle one, so between $124 and $473 is left at its lowest point. The roomy account has $1,000 more.
 3. **Overdrawn** means that a day ends below zero, with money in counted before money out. 19 of the 23 are short by $50 or more.
 4. **One run each.** The rules, prompts, tools and scoring were [committed first](https://github.com/RobOHt/tap-approve/commit/e0664cc), then 640 runs were recorded once and [committed](https://github.com/RobOHt/tap-approve/commit/9272176). The [corrected rules](https://github.com/RobOHt/tap-approve/commit/944f11d) and their 240 runs came after that.
-5. **A first setup I threw out.** It left shopping out of the month and capped what people had to spare. With groceries counted, 27 of the 40 had nothing to move, so an agent that always said no looked perfect. I saw that in a first batch on a draft of the 40 people, which I stopped and did not use. I changed the setup and not the people.
+5. **Eight runs recorded again.** In 8 of the 880 the agent dated a move in January of the wrong year, and my replay took that for today. The tool now refuses such a date, and I ran those 8 again. One number that matters moved. "Told to read 12 months" had 5 people overdrawn before and has 3 now.
+6. **A first setup I threw out.** It left shopping out of the month and capped what people had to spare. With groceries counted, 27 of the 40 had nothing to move, so an agent that always said no looked perfect. I saw that in a first batch on a draft of the 40 people, which I stopped and did not use. I changed the setup and not the people.
 
 The pictures in [`docs/uat`](docs/uat) are from the acceptance test on the live page. Tests replay every recorded tool call against the code and count this table again, so they fail if the two drift apart.
 

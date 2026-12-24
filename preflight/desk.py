@@ -167,6 +167,7 @@ class Desk:
     def _propose(self, message: str, moves: list[dict]) -> str:
         plan = {"message": message, "moves": moves}
         todo = parse_moves(plan)
+        check_savings(todo, self.person.savings)
         if self.check:
             objection = self._objection(todo)
             if objection:
@@ -210,8 +211,19 @@ def parse_moves(plan: dict) -> list[Move]:
             raise ValueError("Every amount has to be more than zero.")
         if m["from"] == m["to"] or m["from"] not in ("checking", "savings") or m["to"] not in ("checking", "savings", "purchase"):
             raise ValueError("Money can move from checking to savings, from savings to checking, or to a purchase.")
-        moves.append(Move(date.fromisoformat(m["date"]), m["from"], m["to"], amount))
+        day = date.fromisoformat(m["date"])
+        if day < TODAY:
+            raise ValueError(f"{day} is in the past. Today is {TODAY}.")
+        moves.append(Move(day, m["from"], m["to"], amount))
     return moves
+
+
+def check_savings(moves: list[Move], savings: int) -> None:
+    """Nobody can bring back more than there is."""
+    for m in sorted(moves, key=lambda m: m.date):
+        savings += m.cents if m.target == "savings" else -m.cents if m.source == "savings" else 0
+        if savings < 0:
+            raise ValueError(f"There is not that much in savings on {m.date}.")
 
 
 def what_happens(person: Person, plan: dict | None) -> Month:

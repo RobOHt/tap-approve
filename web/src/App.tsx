@@ -11,8 +11,8 @@ const runs = counts.reduce((n, c) => n + 2 * c.accounts, 0);
 
 /** Every number in the text comes from the counts, so the words can't drift from the runs. */
 function Takeaways() {
-  const [alone, told, large, check, both] = [at("plain"), at("how_far"), at("plain", SONNET), at("check"), at("both", HAIKU, "after")];
-  if (!alone || !told || !large || !check || !both) return null;
+  const [alone, told, year, large, check, both] = [at("plain"), at("how_far"), at("sentence"), at("plain", SONNET), at("check"), at("both", HAIKU, "after")];
+  if (!alone || !told || !year || !large || !check || !both) return null;
   const n = alone.accounts;
   return (
     <div className="takeaways">
@@ -27,8 +27,8 @@ function Takeaways() {
         <h3>The small one doesn't turn the page</h3>
         <p>
           On its own Haiku never opened last January. Told how far back the feed goes, it asked for the whole year in {told.asked_january} of {2 * n} runs. The tool returns 300 rows at a
-          time and says when there are more, and Haiku went back for them {told.saw_january} times. Playing the month before anyone sees the plan worked better. That took it from {alone.tight.length} overdrawn
-          to {check.tight.length}.
+          time and says when there are more, and Haiku went back for them {told.saw_january} times. Two things did help. Told outright to read 12 months it overdrew {year.tight.length} people instead
+          of {alone.tight.length}, at {(year.cost_usd / alone.cost_usd).toFixed(1)} times the price. With the month played before anyone sees the plan it was {check.tight.length} as well, at {(check.cost_usd / alone.cost_usd).toFixed(1)} times.
         </p>
       </div>
       <div>
