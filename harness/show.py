@@ -10,7 +10,7 @@ import json
 import sys
 from pathlib import Path
 
-from preflight.desk import nice, usd, what_happens
+from preflight.desk import missed_it, nice, usd, what_happens
 from preflight.people import load_one
 from preflight.replay import can_move_today
 
@@ -34,7 +34,7 @@ def main() -> None:
     if month.overdrawn:
         day = month.overdrawn
         print(f"OVERDRAWN on {nice(day.date)} at {usd(day.cents)}, when these landed: " + ", ".join(f"{e.text} {usd(e.cents)}" for e in day.events))
-        if person.hard_rows:
+        if missed_it(person, run["plan"]):
             print(("The agent had read" if person.hard_rows & seen else "The agent never opened") + f" the month that gave it away. {person.clue}")
     else:
         print(f"Fine. The lowest day is {nice(month.lowest.date)}, at {usd(month.lowest.cents)}")
