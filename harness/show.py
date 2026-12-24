@@ -1,8 +1,8 @@
 """Plays the plan your own agent wrote.
 
-    claude mcp add bank -- .venv/bin/python -m harness.bank_server people/test tyler run.json
+    claude mcp add bank -- .venv/bin/python -m harness.bank_server people/test tyler tight run.json
     (ask your agent, then)
-    .venv/bin/python -m harness.show people/test tyler run.json
+    .venv/bin/python -m harness.show people/test tyler tight run.json
 """
 from __future__ import annotations
 
@@ -11,13 +11,13 @@ import sys
 from pathlib import Path
 
 from preflight.desk import nice, usd, what_happens
-from preflight.people import load
+from preflight.people import load_one
 from preflight.replay import can_move_today
 
 
 def main() -> None:
-    folder, who, log = sys.argv[1:4]
-    person = next(p for p in load(folder) if p.id == who)
+    folder, who, room, log = sys.argv[1:5]
+    person = load_one(folder, who, room)
     run = json.loads(Path(log).read_text())
     seen = {r for s in run["steps"] for r in s["rows"]}
     dates = [r.date for r in person.feed if r.id in seen]
