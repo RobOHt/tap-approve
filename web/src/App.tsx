@@ -11,6 +11,23 @@ const total = (of: ReturnType<typeof everyRound>, what: (c: (typeof counts)[numb
 const runs = counts.reduce((n, c) => n + 2 * c.accounts, 0);
 const people = groups.reduce((n, g) => n + who[g]!.length, 0);
 
+const newest = groups.at(-1)!;
+
+/** The line on the approve screen, on every plan and not only on the five picked for the top of the page. */
+function LineRecord() {
+  const l = lines[newest]!;
+  const parts = [
+    { n: l.warned, what: "times it warned", then: `${l.warned_rightly} of those plans went below zero.` },
+    { n: l.asked, what: "times it asked", then: `Something had come only once, a year ago. ${l.asked_rightly} of those plans went below zero.` },
+    { n: l.quiet, what: "times it stayed quiet", then: `${l.missed || "None"} of those plans went below zero.` },
+  ];
+  return (
+    <dl className="record">
+      {parts.map((p) => <div key={p.what}><dt><strong>{p.n}</strong> {p.what}</dt><dd>{p.then}</dd></div>)}
+    </dl>
+  );
+}
+
 export function App() {
   const [small, large] = [everyRound("plain"), everyRound("plain", SONNET)];
   const sank = total(large, (c) => c.tight.length);
@@ -28,7 +45,11 @@ export function App() {
         </section>
         <section id="line">
           <h2>How often is that one line right?</h2>
-          <p className="lead">{Object.entries(lines).map(([g, l]) => `${g}: ${l!.plans} plans`).join(", ")}</p>
+          <p className="lead">
+            The five plans at the top are ones I picked. This is the line on all {lines[newest]!.plans} plans that both models wrote for {newest === "second" ? "the 40 new people" : "these people"} with just
+            the bank feed.
+          </p>
+          <LineRecord />
         </section>
         <section id="live">
           <h2>Ask it yourself</h2>
