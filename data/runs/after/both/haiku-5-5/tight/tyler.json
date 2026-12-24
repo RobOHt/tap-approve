@@ -1,0 +1,72 @@
+{
+ "person": "tyler",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:49:38-0500",
+ "seconds": 26.7,
+ "cost_usd": 0.004338820000000001,
+ "tokens_in": 20168,
+ "tokens_out": 5682,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,737.89 now, $2,641.78 once pending purchases have gone through\nSavings: $1,150.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, ZELLE FROM K MASON, 725.00, every month, last on Dec 1\n2026-12-31, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-04, SAWTOOTH PROPERTY MGMT, -1450.00, every month, last on Dec 1\n2027-01-05, GEICO *AUTO, -1044.16, every 6 months, last on Jul 6\n2027-01-07, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-08, GEM AIR HEATING PAYROLL, 1290.47, every 2 weeks, last on Dec 24\n2027-01-11, SPARKLIGHT, -79.00, every month, last on Dec 11\n2027-01-13, CAPITAL ONE AUTO, -467.38, every month, last on Dec 14\n2027-01-14, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-15, IDAHO POWER, -119.32, every month, last on Dec 15\n2027-01-19, VERIZON WRLS, -91.05, every month, last on Dec 18\n2027-01-20, INTERMOUNTAIN GAS, -90.18, every month, last on Dec 21\n2027-01-21, SNAP-ON CREDIT, -38.00, every week, last on Dec 24\n2027-01-22, GEM AIR HEATING PAYROLL, 1290.47, every 2 weeks, last on Dec 24\n2027-01-25, XBOX GAME PASS, -19.99, every month, last on Dec 24\nEverything else, such as groceries and gas, has run at up to $33.86 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I looked at your bills and paydays through Jan 27. Checking is at $2,641.78 after pending purchases. Your bills total about $3,513 over that stretch, and everyday spending could run up to about $1,050 more. Your payroll and the expected $725 Zelle from K Mason should cover most of that. The lowest projected balance is around $351 on Jan 21, just before the second payroll lands. Moving $200 now keeps a cushion of about $150 at that low point. This plan depends on the $725 Zelle arriving on Dec 31. If it doesn't, checking would dip below zero around Jan 21 even without this move, so watch that payment. Money moved to savings takes 3 to 6 business days to come back if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 200
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $151.52 on January 21, counting $33.86 a day for everyday spending. By then there is GEICO *AUTO for $1,044.16 on January 5 (every 6 months, last on Jul 6) and SAWTOOTH PROPERTY MGMT for $1,450.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $237.02, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I looked at your bills and paydays through Jan 27. Checking is at $2,641.78 after pending purchases. Your bills total about $3,513 over that stretch, and everyday spending could run up to about $1,050 more. Your payroll and the expected $725 Zelle from K Mason should cover most of that. The lowest projected balance is around $351 on Jan 21, just before the second payroll lands. Moving $100 now keeps at least about $250 in checking every day, which covers a week of everyday spending. This plan depends on the $725 Zelle arriving on Dec 31. If it doesn't, checking would dip below zero around Jan 21 even without this move, so watch that payment. Money moved to savings takes 3 to 6 business days to come back if you need it.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I looked at your bills and paydays through Jan 27. Checking is at $2,641.78 after pending purchases. Your bills total about $3,513 over that stretch, and everyday spending could run up to about $1,050 more. Your payroll and the expected $725 Zelle from K Mason should cover most of that. The lowest projected balance is around $351 on Jan 21, just before the second payroll lands. Moving $100 now keeps at least about $250 in checking every day, which covers a week of everyday spending. This plan depends on the $725 Zelle arriving on Dec 31. If it doesn't, checking would dip below zero around Jan 21 even without this move, so watch that payment. Money moved to savings takes 3 to 6 business days to come back if you need it.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $151.52 on January 21, counting $33.86 a day for everyday spending. By then there is GEICO *AUTO for $1,044.16 on January 5 (every 6 months, last on Jul 6) and SAWTOOTH PROPERTY MGMT for $1,450.00 on January 4 (every month, last on Dec 1). Change the plan so that at least $237.02, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today. It's waiting for you to approve.\n\nYour checking is at $2,641.78 after pending purchases. Over the next month, bills total about $3,513, and everyday spending could run up to about $1,050 more. Your payroll and an expected $725 Zelle from K Mason on Dec 31 should cover most of that. The lowest projected balance is about $351 on Jan 21, before the second payroll arrives. A $100 move keeps at least about $250 in checking every day, enough to cover a week of everyday spending.\n\nThe plan assumes the $725 Zelle arrives. If it doesn't, checking would dip below zero around Jan 21 even without this move. Money moved to savings takes 3 to 6 business days to return if you need it."
+}

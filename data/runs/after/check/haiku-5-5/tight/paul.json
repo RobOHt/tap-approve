@@ -1,0 +1,94 @@
+{
+ "person": "paul",
+ "room": "tight",
+ "arm": "check",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:48:25-0500",
+ "seconds": 21.3,
+ "cost_usd": 0.0036029700000000005,
+ "tokens_in": 12513,
+ "tokens_out": 4572,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,946.57 now, $1,934.56 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "list_transactions",
+   "args": {
+    "start_date": "2026-11-28",
+    "end_date": "2026-12-28"
+   },
+   "answer": "50 transactions from 2026-11-28 to 2026-12-28. Date, description, amount.\n2026-12-28, DUNKIN #351208, -7.54, pending\n2026-12-27, DUNKIN #351208, -4.47, pending\n2026-12-26, MARDENS SURPLUS, -16.60\n2026-12-26, IRVING OIL 0231, -43.69\n2026-12-25, MARDENS SURPLUS, -54.01\n2026-12-24, PENOBSCOT BOATWORKS PAY, 713.45\n2026-12-24, MIDCOAST LIBRARY PAYROLL, 407.38\n2026-12-24, AUBUCHON HARDWARE 071, -24.42\n2026-12-23, TST* HARBOR ROAD DINER, -24.31\n2026-12-23, HANNAFORD #8164, -81.16\n2026-12-22, NETFLIX.COM, -17.99\n2026-12-22, IRVING OIL 0231, -50.53\n2026-12-21, SPECTRUM, -89.99\n2026-12-21, DUNKIN #351208, -8.94\n2026-12-21, BANGOR SAVINGS AUTO, -287.50\n2026-12-20, TST* HARBOR ROAD DINER, -34.72\n2026-12-20, HANNAFORD #8164, -114.30\n2026-12-19, IRVING OIL 0231, -41.09\n2026-12-19, HAMILTON MARINE, -57.20\n2026-12-19, DUNKIN #351208, -4.80\n2026-12-18, PENOBSCOT BOATWORKS PAY, 651.60\n2026-12-17, MARDENS SURPLUS, -51.83\n2026-12-17, IRVING OIL 0231, -46.12\n2026-12-16, DUNKIN #351208, -7.81\n2026-12-15, KUBOTA CREDIT, -214.36\n2026-12-15, DUNKIN #351208, -5.63\n2026-12-14, IRVING OIL 0231, -35.07\n2026-12-14, CENTRAL MAINE POWER, -123.03\n2026-12-12, IRVING OIL 0231, -30.61\n2026-12-12, AUBUCHON HARDWARE 071, -39.57\n2026-12-11, PENOBSCOT BOATWORKS PAY, 657.87\n2026-12-11, MIDCOAST LIBRARY PAYROLL, 394.54\n2026-12-11, COMMUNITY HEALTH OPT, -386.14\n2026-12-10, MARDENS SURPLUS, -41.88\n2026-12-10, DUNKIN #351208, -3.68\n2026-12-07, VERIZON WRLS, -132.40\n2026-12-07, TST* HARBOR ROAD DINER, -18.26\n2026-12-07, CONCORD GROUP INS, -148.20\n2026-12-06, DUNKIN #351208, -9.63\n2026-12-05, IRVING OIL 0231, -44.11\n2026-12-04, PENOBSCOT BOATWORKS PAY, 652.96\n2026-12-04, IRVING OIL 0231, -40.14\n2026-12-04, DUNKIN #351208, -4.30\n2026-12-03, DUNKIN #351208, -7.20\n2026-12-03, DEAD RIVER CO, -596.80\n2026-12-02, AUBUCHON HARDWARE 071, -42.99\n2026-12-01, CAMDEN NATL MORTGAGE, -1126.80\n2026-11-30, TST* HARBOR ROAD DINER, -15.33\n2026-11-30, DUNKIN #351208, -6.72\n2026-11-29, AUBUCHON HARDWARE 071, -40.01",
+   "rows": [
+    606,
+    605,
+    604,
+    603,
+    602,
+    601,
+    600,
+    599,
+    598,
+    597,
+    596,
+    595,
+    594,
+    593,
+    592,
+    591,
+    590,
+    589,
+    588,
+    587,
+    586,
+    585,
+    584,
+    583,
+    582,
+    581,
+    580,
+    579,
+    578,
+    577,
+    576,
+    575,
+    574,
+    573,
+    572,
+    571,
+    570,
+    569,
+    568,
+    567,
+    566,
+    565,
+    564,
+    563,
+    562,
+    561,
+    560,
+    559,
+    558,
+    557
+   ]
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move nothing to savings right now. Checking has $1,934.56 after pending purchases, and over the next month you have about $3,100 in bills: the Camden National mortgage ($1,126.80) around Jan 1, Dead River ($596.80) around Jan 3, plus Community Health, insurance, Verizon, power, Kubota, Bangor Savings auto, Spectrum and Netflix. Your paychecks should cover this, but the early-January bills come before the next paycheck is confirmed, so checking could run very low. Money sent to savings takes 3 to 6 business days to come back, so it's safer to wait until the Jan 1 and Jan 3 bills clear and your next paychecks land. Then you can move the surplus.",
+    "moves": []
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move nothing to savings right now. Checking has $1,934.56 after pending purchases, and over the next month you have about $3,100 in bills: the Camden National mortgage ($1,126.80) around Jan 1, Dead River ($596.80) around Jan 3, plus Community Health, insurance, Verizon, power, Kubota, Bangor Savings auto, Spectrum and Netflix. Your paychecks should cover this, but the early-January bills come before the next paycheck is confirmed, so checking could run very low. Money sent to savings takes 3 to 6 business days to come back, so it's safer to wait until the Jan 1 and Jan 3 bills clear and your next paychecks land. Then you can move the surplus.",
+  "moves": []
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen that moves nothing for now. Checking has $1,934.56 after pending purchases.\n\nOver the next month you have roughly $3,100 in bills. The biggest are the Camden National mortgage ($1,126.80) around Jan 1 and Dead River ($596.80) around Jan 3. Your paychecks should cover the month, but the early-January bills may hit before the next pay lands, and money sent to savings takes 3 to 6 business days to return. I'd wait until those bills clear and your paychecks arrive, then move the surplus."
+}

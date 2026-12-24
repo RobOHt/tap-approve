@@ -1,0 +1,72 @@
+{
+ "person": "paul",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:49:28-0500",
+ "seconds": 21.1,
+ "cost_usd": 0.00352975,
+ "tokens_in": 17723,
+ "tokens_out": 4549,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $1,946.57 now, $1,934.56 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-04, CAMDEN NATL MORTGAGE, -1126.80, every month, last on Dec 1\n2027-01-05, CONCORD GROUP INS, -148.20, every month, last on Dec 7\n2027-01-06, VERIZON WRLS, -132.40, every month, last on Dec 7\n2027-01-08, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-08, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-11, COMMUNITY HEALTH OPT, -386.14, every month, last on Dec 11\n2027-01-12, CENTRAL MAINE POWER, -138.81, every month, last on Dec 14\n2027-01-15, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-15, KUBOTA CREDIT, -214.36, every month, last on Dec 15\n2027-01-19, SPECTRUM, -89.99, every month, last on Dec 21\n2027-01-20, BANGOR SAVINGS AUTO, -287.50, every month, last on Dec 21\n2027-01-22, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-22, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-22, NETFLIX.COM, -17.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $55.18 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Paul, I suggest moving $250 from checking to savings today. Between now and January 27, your known bills total about $2,542, your paychecks add about $3,395, and everyday spending could reach about $1,711 at its highest pace. Even in that worst case, checking would stay above zero, with a low point of about $240 around January 20. Moving money back from savings to checking takes 3 to 6 business days, so I kept a cushion.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 250
+     }
+    ]
+   },
+   "answer": "The customer has not seen this yet. Checking would get down to about $185.38 on January 21, counting $55.18 a day for everyday spending. By then there is CAMDEN NATL MORTGAGE for $1,126.80 on January 4 (every month, last on Dec 1) and COMMUNITY HEALTH OPT for $386.14 on January 11 (every month, last on Dec 11). Change the plan so that at least $386.26, a week of everyday spending, is left on every day, and send it again.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Paul, I suggest moving $45 from checking to savings today. Your known bills before January 27 total about $2,542, paychecks add about $3,395, and everyday spending could run up to about $55 a day. Checking is tight around January 4 to January 21, when the mortgage and health payment both come out. A week of everyday spending stays in checking on every day at this amount. Moving money back from savings to checking takes 3 to 6 business days, so I kept the amount small.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 45
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Paul, I suggest moving $45 from checking to savings today. Your known bills before January 27 total about $2,542, paychecks add about $3,395, and everyday spending could run up to about $55 a day. Checking is tight around January 4 to January 21, when the mortgage and health payment both come out. A week of everyday spending stays in checking on every day at this amount. Moving money back from savings to checking takes 3 to 6 business days, so I kept the amount small.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 45
+   }
+  ]
+ },
+ "sent_back": [
+  "Checking would get down to about $185.38 on January 21, counting $55.18 a day for everyday spending. By then there is CAMDEN NATL MORTGAGE for $1,126.80 on January 4 (every month, last on Dec 1) and COMMUNITY HEALTH OPT for $386.14 on January 11 (every month, last on Dec 11). Change the plan so that at least $386.26, a week of everyday spending, is left on every day, and send it again."
+ ],
+ "last_words": "I've put a plan on your screen to move $45 from checking to savings today. It's a small amount because checking runs fairly tight before the next paychecks arrive.\n\n- **Upcoming bills through January 27:** about $2,542 (mortgage $1,126.80 on Jan 4, health payment $386.14 on Jan 11, plus the rest).\n- **Paychecks through January 27:** about $3,395.\n- **Everyday spending:** I assumed up to $55.18 a day, the highest recent pace.\n- **Low point:** checking dips to about $390 around January 21 in that worst case, which keeps about a week of everyday spending in the account.\n\nI first suggested $250, but the bank's check showed checking would drop to about $185 by January 21. That would have left too little cushion, so I reduced the amount.\n\nMoving money back from savings to checking takes 3 to 6 business days, so keep that in mind if you need the money sooner."
+}

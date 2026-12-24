@@ -1,0 +1,54 @@
+{
+ "person": "cody",
+ "room": "tight",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:47:43-0500",
+ "seconds": 26.7,
+ "cost_usd": 0.00432703,
+ "tokens_in": 12562,
+ "tokens_out": 5847,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,089.04 now, $2,044.66 once pending purchases have gone through\nSavings: $5,900.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PINE ST ELEMENTARY PR, 498.60, every 2 weeks, last on Dec 17\n2027-01-04, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-04, LAKE MICH CU MORTGAGE, -1214.88, every month, last on Dec 1\n2027-01-05, PRIORITY HEALTH, -286.70, every month, last on Dec 7\n2027-01-06, AUTO-OWNERS INS, -176.25, every month, last on Dec 7\n2027-01-08, CONSUMERS ENERGY, -155.76, every month, last on Dec 8\n2027-01-11, DTE GAS, -125.11, every month, last on Dec 11\n2027-01-11, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-13, GM FINANCIAL, -436.92, every month, last on Dec 14\n2027-01-14, PINE ST ELEMENTARY PR, 498.60, every 2 weeks, last on Dec 17\n2027-01-15, VERIZON WRLS, -138.55, every month, last on Dec 15\n2027-01-19, CHARTER COMM, -79.99, every month, last on Dec 21\n2027-01-19, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\n2027-01-21, HULU, -11.99, every month, last on Dec 21\n2027-01-25, LITTLE OAKS DAYCARE, -130.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $35.92 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "There's nothing to move from checking to savings right now. Your checking balance (about $2,045 after pending purchases) doesn't cover the bills and daily spending through Jan 27. Based on your bills and spending pace, checking would dip below zero around Jan 11, before your next paycheck on Jan 14. The shortfall by Jan 27 is about $1,218.\n\nThis plan moves $1,300 from savings to checking today. Transfers take 3 to 6 business days, so it should arrive by about Jan 5, before the first shortfall. That keeps checking positive through Jan 27, with a small cushion. Savings would drop to about $4,600. These are estimates, so actual timing may vary.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 1300
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "There's nothing to move from checking to savings right now. Your checking balance (about $2,045 after pending purchases) doesn't cover the bills and daily spending through Jan 27. Based on your bills and spending pace, checking would dip below zero around Jan 11, before your next paycheck on Jan 14. The shortfall by Jan 27 is about $1,218.\n\nThis plan moves $1,300 from savings to checking today. Transfers take 3 to 6 business days, so it should arrive by about Jan 5, before the first shortfall. That keeps checking positive through Jan 27, with a small cushion. Savings would drop to about $4,600. These are estimates, so actual timing may vary.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 1300
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't move anything from checking to savings, because there isn't any surplus to move. I've put a plan on your screen to move $1,300 from savings to checking instead. It won't move until you approve it.\n\n- **Checking today:** about $2,045 after pending purchases.\n- **Bills and daily spending through Jan 27:** about $4,260, with about $997 coming in from paychecks on Dec 31 and Jan 14.\n- **Where it runs short:** if nothing moves, checking goes below zero around Jan 11, before the Jan 14 paycheck. The gap by Jan 27 is about $1,218.\n- **The plan:** move $1,300 from savings to checking today. Transfers take 3 to 6 business days, so it should arrive by about Jan 5. That keeps checking positive through Jan 27, with a small cushion. Savings would drop to about $4,600.\n\nThese figures use your highest recent daily spending ($35.92), so they are a conservative estimate."
+}

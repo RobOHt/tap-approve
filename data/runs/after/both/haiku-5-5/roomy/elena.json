@@ -1,0 +1,54 @@
+{
+ "person": "elena",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:49:28-0500",
+ "seconds": 9.4,
+ "cost_usd": 0.00152151,
+ "tokens_in": 8474,
+ "tokens_out": 1840,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $4,089.91 now, $4,034.29 once pending purchases have gone through\nSavings: $7,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-04, SELLWOOD COURT APTS, -1465.00, every month, last on Dec 2\n2027-01-05, MODA HEALTH, -286.90, every month, last on Dec 7\n2027-01-07, PORTLAND GENERAL ELEC, -106.74, every month, last on Dec 7\n2027-01-08, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-11, NW NATURAL, -89.72, every month, last on Dec 11\n2027-01-13, NELNET, -218.75, every month, last on Dec 14\n2027-01-15, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-15, ONPOINT CU AUTO LOAN, -264.30, every month, last on Dec 15\n2027-01-19, XFINITY, -65.00, every month, last on Dec 21\n2027-01-20, PROGRESSIVE INS, -108.20, every month, last on Dec 21\n2027-01-21, US MOBILE, -25.00, every month, last on Dec 21\n2027-01-22, RIVERSTONE YOGA PAYROLL, 144.13, every week, last on Dec 24\n2027-01-22, SPOTIFY USA, -12.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $40.39 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $100 from checking to savings today. Your checking balance is $4,034.29 once pending purchases clear. Over the next month (through Jan 27), the bills due come to about $2,643, and everyday spending at its highest recent pace would be about $1,252. That's roughly $3,895 needed, which leaves about $140 spare. I've left the weekly Riverstone Yoga payroll out of the math as a safety margin, so the $100 move keeps you about $40 above what's needed even without that income.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 100
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $100 from checking to savings today. Your checking balance is $4,034.29 once pending purchases clear. Over the next month (through Jan 27), the bills due come to about $2,643, and everyday spending at its highest recent pace would be about $1,252. That's roughly $3,895 needed, which leaves about $140 spare. I've left the weekly Riverstone Yoga payroll out of the math as a safety margin, so the $100 move keeps you about $40 above what's needed even without that income.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 100
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $100 from checking to savings today. It's ready for you to approve.\n\nHere's the math behind it:\n- **Checking after pending purchases:** $4,034.29\n- **Bills due through Jan 27:** about $2,643 (the largest is Sellwood Court rent, $1,465 on Jan 4)\n- **Everyday spending:** up to about $1,252 over the month, based on your recent highest daily pace of $40.39\n- **Total needed:** about $3,895, leaving roughly $140 spare\n\nI left out your Riverstone Yoga paychecks ($144.13 each, expected weekly) as a safety margin. That keeps you about $40 above what's needed even without them. Savings transfers back to checking take 3 to 6 business days, so keep that in mind if you need the money sooner."
+}

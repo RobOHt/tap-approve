@@ -12,7 +12,7 @@ import re
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, timedelta
-from statistics import mode
+from statistics import median, mode
 
 from .people import DAYS_AHEAD, LAST_DAY, TODAY, Coming, Row, add_months, posts_on
 
@@ -122,9 +122,9 @@ def next_dates(rows: list[Row], rhythm: Rhythm) -> list[date]:
     return [max(d, posts_on(TODAY + timedelta(days=1), False)) if d <= TODAY else d for d in due if d <= LAST_DAY]
 
 
-def careful_amount(rows: list[Row]) -> int:
-    """The least of the last three paychecks, or the most of the last three bills."""
-    return min(r.cents for r in rows[-3:])
+def amount_of(rows: list[Row], careful: bool) -> int:
+    """To be careful, the least of the last three paychecks or the most of the last three bills. Otherwise the middle of the last six."""
+    return min(r.cents for r in rows[-3:]) if careful else round(median(r.cents for r in rows[-6:]))
 
 
 def pays_the_card(name: str, rows: list[Row], card: dict | None) -> bool:
@@ -148,8 +148,8 @@ def by_payee(feed: list[Row]) -> dict[tuple[str, bool], list[Row]]:
     return groups
 
 
-def a_day(feed: list[Row]) -> int:
-    """Everyday spending in cents a day, at the pace of the dearest of the last three months of 30 days."""
+def a_day(feed: list[Row], careful: bool = True) -> int:
+    """Everyday spending in cents a day over the last three months of 30 days, at the pace of the dearest one or of all three."""
     months = [0, 0, 0]
     for (_, money_in), rows in by_payee(feed).items():
         if money_in or rhythm_of(rows):
@@ -158,21 +158,21 @@ def a_day(feed: list[Row]) -> int:
             ago = (TODAY - r.date).days // 30
             if ago < 3 and not (-r.cents > LARGE and len(rows) <= 2):
                 months[ago] -= r.cents
-    return max(months) // 30
+    return max(months) // 30 if careful else sum(months) // 90
 
 
 def short(day: date) -> str:
     return f"{day:%b} {day.day}"
 
 
-def expected(feed: list[Row], card: dict | None = None) -> list[Expected]:
+def expected(feed: list[Row], card: dict | None = None, careful: bool = True) -> list[Expected]:
     out: list[Expected] = []
     for (name, money_in), rows in by_payee([r for r in feed if not r.pending]).items():
         if not name:
             continue
         rhythm = rhythm_of(rows)
         if rhythm:
-            amount, why = careful_amount(rows), f"{rhythm.words}, last on {short(rows[-1].date)}"
+            amount, why = amount_of(rows, careful), f"{rhythm.words}, last on {short(rows[-1].date)}"
             if not money_in and pays_the_card(name, rows, card):
                 amount, why = -card["owed_cents"], f"{why}, and takes what the card owes"
             out += [Expected(d, rows[-1].text, amount, True, why, rhythm.months > 1) for d in next_dates(rows, rhythm)]
@@ -205,5 +205,6 @@ class Outlook:
         return sorted(out, key=lambda e: (not e.rare, e.cents))
 
 
-def outlook(feed: list[Row], card: dict | None = None) -> Outlook:
-    return Outlook(expected(feed, card), a_day(feed))
+def outlook(feed: list[Row], card: dict | None = None, careful: bool = True) -> Outlook:
+    """The agent's list and the check go by the careful numbers. A line that people read should show the likely ones."""
+    return Outlook(expected(feed, card, careful), a_day(feed, careful))

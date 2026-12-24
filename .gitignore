@@ -11,3 +11,4 @@ worker/python_modules/
 worker/src/preflight/
 worker/src/people_data.py
 worker/pylock.toml
+.wrangler/

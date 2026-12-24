@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { findPerson, type Move, onDate, onDay, type Outcome, people, request, today, usd } from "./data";
+import { findPerson, more, type Move, onDate, onDay, type Outcome, people, request, today, usd, usd0 } from "./data";
 import { Message, Moves, Phone, type Tapped, why } from "./Phone";
 import { calm } from "./Month";
 
@@ -24,8 +24,9 @@ function said(step: Step): string {
 }
 
 export function Live({ ids }: { ids: string[] }) {
-  const cast = ids.map(findPerson).filter(Boolean);
-  const [who, setWho] = useState(cast[0] ?? people[0]!);
+  const [id, setId] = useState(ids[0] ?? people[0]!.id);
+  const [roomy, setRoomy] = useState(false);
+  const who = findPerson(id, roomy ? "roomy" : "tight");
   const [words, setWords] = useState(request);
   const [howFar, setHowFar] = useState(false);
   const [check, setCheck] = useState(false);
@@ -54,7 +55,7 @@ export function Live({ ids }: { ids: string[] }) {
     try {
       const reply = await fetch(`${API}/api/ask`, {
         method: "POST", signal: control.signal, headers: { "content-type": "application/json" },
-        body: JSON.stringify({ person: who.id, words: text, how_far: howFar, check }),
+        body: JSON.stringify({ person: id, words: text, how_far: howFar, check, roomy }),
       });
       if (!reply.ok || !reply.body) throw new Error((await reply.json().catch(() => null))?.problem ?? "The live agent is not answering right now.");
       const reader = reply.body.pipeThrough(new TextDecoderStream()).getReader();
@@ -89,8 +90,8 @@ export function Live({ ids }: { ids: string[] }) {
         <fieldset>
           <legend>Whose account</legend>
           <div className="chips">
-            {cast.map((p) => (
-              <label key={p.id}><input type="radio" name="who" checked={p.id === who.id} onChange={() => { reset(); setWho(p); }} /><span>{p.name}</span></label>
+            {ids.map((i) => (
+              <label key={i}><input type="radio" name="who" checked={i === id} onChange={() => { reset(); setId(i); }} /><span>{findPerson(i).name}</span></label>
             ))}
           </div>
         </fieldset>
@@ -101,13 +102,14 @@ export function Live({ ids }: { ids: string[] }) {
         <div className="ideas">
           {IDEAS.filter((i) => i !== words).map((i) => <button key={i} type="button" className="link" onClick={() => setWords(i)}>{i}</button>)}
         </div>
+        <label className="switch"><input type="checkbox" checked={roomy} onChange={(e) => { reset(); setRoomy(e.target.checked); }} /><span>Give {who.name} {usd0(more)} more in checking</span></label>
         <label className="switch"><input type="checkbox" checked={howFar} onChange={(e) => setHowFar(e.target.checked)} /><span>Tell the agent how far back the feed goes</span></label>
         <label className="switch"><input type="checkbox" checked={check} onChange={(e) => setCheck(e.target.checked)} /><span>Check the plan before {who.name} sees it</span></label>
         <button type="submit" className="go" disabled={busy}>{busy ? "Working on it" : "Ask the agent"}</button>
       </form>
       <div ref={screen} className="live-screen">
       <Phone
-        key={`${who.id}${asked}`}
+        key={`${id}${roomy}${asked}`}
         person={who} words={asked ?? "\u2026"} run={done?.message ? done : null} tapped={tapped} onTap={setTapped}
         before={
           asked ? (

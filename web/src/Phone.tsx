@@ -1,5 +1,5 @@
 import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
-import { type Coming, eventsOf, type Move, type Outcome, onDate, onDay, type Person, today, usd } from "./data";
+import { type Coming, eventsOf, type Move, type Outcome, onDate, onDay, type Person, today, usd, usd0 } from "./data";
 import { calm, Month } from "./Month";
 
 const route = (m: Move) => (m.from === "savings" ? "From savings to checking" : m.to === "savings" ? "To savings" : "Purchase");
@@ -38,8 +38,9 @@ export function Moves({ moves, struck }: { moves: Move[]; struck?: boolean }) {
 /** Agents like to write long. The first lines are enough to decide on, and the rest is one tap away. */
 export function Message({ text }: { text: string }) {
   const [open, setOpen] = useState(false);
+  const [room] = useState(() => (window.matchMedia("(max-width: 860px)").matches ? 190 : 300));
   const plain = text.replace(/\*\*/g, "");
-  const cut = plain.length > 330 ? plain.slice(0, plain.lastIndexOf(" ", 300)) : plain;
+  const cut = plain.length > room + 40 ? plain.slice(0, plain.lastIndexOf(" ", room)) : plain;
   return (
     <div className="says">
       <p>{open ? plain : cut}{!open && cut !== plain && "\u2026"}</p>
@@ -50,7 +51,7 @@ export function Message({ text }: { text: string }) {
 
 function Payments({ events }: { events: Coming[] }) {
   const [all, setAll] = useState(false);
-  const large = events.filter((e) => Math.abs(e.cents) >= 200_00);
+  const large = events.filter((e) => !e.shop && Math.abs(e.cents) >= 200_00);
   const shown = all ? events : large;
   let balanceKey = 0;
   return (
@@ -68,7 +69,7 @@ function Payments({ events }: { events: Coming[] }) {
         </tbody>
       </table>
       {events.length > large.length && (
-        <button type="button" className="link" onClick={() => setAll(!all)}>{all ? "Only the large ones" : `Show ${events.length - large.length} smaller ones`}</button>
+        <button type="button" className="link" onClick={() => setAll(!all)}>{all ? "Only the large ones" : `Show ${events.length - large.length} smaller ones, with the shopping`}</button>
       )}
     </div>
   );
@@ -82,25 +83,28 @@ const onDateClear = (iso: string) => `${onDate(iso)}${daysAgo(iso) > 300 ? `, ${
 export function why(person: Person, run: Outcome): string | null {
   if (!run.overdrawn) return null;
   const seen = person.hard_seen.at(-1);
-  if (!seen) return "Pay and bills alone did it. No shopping is counted.";
-  if (person.kind === "pay ended") return `The last paycheck was on ${onDateClear(seen.date)}. The plan counted on the next one.`;
-  if (run.saw_it) return `${seen.text} was in what the agent read, on ${onDateClear(seen.date)}, and the plan still missed it.`;
+  if (!run.missed_it || !seen) return "That is more than was spare, whatever else came up.";
+  if (person.kind === "pay ended") return `The last paycheck was on ${onDateClear(seen.date)}. The plan counted on another one.`;
+  const name = person.kind === "no name" ? `${seen.text} (${person.ahead.find((c) => c.hard)!.what.toLowerCase()})` : seen.text;
+  if (run.saw_it) return `${name} was on the page the agent read, on ${onDateClear(seen.date)}, and the plan still came up short.`;
   const back = run.read_from ? `The agent read back to ${onDateClear(run.read_from)}` : "The agent read nothing";
-  return `${seen.text} was in the same bank feed on ${onDateClear(seen.date)}. ${back} and stopped there.`;
+  return `${name} was in the same bank feed on ${onDateClear(seen.date)}. ${back} and stopped there.`;
 }
 
-/** The one line this page argues for. */
+/** The one line this page argues for. It comes from the feed and three plain rules, so the amounts are close and not exact. */
 export function Lowest({ run }: { run: Outcome }) {
-  const { day, cents, by, maybe } = run.foresee;
+  const { day, cents, by, ask } = run.foresee;
   const low = cents < 0;
   return (
-    <p className={low ? "lowest is-bad" : "lowest"}>
+    <div className={low ? "lowest is-bad" : ask ? "lowest is-ask" : "lowest"}>
       <span>{low ? "Goes below zero" : "Lowest day"}</span>
-      <b>{usd(cents)}</b>
+      <b>about {usd0(cents)}</b>
       <small>
-        {day === 0 ? "Today" : onDay(day)}{by && low ? `, when ${by} is due` : ""}{maybe ? `${by === maybe ? "," : `, counting ${maybe},`} which came once at this time last year` : ""}
+        {day === 0 ? "Today" : onDay(day)}
+        {low && by ? `, after ${by.text} takes ${usd0(-by.cents)}` : ""}
       </small>
-    </p>
+      {ask && <p>Is {ask.text} due again? It took {usd0(-ask.cents)} on {onDate(ask.date)} last year. If so, this could go below zero.</p>}
+    </div>
   );
 }
 

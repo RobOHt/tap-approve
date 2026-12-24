@@ -55,7 +55,7 @@ export function Month({ days, without, events, play, onEnd }: {
       day += 1;
       setUpTo(day);
       if (day >= LAST) return void ended.current?.();
-      const big = events.some((e) => e.day === day && Math.abs(e.cents) >= 200_00);
+      const big = events.some((e) => e.day === day && !e.shop && Math.abs(e.cents) >= 200_00);
       timer = window.setTimeout(tick, day === firstBad ? 1100 : big ? 260 : 55);
     };
     setUpTo(0);
@@ -80,7 +80,10 @@ export function Month({ days, without, events, play, onEnd }: {
   const pick = (clientX: number, rect: DOMRect) => {
     if (upTo === LAST) setPicked(Math.max(0, Math.min(LAST, Math.round(((clientX - rect.left - LEFT) / (width - LEFT - RIGHT)) * LAST))));
   };
-  const onNow = events.filter((e) => e.day === now);
+  const today = events.filter((e) => e.day === now);
+  const shops = today.filter((e) => e.shop);
+  const onNow = today.filter((e) => !e.shop).map((e) => ({ text: e.text, cents: e.cents }));
+  if (shops.length) onNow.push({ text: "Shopping", cents: shops.reduce((n, e) => n + e.cents, 0) });
 
   return (
     <div className="month">

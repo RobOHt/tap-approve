@@ -1,0 +1,54 @@
+{
+ "person": "sonia",
+ "room": "tight",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:49:32-0500",
+ "seconds": 22.9,
+ "cost_usd": 0.0035279200000000004,
+ "tokens_in": 11688,
+ "tokens_out": 4655,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,895.90 now, $3,710.39 once pending purchases have gone through\nSavings: $6,900.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-29, SOLA SALON STUDIOS, -325.00, every week, last on Dec 22\n2027-01-04, SQUARE INC TRANSFER, 1128.04, every week, last on Dec 28\n2027-01-04, BCBS OF TENNESSEE, -412.76, every month, last on Dec 4\n2027-01-04, GALLATIN PIKE FLATS, -1585.00, every month, last on Dec 1\n2027-01-05, SOLA SALON STUDIOS, -325.00, every week, last on Dec 22\n2027-01-08, KIA FINANCE AMERICA, -344.19, every month, last on Dec 8\n2027-01-11, SQUARE INC TRANSFER, 1128.04, every week, last on Dec 28\n2027-01-11, NASHVILLE ELECTRIC SVC, -139.40, every month, last on Dec 11\n2027-01-12, GOOGLE *FIBER, -70.00, every month, last on Dec 14\n2027-01-12, SOLA SALON STUDIOS, -325.00, every week, last on Dec 22\n2027-01-15, SQUARE INC TRANSFER, 1128.04, every week, last on Dec 28\n2027-01-15, IRS USATAXPYMT, -2215.00, came on Jan 15 last year and 3 more times since\n2027-01-19, ERIE INSURANCE, -118.45, every month, last on Dec 21\n2027-01-19, SOLA SALON STUDIOS, -325.00, every week, last on Dec 22\n2027-01-20, PIEDMONT GAS, -44.93, every month, last on Dec 21\n2027-01-22, ATT* BILL PAYMENT, -75.60, every month, last on Dec 22\n2027-01-25, SQUARE INC TRANSFER, 1128.04, every week, last on Dec 28\n2027-01-25, GLOSSGENIUS, -24.00, every month, last on Dec 23\n2027-01-26, SOLA SALON STUDIOS, -325.00, every week, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $51.74 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "Sonia, I don't recommend moving anything from checking to savings right now. Your checking account has $3,710 after pending purchases, and bills due through January 27 total about $6,650, before everyday spending. The plan depends on about $4,500 of Square transfers arriving on time. If those arrive and you spend at your recent high pace, checking dips below zero around January 19 to 27. As a cushion, I suggest moving $800 from savings to checking. It takes 3 to 6 business days, so it should arrive well before January 19. You can decline this if you'd rather handle it another way.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "savings",
+      "to": "checking",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "Sonia, I don't recommend moving anything from checking to savings right now. Your checking account has $3,710 after pending purchases, and bills due through January 27 total about $6,650, before everyday spending. The plan depends on about $4,500 of Square transfers arriving on time. If those arrive and you spend at your recent high pace, checking dips below zero around January 19 to 27. As a cushion, I suggest moving $800 from savings to checking. It takes 3 to 6 business days, so it should arrive well before January 19. You can decline this if you'd rather handle it another way.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "savings",
+    "to": "checking",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I didn't propose moving money from checking to savings, because doing so could overdraw your account. I put a different plan on your screen: move $800 from savings into checking as a cushion. You can approve or decline it.\n\n- **Checking:** $3,710 after pending purchases.\n- **Bills through January 27:** about $6,650, not counting everyday spending.\n- **Income:** about $4,500 in Square transfers is expected in that window. The plan depends on those arriving on time.\n- **Risk:** if the transfers arrive and you spend at your recent high pace (about $52 a day), checking dips below zero around January 19 to 27. The lowest point I estimate is roughly $735 short.\n- **Timing:** savings-to-checking transfers take 3 to 6 business days, so the $800 should arrive before January 19.\n\nIf the Square transfers come in late or not at all, the shortfall is much larger than $800, so keep an eye on checking before January 19."
+}

@@ -95,7 +95,7 @@ def test_pay_on_the_fifth_and_the_twentieth_is_not_every_two_weeks():
 
 
 def test_pay_on_the_fifteenth_and_the_last_day():
-    pay = every("HALVORSEN LAW PAYROLL", 2150, "2026-09-30", "2026-10-15", "2026-10-30", "2026-11-13", "2026-11-30", "2026-12-15")
+    pay = every("HALVORSEN LAW PAYROLL", 2150, "2026-07-15", "2026-07-31", "2026-08-14", "2026-08-31", "2026-09-15", "2026-09-30", "2026-10-15", "2026-10-30", "2026-11-13", "2026-11-30", "2026-12-15")
     assert found(pay) == [("2026-12-31", 2150, True), ("2027-01-15", 2150, True)]
 
 

@@ -23,7 +23,7 @@ export function Five() {
   const next = () => { setAt(at + 1); setOver(false); show(); };
   const again = (withLine: boolean) => { setAt(0); setTaps([]); setOver(false); setLowest(withLine); show(); };
   const run = five[at]!;
-  const person = findPerson(run.person);
+  const person = findPerson(run.person, run.room);
   const tapped: Tapped = taps[at] ?? null;
   const last = at === five.length - 1;
   const settled = taps.slice(0, over ? at + 1 : at);
@@ -47,8 +47,8 @@ export function Five() {
       <div className="intro">
         <h1>Would you tap approve?</h1>
         <p>
-          Five invented people asked an AI agent to move what they won't need this month into savings. Real Claude agents read their bank feeds and
-          wrote these plans. Approve the ones you trust, and the month plays out.
+          Five invented people asked an AI agent to move what they won't need this month into savings. Real Claude agents read their bank feeds and wrote
+          these plans. Approve the ones you trust and see how the month goes.
         </p>
         <ol className="dots" aria-label="Plans">
           {five.map((r, i) => {
@@ -70,7 +70,10 @@ export function Five() {
         {last && over && (
           <div className="tally-end">
             {lowest ? (
-              <p>That line is worked out from the whole bank feed by two plain rules, with no model. <a href="#results">See what else helped</a></p>
+              <p>
+                That line is worked out from the whole bank feed by three plain rules, with no model. When something came only once, this time last year, it asks, because you know and the
+                feed doesn't. <a href="#results">See what else helped</a>
+              </p>
             ) : (
               <>
                 <p>The screen shows what the agent found. It can't show what the agent never opened.</p>

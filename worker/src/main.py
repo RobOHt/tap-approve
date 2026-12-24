@@ -42,6 +42,7 @@ class Ask(BaseModel):
     how_far: bool = False
     bills: bool = False
     check: bool = False
+    roomy: bool = False
 
 
 def today() -> str:
@@ -68,7 +69,7 @@ async def ask(body: Ask, request: Request):
     meter = env.METER.get(env.METER.idFromName("all"))
     if await meter.used(today()) >= DAILY_NEURONS:
         return JSONResponse({"problem": "The free model time for today is used up. It comes back at midnight UTC."}, status_code=503)
-    desk = Desk(build(raw), how_far=body.how_far, bills=body.bills, check=body.check)
+    desk = Desk(build(raw, "roomy" if body.roomy else "tight"), how_far=body.how_far, bills=body.bills, check=body.check)
 
     async def complete(messages: list[dict], tools: list[dict]) -> dict:
         wanted = json.dumps({"messages": messages, "tools": tools, "max_tokens": 2500, "temperature": 0.3, "reasoning_effort": "low"})

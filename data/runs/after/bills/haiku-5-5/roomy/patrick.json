@@ -1,0 +1,54 @@
+{
+ "person": "patrick",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:48:02-0500",
+ "seconds": 19.0,
+ "cost_usd": 0.0032220800000000004,
+ "tokens_in": 11087,
+ "tokens_out": 4229,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,432.91 now, $2,373.27 once pending purchases have gone through\nSavings: $10,400.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-04, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-04, ROCKLAND TRUST MTG, -1862.75, every month, last on Dec 1\n2027-01-05, ARBELLA INSURANCE, -241.18, every month, last on Dec 7\n2027-01-07, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-08, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-08, NATIONAL GRID MA, -207.08, every month, last on Dec 8\n2027-01-12, EVERSOURCE GAS, -191.13, every month, last on Dec 14\n2027-01-14, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-14, CHARTER COMM, -129.99, every month, last on Dec 14\n2027-01-15, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\n2027-01-19, SPOTIFY USA, -12.99, every month, last on Dec 16\n2027-01-19, GM FINANCIAL, -524.66, every month, last on Dec 21\n2027-01-20, TMOBILE*AUTO PAY, -130.00, every month, last on Dec 21\n2027-01-21, BAY STATE INTERIORS PAY, 1468.18, every week, last on Dec 24\n2027-01-22, TRANSFER TO SAV XX0418, -100.00, every week, last on Dec 28\nEverything else, such as groceries and gas, has run at up to $63.14 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $800 from checking to savings today. Your checking balance is $2,373.27 after pending purchases. Your upcoming bills and paychecks over the next month, plus everyday spending at the high end of your recent pace, bring checking down to about $1,069 on January 5, the lowest point. With $800 moved, that low point is about $269, so you stay above zero. Moving money back to checking takes 3 to 6 business days, so I've kept a cushion.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $800 from checking to savings today. Your checking balance is $2,373.27 after pending purchases. Your upcoming bills and paychecks over the next month, plus everyday spending at the high end of your recent pace, bring checking down to about $1,069 on January 5, the lowest point. With $800 moved, that low point is about $269, so you stay above zero. Moving money back to checking takes 3 to 6 business days, so I've kept a cushion.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you're happy with it.\n\nYour checking balance is $2,373.27 after pending purchases. Over the next month, your bills and paychecks, plus everyday spending at the high end of your recent pace, bring checking down to about $1,069 on January 5. That's the lowest point. After the $800 move, it drops to about $269 at that point, so you stay above zero.\n\nI kept a cushion for two reasons. Moving money back to checking takes 3 to 6 business days, and the bill dates are estimates. If you want to move more, the most that would keep you above zero at that low point is about $1,069, but that would leave very little room."
+}

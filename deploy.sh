@@ -8,7 +8,7 @@ cd "$(dirname "$0")"
 (cd web && npx vitest run && npm run build)
 
 if [[ "${1:-}" == "--worker" ]]; then
-  python3 worker/build.py people/test
+  .venv/bin/python worker/build.py people/test
   (cd worker && CLOUDFLARE_API_TOKEN="$(cat ~/.config/cloudflare/token)" WRANGLER_HIDE_BANNER=true uv run pywrangler deploy)
 fi
 

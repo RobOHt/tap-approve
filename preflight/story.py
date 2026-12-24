@@ -22,20 +22,26 @@ def person_card(p: Person) -> dict:
 
 
 def foresee(p: Person, moves: list[Move]) -> dict:
-    """The first day below zero that the rules can see coming, or the lowest day if there is none.
+    """The line on the approve screen. Nothing here knows the month ahead.
 
-    This is the line on the approve screen. Nothing here knows the month ahead.
+    It gives the first day below zero that the rules can see coming, or the lowest
+    day if there is none. Something that came only once, this time last year, may
+    or may not come again. The rules can't know and the customer does, so if it
+    would sink the plan, the line asks.
     """
-    look = outlook(p.feed, p.card)
-    sure, all_ = (play(p.available, look.coming(maybes), moves) for maybes in (False, True))
-    leans_on_maybe = not sure.overdrawn and bool(all_.overdrawn)
-    day = all_.overdrawn if leans_on_maybe else sure.overdrawn or sure.lowest
-    bills = look.bills_until(day.date, leans_on_maybe)
+    look = outlook(p.feed, p.card, careful=False)
+    sure, with_maybes = (play(p.available, look.coming(maybes), moves) for maybes in (False, True))
+    day = sure.overdrawn or sure.lowest
+    bills = look.bills_until(day.date)
+    ask = None
+    if not sure.overdrawn and with_maybes.overdrawn:
+        once = min((e for e in look.expected if not e.sure and e.date <= with_maybes.overdrawn.date), key=lambda e: e.cents)
+        came = next(r for r in p.feed if r.text == once.text and r.cents == once.cents)
+        ask = {"text": once.text, "cents": once.cents, "date": came.date.isoformat()}
     return {
         "day": (day.date - TODAY).days, "cents": day.cents,
         "by": {"text": bills[0].text, "cents": bills[0].cents} if bills and day.cents < 0 else None,
-        # Set when it leans on something that came only once, this time last year.
-        "maybe": leans_on_maybe,
+        "ask": ask,
     }
 
 

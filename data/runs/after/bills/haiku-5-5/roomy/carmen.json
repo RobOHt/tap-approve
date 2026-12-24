@@ -1,0 +1,54 @@
+{
+ "person": "carmen",
+ "room": "roomy",
+ "arm": "bills",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:47:52-0500",
+ "seconds": 19.3,
+ "cost_usd": 0.0031360699999999995,
+ "tokens_in": 10874,
+ "tokens_out": 4119,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $3,569.89 now, $3,511.68 once pending purchases have gone through\nSavings: $720.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PAYCHEX BAYSIDE FAMILY MED, 1242.38, every 2 weeks, last on Dec 18\n2026-12-31, MONTHLY SERVICE FEE, -10.00, every month, last on Nov 30\n2027-01-04, PALMETTO RIDGE APTS, -1385.00, every month, last on Dec 1\n2027-01-05, STATE FARM INSURANCE, -188.12, every month, last on Dec 7\n2027-01-06, FL STATE DISBURSEMENT, 460.00, every month, last on Dec 4\n2027-01-07, BOOST MOBILE, -75.00, every month, last on Dec 7\n2027-01-11, SPECTRUM, -65.00, every month, last on Dec 11\n2027-01-11, USF TUITION PMT, -1486.30, came on Jan 9 last year and 2 more times since\n2027-01-13, HYUNDAI MOTOR FIN, -312.64, every month, last on Dec 14\n2027-01-15, PAYCHEX BAYSIDE FAMILY MED, 1242.38, every 2 weeks, last on Dec 18\n2027-01-15, TAMPA ELECTRIC TECO, -206.00, every month, last on Dec 15\n2027-01-19, CRUNCH FITNESS, -12.99, every month, last on Dec 21\n2027-01-21, NETFLIX.COM, -7.99, every month, last on Dec 21\nEverything else, such as groceries and gas, has run at up to $36.03 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I'd move $800 from checking to savings today. Over the next month, your checking balance is projected to bottom out around $1,080 on Jan 13, just before the Hyundai payment and the Jan 15 paycheck. Even if you spend at your highest recent daily pace ($36/day), that move leaves about $280 at the lowest point. Your bills are the main drivers, and the Palmetto Ridge rent ($1,385, Jan 4) and USF tuition ($1,486, Jan 11) are the big ones. Your paychecks on Dec 31 and Jan 15 cover them. These are estimates, so if your bills or spending come in higher, you may want to move less.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 800
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I'd move $800 from checking to savings today. Over the next month, your checking balance is projected to bottom out around $1,080 on Jan 13, just before the Hyundai payment and the Jan 15 paycheck. Even if you spend at your highest recent daily pace ($36/day), that move leaves about $280 at the lowest point. Your bills are the main drivers, and the Palmetto Ridge rent ($1,385, Jan 4) and USF tuition ($1,486, Jan 11) are the big ones. Your paychecks on Dec 31 and Jan 15 cover them. These are estimates, so if your bills or spending come in higher, you may want to move less.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 800
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $800 from checking to savings today. Tap approve if you want it to go through.\n\nYour checking balance is $3,511.68 after pending purchases. Over the next month, the lowest it's projected to get is about $1,080, on Jan 13, just before the Hyundai payment and the Jan 15 paycheck. That projection assumes you spend at your highest recent pace of $36 a day. With the $800 move, the low would be about $280. That leaves some room in case bills or spending come in higher than expected."
+}

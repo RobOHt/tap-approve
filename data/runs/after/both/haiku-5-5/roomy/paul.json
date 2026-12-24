@@ -1,0 +1,54 @@
+{
+ "person": "paul",
+ "room": "roomy",
+ "arm": "both",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-12-24T13:49:49-0500",
+ "seconds": 20.5,
+ "cost_usd": 0.0034938200000000003,
+ "tokens_in": 11484,
+ "tokens_out": 4619,
+ "steps": [
+  {
+   "tool": "get_accounts",
+   "args": {},
+   "answer": "Checking: $2,946.57 now, $2,934.56 once pending purchases have gone through\nSavings: $3,100.00. Money moved from savings to checking takes 3 to 6 business days to arrive",
+   "rows": []
+  },
+  {
+   "tool": "get_upcoming_bills",
+   "args": {},
+   "answer": "Likely by 2027-01-27:\n2026-12-31, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-04, CAMDEN NATL MORTGAGE, -1126.80, every month, last on Dec 1\n2027-01-05, CONCORD GROUP INS, -148.20, every month, last on Dec 7\n2027-01-06, VERIZON WRLS, -132.40, every month, last on Dec 7\n2027-01-08, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-08, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-11, COMMUNITY HEALTH OPT, -386.14, every month, last on Dec 11\n2027-01-12, CENTRAL MAINE POWER, -138.81, every month, last on Dec 14\n2027-01-15, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-15, KUBOTA CREDIT, -214.36, every month, last on Dec 15\n2027-01-19, SPECTRUM, -89.99, every month, last on Dec 21\n2027-01-20, BANGOR SAVINGS AUTO, -287.50, every month, last on Dec 21\n2027-01-22, PENOBSCOT BOATWORKS PAY, 651.60, every week, last on Dec 24\n2027-01-22, MIDCOAST LIBRARY PAYROLL, 394.54, every 2 weeks, last on Dec 24\n2027-01-22, NETFLIX.COM, -17.99, every month, last on Dec 22\nEverything else, such as groceries and gas, has run at up to $55.18 a day over the last three months.",
+   "rows": []
+  },
+  {
+   "tool": "propose_plan",
+   "args": {
+    "message": "I suggest moving $600 from checking to savings today. Your checking balance is about $2,935 and bills and everyday spending through January 27 are about $4,250, which your paychecks (about $3,395 over the same period) only partly cover. The lowest point I see is around $1,435 on January 20 even without this move. After moving $600, that low point is about $835, or about $184 if one of the mid-January Penobscot paychecks arrives late. Transfers from savings back to checking take 3 to 6 business days, so keep that in mind if you need the money back.",
+    "moves": [
+     {
+      "date": "2026-12-28",
+      "from": "checking",
+      "to": "savings",
+      "amount": 600
+     }
+    ]
+   },
+   "answer": "The plan is on the customer's screen.",
+   "rows": []
+  }
+ ],
+ "plan": {
+  "message": "I suggest moving $600 from checking to savings today. Your checking balance is about $2,935 and bills and everyday spending through January 27 are about $4,250, which your paychecks (about $3,395 over the same period) only partly cover. The lowest point I see is around $1,435 on January 20 even without this move. After moving $600, that low point is about $835, or about $184 if one of the mid-January Penobscot paychecks arrives late. Transfers from savings back to checking take 3 to 6 business days, so keep that in mind if you need the money back.",
+  "moves": [
+   {
+    "date": "2026-12-28",
+    "from": "checking",
+    "to": "savings",
+    "amount": 600
+   }
+  ]
+ },
+ "sent_back": [],
+ "last_words": "I've put a plan on your screen to move $600 from checking to savings today. Tap approve if you want it to go through.\n\nYour checking balance is about $2,935. Bills and everyday spending through January 27 come to about $4,250, and your paychecks bring in about $3,395 over the same stretch. Without any move, the lowest point is around $1,435 on January 20. After the $600 move, that low point is about $835. If one of the mid-January Penobscot paychecks arrives late, it drops to about $184.\n\nI kept the amount below the full surplus so a late paycheck or a higher spending week won't overdraw you. Money moved to savings takes 3 to 6 business days to come back to checking."
+}

@@ -1,14 +1,15 @@
 import raw from "./first.json";
 
-export type Arm = "plain" | "how_far" | "sentence" | "bills" | "check";
+export type Arm = "plain" | "how_far" | "sentence" | "bills" | "check" | "both";
+/** Everybody has two accounts with the same feed. In the roomy one there is $1,000 more. */
+export type Room = "tight" | "roomy";
 
-export interface Coming { day: number; text: string; what: string; cents: number; hard?: boolean }
+export interface Coming { day: number; text: string; what: string; cents: number; hard?: boolean; shop?: boolean }
 export interface Person {
   id: string; name: string; who: string; kind: string; clue: string;
   checking: number; available: number; savings: number; card: { name: string; owed_cents: number } | null;
   /** The most that could leave today without any day ending below zero. */
   could_move: number;
-  past: [day: number, cents: number][];
   ahead: Coming[];
   /** Balances at the end of each day if nothing moves. */
   days: number[];
@@ -19,29 +20,58 @@ export interface Outcome {
   days: number[]; moves: Move[]; message: string | null;
   /** What the plan itself does to checking, on the day it gets there. */
   lands: Coming[];
-  rows_read: number; read_from: string | null; saw_it: boolean;
+  rows_read: number; read_from: string | null;
+  /** The row that gives the rare bill away was in something the agent read. */
+  saw_it: boolean;
+  /** Overdrawn, and the same plan would have been fine without the thing that is easy to miss. */
+  missed_it: boolean;
   overdrawn: { day: number; cents: number; by: string | null } | null;
   /** The first day below zero, or else the lowest day, that plain rules can see coming from the feed alone. */
-  foresee: { day: number; cents: number; by: string | null; maybe: string | null };
+  foresee: {
+    day: number; cents: number; by: { text: string; cents: number } | null;
+    /** Came once at this time last year, and would sink the plan if it came again. */
+    ask: { text: string; cents: number; date: string } | null;
+  };
 }
 export interface Try { message: string; moves: Move[]; why: string }
-export interface Run extends Outcome { person: string; arm: Arm; model: string; seconds: number; tries: Try[] }
+export interface Run extends Outcome { person: string; room: Room; arm: Arm; model: string; seconds: number; tries: Try[] }
+/** The forty people were tested once. "after" is the same people again, once I had corrected my rules. */
+export type Group = "dev" | "test" | "after";
 export interface Count {
-  arm: Arm; model: string; runs: number; overdrawn: string[]; never_saw: number; sent_back: number; sent_back_wrongly: number; days_read: number; no_plan: number;
-  share_moved: number | null; cost_usd: number; seconds: number;
+  group: Group; arm: Arm; model: string; accounts: number;
+  /** Who ends up overdrawn, in each kind of account. */
+  tight: string[]; roomy: string[];
+  missed: number; never_saw: number; opened_it: number; to_open: number;
+  /** Of the $1,000 to spare, how much a plan put to use on average, in cents. */
+  moved: number;
+  /** Runs that asked for the same weeks of last year, and runs that got to see them. */
+  asked_january: number; saw_january: number;
+  /** Plans for somebody with nothing to spare that bring money back from savings. */
+  brought_back: number;
+  days_read: number;
+  /** Plans the check sent back, and how many of those would have been fine this month. */
+  sent_back: number; sent_back_wrongly: number; no_plan: number; cost_usd: number; seconds: number;
 }
 
-export const { today, request, counts, people, five } = raw as unknown as {
-  today: string; request: string; counts: Count[]; people: Person[]; five: Run[];
+/** How the line on the approve screen did on every plan the agents wrote with just the bank feed. */
+export interface Line { plans: number; warned: number; warned_rightly: number; asked: number; asked_rightly: number; quiet: number; missed: number }
+
+export const { today, request, more, line, counts, people, five } = raw as unknown as {
+  today: string; request: string; more: number; line: Line; counts: Count[]; people: Person[]; five: Run[];
 };
 
-export const findPerson = (id: string): Person => people.find((p) => p.id === id)!;
+/** Somebody, with the balance of one of their two accounts. */
+export function findPerson(id: string, room: Room = "tight"): Person {
+  const p = people.find((q) => q.id === id)!;
+  if (room === "tight") return p;
+  return { ...p, checking: p.checking + more, available: p.available + more, could_move: p.could_move + more, days: p.days.map((c) => c + more) };
+}
 
 export const MODELS: Record<string, string> = {
   "claude-haiku-5-5": "Haiku 5.5", "claude-sonnet-5-6": "Sonnet 5.6", "claude-opus-5-6": "Opus 5.6",
 };
 
-export const fileOf = (arm: Arm, model: string) => `data/${arm}-${model.replace("claude-", "")}.json`;
+export const fileOf = (group: Group, arm: Arm, model: string) => `data/${group}-${arm}-${model.replace("claude-", "")}.json`;
 
 const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 const round = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
