@@ -4,7 +4,7 @@
 
 An AI agent reads your bank feed, writes a plan for your money and asks you to approve it. I gave that job to real Claude agents and 40 invented people, then played every plan forward to see who ends up overdrawn.
 
-![A plan on a phone, and the month it leads to](docs/uat/01-phone.png)
+![A plan, the month it leads to, and the same plan with one more line](docs/uat/01-phone.png)
 
 ## What came out
 
@@ -88,7 +88,7 @@ person ──▶ 13 months of bank feed ──▶ agent, 3 or 4 tools ──▶ 
 4. **One run each.** The rules, prompts, tools and scoring were [committed first](https://github.com/RobOHt/tap-approve/commit/e0664cc), then 640 runs were recorded once and [committed](https://github.com/RobOHt/tap-approve/commit/9272176). The [corrected rules](https://github.com/RobOHt/tap-approve/commit/944f11d) and their 240 runs came after that.
 5. **A first setup I threw out.** It left shopping out of the month and capped what people had to spare. With groceries counted, 27 of the 40 had nothing to move, so an agent that always said no looked perfect. I saw that in a first batch on a draft of the 40 people, which I stopped and did not use. I changed the setup and not the people.
 
-Tests replay every recorded tool call against the code and count this table again, so they fail if the two drift apart.
+The pictures in [`docs/uat`](docs/uat) are from the acceptance test on the live page. Tests replay every recorded tool call against the code and count this table again, so they fail if the two drift apart.
 
 ```bash
 .venv/bin/python -m pytest -q
